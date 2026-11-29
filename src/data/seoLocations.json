@@ -28088,6 +28088,38 @@
     {
       "slug": "automacao-residencial",
       "nome": "Automação Residencial"
+    },
+    {
+      "slug": "psiquiatria",
+      "nome": "Psiquiatria"
+    },
+    {
+      "slug": "gastroenterologia",
+      "nome": "Gastroenterologia"
+    },
+    {
+      "slug": "reumatologia",
+      "nome": "Reumatologia"
+    },
+    {
+      "slug": "endodontia",
+      "nome": "Endodontia"
+    },
+    {
+      "slug": "direito-medico",
+      "nome": "Direito Médico"
+    },
+    {
+      "slug": "direito-sucessorio",
+      "nome": "Direito Sucessório"
+    },
+    {
+      "slug": "engenharia-civil",
+      "nome": "Engenharia Civil"
+    },
+    {
+      "slug": "piscinas-e-lazer",
+      "nome": "Piscinas e Lazer"
     }
   ]
 }

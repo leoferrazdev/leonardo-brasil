@@ -103,6 +103,14 @@ function buildRoutes() {
   const blogRoutes = blogSlugs.map((slug) => `/blog/${slug}`);
 
   const priorityCities = [
+    "uberaba",
+    "franca",
+    "itajai",
+    "chapeco",
+    "cascavel",
+    "novo-hamburgo",
+    "santa-maria",
+    "rio-de-janeiro",
     "pelotas",
     "bauru",
     "jundiai",

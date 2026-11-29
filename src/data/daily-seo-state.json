@@ -31,7 +31,15 @@
     "direito-criminal",
     "direito-consumidor",
     "moveis-planejados",
-    "automacao-residencial"
+    "automacao-residencial",
+    "psiquiatria",
+    "gastroenterologia",
+    "reumatologia",
+    "endodontia",
+    "direito-medico",
+    "direito-sucessorio",
+    "engenharia-civil",
+    "piscinas-e-lazer"
   ],
   "publishedCityHubs": [
     "campinas",
@@ -65,7 +73,15 @@
     "piracicaba",
     "jundiai",
     "bauru",
-    "pelotas"
+    "pelotas",
+    "rio-de-janeiro",
+    "santa-maria",
+    "novo-hamburgo",
+    "cascavel",
+    "chapeco",
+    "itajai",
+    "franca",
+    "uberaba"
   ],
   "publishedBlogSlugs": [
     "como-funciona-o-leilao-do-google-ads-para-negocios-locais",
@@ -99,7 +115,15 @@
     "como-ativar-e-otimizar-o-botao-de-whatsapp-no-google-meu-negocio",
     "segmentacao-geografica-no-google-ads-raio-cep-ou-cidade-inteira",
     "checklist-de-auditoria-do-google-meu-negocio-para-empresas-locais",
-    "como-medir-o-retorno-do-google-meu-negocio-cliques-rotas-e-ligacoes"
+    "como-medir-o-retorno-do-google-meu-negocio-cliques-rotas-e-ligacoes",
+    "google-ads-para-clinicas-medicas-estrutura-de-campanha-por-especialidade",
+    "estrategia-de-lances-no-google-ads-cpc-manual-maximizar-cliques-ou-conversoes",
+    "como-otimizar-a-aba-de-servicos-e-produtos-no-google-meu-negocio",
+    "google-meu-negocio-para-empresas-que-atendem-em-domicilio-area-de-cobertura",
+    "como-usar-perguntas-e-respostas-no-google-meu-negocio-para-converter-mais",
+    "remarketing-no-google-ads-para-negocios-locais-vale-a-pena-e-como-configurar",
+    "como-reduzir-o-custo-por-lead-no-google-ads-sem-perder-qualidade",
+    "checklist-de-landing-page-de-alta-conversao-para-google-ads-local"
   ],
   "runs": [
     {
@@ -232,6 +256,39 @@
         "segmentacao-geografica-no-google-ads-raio-cep-ou-cidade-inteira",
         "checklist-de-auditoria-do-google-meu-negocio-para-empresas-locais",
         "como-medir-o-retorno-do-google-meu-negocio-cliques-rotas-e-ligacoes"
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T13:57:06.457Z",
+      "batchNiches": [
+        "psiquiatria",
+        "gastroenterologia",
+        "reumatologia",
+        "endodontia",
+        "direito-medico",
+        "direito-sucessorio",
+        "engenharia-civil",
+        "piscinas-e-lazer"
+      ],
+      "batchCities": [
+        "rio-de-janeiro",
+        "santa-maria",
+        "novo-hamburgo",
+        "cascavel",
+        "chapeco",
+        "itajai",
+        "franca",
+        "uberaba"
+      ],
+      "batchBlog": [
+        "google-ads-para-clinicas-medicas-estrutura-de-campanha-por-especialidade",
+        "estrategia-de-lances-no-google-ads-cpc-manual-maximizar-cliques-ou-conversoes",
+        "como-otimizar-a-aba-de-servicos-e-produtos-no-google-meu-negocio",
+        "google-meu-negocio-para-empresas-que-atendem-em-domicilio-area-de-cobertura",
+        "como-usar-perguntas-e-respostas-no-google-meu-negocio-para-converter-mais",
+        "remarketing-no-google-ads-para-negocios-locais-vale-a-pena-e-como-configurar",
+        "como-reduzir-o-custo-por-lead-no-google-ads-sem-perder-qualidade",
+        "checklist-de-landing-page-de-alta-conversao-para-google-ads-local"
       ]
     }
   ]

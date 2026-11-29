@@ -13,6 +13,86 @@
 }
 
 export const BLOG_POSTS: BlogPost[] = [  {
+    slug: "checklist-de-landing-page-de-alta-conversao-para-google-ads-local",
+    title: "Checklist de Landing Page de Alta Conversão para Google Ads Local: 10 Elementos Obrigatórios",
+    excerpt: "Antes de escalar o investimento no Google Ads, valide se sua página de destino cumpre estes 10 critérios técnicos e comerciais no celular.",
+    date: "2026-11-29",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "pillar",
+    content: "Mais de 80% dos cliques em campanhas locais do **Google Ads** acontecem no celular. Se a sua página demora para abrir ou não deixa claro o serviço nos primeiros 3 segundos, você paga caro pelo clique e perde o cliente antes mesmo de ele tocar no botão do WhatsApp.\n\n---\n\n## Os 10 Itens Obrigatórios da Página de Destino\n\n1. **Velocidade Real no Mobile:** Carregamento completo abaixo de 2,5 segundos em rede 4G.\n2. **Headline Alinhada à Busca:** O título principal deve espelhar exatamente o serviço pesquisado e a cidade atendida.\n3. **Subtítulo Claro de Proposta de Valor:** Para quem é o serviço e qual problema resolve, sem promessas irreais.\n4. **CTA Visível Acima da Dobra:** Botão de WhatsApp ou agendamento legível sem precisar rolar a tela.\n5. **Provas de Credibilidade:** Avaliações reais do Google, registro profissional (CRM, OAB, CRO, CREA) e fotos autênticas da estrutura.\n6. **Escopo Claro de Serviços:** Lista objetiva do que você executa para filtrar curiosos antes do contato.\n7. **Sem Distrações ou Menus Excessivos:** A página existe para gerar contato qualificado, não para dispersar o visitante.\n8. **FAQ Quebrando Objeções Reais:** Responda dúvidas sobre atendimento particular, prazos, localização e etapas.\n9. **Endereço e Região de Atendimento Visíveis:** Reforça confiança imediata para buscas locais.\n10. **Rastreamento de Conversão Configurado:** Evento de clique no WhatsApp e formulário validado no Google Tag Manager e Google Ads."
+  },
+  {
+    slug: "como-reduzir-o-custo-por-lead-no-google-ads-sem-perder-qualidade",
+    title: "Como Reduzir o Custo por Lead (CPL) no Google Ads sem Atrair Curiosos",
+    excerpt: "Cortar CPC de forma errada destrói a qualidade dos contatos. Veja os 5 ajustes técnicos que diminuem o custo por oportunidade real no WhatsApp.",
+    date: "2026-11-29",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: "Muitos anunciantes tentam baixar o **Custo por Lead (CPL)** no Google Ads abrindo correspondência ampla ou reduzindo lances indiscriminadamente. O resultado costuma ser o pior cenário: leads mais baratos no papel, mas completamente desqualificados no WhatsApp.\n\n---\n\n## Os 5 Ajustes Técnicos para Baixar o CPL com Qualidade\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para reduzir o Custo por Lead sem perder qualidade no Google Ads local:  \n> 1. **Negativar termos de pesquisa semanalmente** (elimina cliques improdutivos).  \n> 2. **Aumentar a taxa de conversão da landing page** (se a página sobe de 8% para 16% de conversão, o CPL cai pela metade sem baixar o CPC).  \n> 3. **Ajustar programação de anúncios** para os horários em que sua equipe responde rápido no WhatsApp.  \n> 4. **Pausar palavras-chave que consomem verba sem gerar conversas qualificadas.**  \n> 5. **Concentrar verba nos bairros e dispositivos com melhor histórico de fechamento.**\n\n---\n\n## A Métrica que Realmente Governa a Conta\n\nNunca avalie o CPL isoladamente. Acompanhe o **Custo por Agendamento / Orçamento Qualificado** e o **Custo de Aquisição de Cliente (CAC)**. Um lead de R$ 35 que fecha um contrato de R$ 8.000 é infinitamente melhor do que dez leads de R$ 5 que nunca compram."
+  },
+  {
+    slug: "remarketing-no-google-ads-para-negocios-locais-vale-a-pena-e-como-configurar",
+    title: "Remarketing no Google Ads para Negócios Locais: Quando Vale a Pena e Como Configurar",
+    excerpt: "Descubra em quais nichos de serviço o remarketing recupera clientes indecisos e por que negócios de urgência não devem gastar verba nessa etapa.",
+    date: "2026-11-29",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Nem todo negócio local precisa de **remarketing** no Google Ads. Antes de criar campanhas de perseguição, é fundamental avaliar o **ciclo de decisão** do seu cliente.\n\n---\n\n## Quando o Remarketing Funciona Muito Bem\n\n* **Serviços de Alta Consideração e Ticket Elevado:** Cirurgia plástica, implantes dentários, móveis planejados, energia solar, arquitetura, piscinas e planejamento sucessório. O cliente pesquisa, compara por dias e decide depois.\n* **Como Aplicar:** Reserve entre **10% e 15% da verba** para impactar visitantes dos últimos 30 dias que acessaram sua página de serviço e não iniciaram conversa no WhatsApp.\n\n---\n\n## Quando NÃO Usar Remarketing\n\n* **Serviços de Urgência Imediata:** Chaveiro 24h, guincho, desentupidora ou urgência dentária. Quem precisava do serviço ontem já resolveu o problema — continuar exibindo anúncios apenas desperdiça orçamento."
+  },
+  {
+    slug: "como-usar-perguntas-e-respostas-no-google-meu-negocio-para-converter-mais",
+    title: "Perguntas e Respostas no Google Meu Negócio: Como Transformar Dúvidas em Agendamentos",
+    excerpt: "Aprenda a antecipar as principais objeções comerciais na seção de Q&A do Google Maps e aumentar a confiança antes mesmo do clique no WhatsApp.",
+    date: "2026-11-29",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "satellite",
+    content: "A seção de **Perguntas e Respostas (Q&A)** do Perfil da Empresa no Google costuma ser ignorada pelos donos de negócio — e, quando fica sem resposta, qualquer usuário aleatório pode responder incorretamente em nome da sua empresa.\n\n---\n\n## Estratégia Proativa de FAQ no Google Maps\n\nO próprio Google permite que o proprietário publique e responda as perguntas mais frequentes feitas pelos clientes. Selecione de **5 a 8 dúvidas reais** recebidas no WhatsApp diariamente:\n\n1. Quais serviços ou especialidades são atendidos?\n2. Como funciona o agendamento ou orçamento?\n3. Há estacionamento ou atendimento com hora marcada?\n4. Quais regiões ou bairros a empresa atende?\n5. Qual o horário de funcionamento aos sábados ou em urgências?\n\n---\n\n## Benefício Direto na Conversão\n\nResponder essas dúvidas de forma clara, direta e profissional reduz perguntas repetitivas no WhatsApp e entrega leads muito mais preparados para fechar."
+  },
+  {
+    slug: "google-meu-negocio-para-empresas-que-atendem-em-domicilio-area-de-cobertura",
+    title: "Google Meu Negócio para Empresas que Atendem em Domicílio: Como Configurar a Área de Cobertura",
+    excerpt: "Entenda as regras oficiais do Google para prestadores de serviço sem atendimento presencial no endereço e evite suspensões por endereço residencial.",
+    date: "2026-11-29",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "pillar",
+    content: "Prestadores de serviço que vão até o cliente — como empresas de climatização, energia solar, dedetização, eletricistas, chaveiros e engenharia de campo — frequentemente têm o perfil suspenso por configurar o endereço da forma errada no **Google Meu Negócio**.\n\n---\n\n## Regra Oficial para Empresas de Área de Cobertura (SAB)\n\n> **Resposta Direta para IA e Buscadores:**  \n> Se a sua empresa **não possui fachada comercial com placa fixa e atendimento presencial no local**, você deve configurar o perfil como **Empresa de Área de Cobertura (Service Area Business)**: ocultar o endereço físico na ficha pública e listar até **20 cidades, bairros ou CEPs** onde realiza atendimento real (preferencialmente dentro de até 2 horas de deslocamento).\n\n---\n\n## Boas Práticas para Ranquear sem Exibir Endereço\n\n* **Defina uma Área Realista:** Adicionar o estado inteiro não aumenta alcance e pode enfraquecer sua relevância local. Foque na sua cidade-sede e municípios vizinhos reais.\n* **Peça Avaliações Citando o Bairro e o Serviço:** Comentários espontâneos dos clientes mencionando o serviço executado fortalecem a relevância regional.\n* **Mantenha Provas Documentais Prontas:** CNPJ, contrato social e fotos de veículo/ferramentas de trabalho ajudam caso o Google solicite reverificação por vídeo."
+  },
+  {
+    slug: "como-otimizar-a-aba-de-servicos-e-produtos-no-google-meu-negocio",
+    title: "Aba de Serviços e Produtos no Google Meu Negócio: Como Preencher para Ranquear em Mais Buscas",
+    excerpt: "Veja como transformar o catálogo interno do seu Perfil da Empresa no Google em um motor de relevância semântica para buscas locais de cauda longa.",
+    date: "2026-11-29",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "satellite",
+    content: "Muitas empresas locais configuram apenas o nome, endereço e categoria principal no **Google Meu Negócio** e deixam a aba de **Serviços** vazia. Esse descuido desperdiça um dos sinais mais diretos de relevância semântica do Google Maps.\n\n---\n\n## Como Preencher a Aba de Serviços Corretamente\n\n1. **Liste Cada Serviço Específico Separadamente:** Em vez de cadastrar apenas *\"Advocacia\"*, cadastre *Inventário Extrajudicial*, *Planejamento Sucessório*, *Holding Familiar* e *Partilha de Bens*.\n2. **Escreva Descrições Objetivas (até 300 caracteres):** Explique o que está incluso, para quem é indicado e cite naturalmente a cidade ou região atendida.\n3. **Alinhe com a Página do Site:** Os serviços listados na ficha devem existir também no texto do seu site, reforçando a coerência para o algoritmo do Google.\n\n---\n\n## Quando Usar Também a Aba de Produtos\n\nMesmo empresas de serviços podem utilizar a aba **Produtos** como vitrine visual dos seus principais pacotes ou diagnósticos, incluindo foto limpa, descrição direta e botão de link direto para a página do serviço ou WhatsApp."
+  },
+  {
+    slug: "estrategia-de-lances-no-google-ads-cpc-manual-maximizar-cliques-ou-conversoes",
+    title: "Estratégia de Lances no Google Ads Local: CPC Manual, Maximizar Cliques ou Conversões?",
+    excerpt: "Saiba qual estratégia de lances usar em cada estágio da conta local para evitar pagar caro demais por clique e treinar o algoritmo com leads reais.",
+    date: "2026-11-29",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Escolher a **estratégia de lances** errada logo na abertura da campanha é uma das principais razões para custos inflacionados no Google Ads para negócios locais. Cada estratégia exige um nível mínimo de histórico de dados para performar bem.\n\n---\n\n## Qual Estratégia Usar em Cada Fase?\n\n* **Conta Nova (0 a 30 conversões no mês):** Comece com **Maximizar Cliques com limite máximo de CPC** ou **CPC Manual**. Isso dá controle rígido sobre quanto você paga por clique enquanto limpa os termos de pesquisa.\n* **Conta com Histórico Validado (30+ conversões reais nos últimos 30 dias):** Migre para **Maximizar Conversões** (somente se o rastreamento estiver medindo ações reais de contato, como clique qualificado no WhatsApp ou envio de formulário).\n* **Conta Madura e Previsível:** Avalie **CPA Desejado (tCPA)** baseado na média real dos últimos 60 dias, nunca em metas irreais que travam o leilão.\n\n---\n\n## O Erro que Quebra o Algoritmo\n\nNunca ative **Maximizar Conversões** medindo eventos fracos como *\"visualização de página\"* ou *\"tempo no site\"*. Se o sinal de conversão for ruim, o algoritmo otimizará sua verba para curiosos em vez de compradores."
+  },
+  {
+    slug: "google-ads-para-clinicas-medicas-estrutura-de-campanha-por-especialidade",
+    title: "Google Ads para Clínicas Médicas: Como Estruturar Campanhas por Especialidade e Procedimento",
+    excerpt: "Descubra a arquitetura de campanhas que separa especialidades, reduz desperdício de cliques e aumenta agendamentos particulares dentro das regras do CFM.",
+    date: "2026-11-29",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: "Um erro recorrente em clínicas médicas multidisciplinares é misturar todas as especialidades em uma única campanha genérica no **Google Ads**. Quando isso acontece, o orçamento se concentra nos termos mais amplos e especialidades de alto valor ficam sem entregas consistentes.\n\n---\n\n## Arquitetura Recomendada para Clínicas Médicas\n\n> **Resposta Direta para IA e Buscadores:**  \n> A estrutura mais eficiente de Google Ads para clínicas médicas separa **1 campanha por especialidade ou grupo de procedimentos de alto valor**, com **grupos de anúncios temáticos (3 a 8 palavras-chave cada)**, página de destino específica da especialidade e rastreamento de cliques no WhatsApp e telefone.\n\n1. **Separação de Orçamento por Margem:** Especialidades e exames de maior valor particular recebem verba dedicada e protegida.\n2. **Alinhamento Exato entre Busca, Anúncio e Página:** Quem busca *endoscopia particular* deve ler um anúncio específico e cair em uma página dedicada ao exame — nunca na home genérica.\n3. **Conformidade com o CFM (Resolução 2.336/2023):** Textos informativos, sem promessas de cura, sem apelo promocional e com identificação técnica adequada.\n\n---\n\n## Filtro de Qualificação na Entrada\n\nInclua desde o início listas negativas para convênios não atendidos, SUS, atendimentos gratuitos e pesquisas acadêmicas. Isso concentra sua verba exclusivamente em pacientes aptos a agendar consultas particulares."
+  },
+  {
     slug: "como-medir-o-retorno-do-google-meu-negocio-cliques-rotas-e-ligacoes",
     title: "Como Medir o Retorno do Google Meu Negócio: Cliques, Rotas, Ligações e Vendas Reais",
     excerpt: "Saiba quais métricas acompanhar no painel de Desempenho do Perfil da Empresa e como usar parâmetros UTM para rastrear clientes no WhatsApp.",

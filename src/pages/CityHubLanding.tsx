@@ -15,6 +15,62 @@ interface CityMeta {
 }
 
 const CITIES_METADATA: Record<string, CityMeta> = {
+  "uberaba": {
+    name: "Uberaba",
+    state: "Minas Gerais",
+    uf: "MG",
+    regiao: "no polo de serviços, medicina e agronegócio do Triângulo Mineiro",
+    descriptionSnippet: "em Uberaba e no Triângulo Mineiro (MG)",
+  },
+  "franca": {
+    name: "Franca",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no polo industrial, médico e de serviços do nordeste paulista",
+    descriptionSnippet: "em Franca e nordeste do interior de São Paulo",
+  },
+  "itajai": {
+    name: "Itajaí",
+    state: "Santa Catarina",
+    uf: "SC",
+    regiao: "no maior polo portuário e logístico de Santa Catarina",
+    descriptionSnippet: "em Itajaí e Foz do Rio Itajaí (SC)",
+  },
+  "chapeco": {
+    name: "Chapecó",
+    state: "Santa Catarina",
+    uf: "SC",
+    regiao: "no principal polo econômico e médico do Oeste catarinense",
+    descriptionSnippet: "em Chapecó e no Oeste de Santa Catarina",
+  },
+  "cascavel": {
+    name: "Cascavel",
+    state: "Paraná",
+    uf: "PR",
+    regiao: "na capital do Oeste paranaense e polo de saúde e agronegócio",
+    descriptionSnippet: "em Cascavel e região Oeste do Paraná",
+  },
+  "novo-hamburgo": {
+    name: "Novo Hamburgo",
+    state: "Rio Grande do Sul",
+    uf: "RS",
+    regiao: "no polo econômico e comercial do Vale dos Sinos",
+    descriptionSnippet: "em Novo Hamburgo e no Vale dos Sinos (RS)",
+  },
+  "santa-maria": {
+    name: "Santa Maria",
+    state: "Rio Grande do Sul",
+    uf: "RS",
+    regiao: "no polo universitário, médico e militar da Região Central gaúcha",
+    descriptionSnippet: "em Santa Maria e Região Central do Rio Grande do Sul",
+  },
+  "rio-de-janeiro": {
+    name: "Rio de Janeiro",
+    state: "Rio de Janeiro",
+    uf: "RJ",
+    regiao: "na capital fluminense e segundo maior polo de serviços do Brasil",
+    descriptionSnippet: "no Rio de Janeiro (Zona Sul, Barra, Tijuca e Centro)",
+  },
   "pelotas": {
     name: "Pelotas",
     state: "Rio Grande do Sul",

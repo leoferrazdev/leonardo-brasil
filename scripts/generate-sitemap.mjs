@@ -152,6 +152,14 @@ function generateSitemap() {
 
   // City Hubs das Capitais e Polos Prioritários
   const priorityCities = [
+    "uberaba",
+    "franca",
+    "itajai",
+    "chapeco",
+    "cascavel",
+    "novo-hamburgo",
+    "santa-maria",
+    "rio-de-janeiro",
     "pelotas",
     "bauru",
     "jundiai",
