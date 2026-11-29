@@ -248,6 +248,121 @@ export default function App() {
           </div>
         </section>
 
+        {/* PROVA SOCIAL REAL: FEEDBACK ESPONTÂNEO NO WHATSAPP */}
+        <section aria-labelledby="resultado-whatsapp" className="border-b border-line bg-gradient-to-b from-panel/30 to-ink py-16 sm:py-20 relative overflow-hidden">
+          <div className="absolute inset-0 pointer-events-none" style={{ background: "radial-gradient(40% 40% at 80% 50%, rgba(37,211,102,0.08), transparent 70%), radial-gradient(40% 40% at 20% 30%, rgba(59,130,246,0.1), transparent 70%)" }} />
+          
+          <div className="relative mx-auto max-w-6xl px-5 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            {/* COLUNA ESQUERDA: COPYWRITING & DESTAQUE DA FRASE */}
+            <div className="lg:col-span-7">
+              <span className="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-bold text-emerald-400">
+                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                Prova Real no WhatsApp · Resultado Direto
+              </span>
+
+              <h2 id="resultado-whatsapp" className="mt-4 text-3xl sm:text-4xl font-black tracking-tight text-balance leading-[1.15]">
+                O que acontece quando seu perfil assume o <span className="text-accent-400">Top 3 do Google Maps</span>:
+              </h2>
+
+              {/* CARD DE DESTAQUE COM O TEXTO EXATO DO CLIENTE */}
+              <div className="mt-6 rounded-2xl border border-line-strong bg-panel/80 backdrop-blur-sm p-6 sm:p-7 relative overflow-hidden shadow-2xl">
+                <div className="absolute top-0 right-0 translate-x-2 -translate-y-2 text-7xl font-serif text-accent/10 select-none pointer-events-none">
+                  “
+                </div>
+                
+                <p className="text-2xl sm:text-3xl font-black text-text tracking-tight leading-snug">
+                  “<span className="text-emerald-400 font-extrabold underline decoration-emerald-500/40 decoration-wavy underline-offset-4">Bombou de serviço hoje</span> 🙏”
+                </p>
+
+                <p className="mt-3 text-sm text-muted leading-relaxed">
+                  Mensagem real recebida de cliente logo após as correções cirúrgicas de categorias, palavras-chave de SEO local e blindagem do Perfil da Empresa no Google.
+                </p>
+
+                <div className="mt-5 flex items-center justify-between pt-4 border-t border-line gap-4">
+                  <div className="flex items-center gap-3">
+                    <div className="w-10 h-10 rounded-full bg-emerald-500/20 border border-emerald-500/30 grid place-items-center text-emerald-400 font-black text-xs shrink-0">
+                      AC
+                    </div>
+                    <div>
+                      <p className="text-sm font-bold text-text">Mecânica Angelo Car</p>
+                      <p className="text-xs text-muted">Negócio Local · Porto Alegre / RS</p>
+                    </div>
+                  </div>
+                  <span className="hidden sm:inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-full border border-emerald-500/20">
+                    <Check className="w-3.5 h-3.5" /> Cliente Verificado
+                  </span>
+                </div>
+              </div>
+
+              {/* BENEFÍCIOS TANGÍVEIS */}
+              <div className="mt-6 grid sm:grid-cols-3 gap-4 text-xs font-semibold text-muted">
+                <div className="flex items-center gap-2 rounded-xl border border-line/60 bg-panel/40 p-3">
+                  <span className="text-emerald-400 font-black">⚡</span>
+                  <span>Clientes prontos para comprar</span>
+                </div>
+                <div className="flex items-center gap-2 rounded-xl border border-line/60 bg-panel/40 p-3">
+                  <span className="text-accent-400 font-black">📍</span>
+                  <span>Busca espontânea no bairro</span>
+                </div>
+                <div className="flex items-center gap-2 rounded-xl border border-line/60 bg-panel/40 p-3">
+                  <span className="text-gold font-black">💬</span>
+                  <span>Contato direto no WhatsApp</span>
+                </div>
+              </div>
+
+              <div className="mt-8 flex flex-col sm:flex-row gap-4 items-stretch sm:items-center">
+                <a
+                  href={WA_DIAG}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex justify-center items-center gap-2.5 rounded-full bg-[#25D366] px-7 py-4 text-sm sm:text-base font-bold text-white hover:bg-[#1ebe5b] transition-all active:scale-95 shadow-[0_0_30px_rgba(37,211,102,0.35)]"
+                >
+                  <WhatsApp className="w-5 h-5" /> Quero esse resultado na minha empresa
+                </a>
+                <span className="text-xs text-muted text-center sm:text-left">
+                  Diagnóstico preliminar sem custo direto comigo.
+                </span>
+              </div>
+            </div>
+
+            {/* COLUNA DIREITA: MOCKUP DO SMARTPHONE COM O PRINT REAL */}
+            <div className="lg:col-span-5 flex justify-center">
+              <div className="relative w-full max-w-[320px] sm:max-w-[340px]">
+                {/* Glow decorativo */}
+                <div className="absolute -inset-3 rounded-[2.5rem] bg-emerald-500/15 blur-2xl pointer-events-none" />
+
+                {/* Moldura do Celular */}
+                <div className="relative rounded-[2.25rem] p-2.5 sm:p-3 border-2 border-line-strong bg-[#0b101c] shadow-2xl">
+                  {/* Ilha / Speaker */}
+                  <div className="mx-auto mb-2 h-4 w-28 rounded-full bg-line/80 flex items-center justify-center">
+                    <span className="h-1.5 w-10 rounded-full bg-line-strong" />
+                  </div>
+
+                  <div className="relative rounded-[1.75rem] overflow-hidden border border-line bg-ink aspect-[9/18]">
+                    <img
+                      src="/depoimentos/angelo_car.png"
+                      alt="Print do WhatsApp com feedback do cliente Angelo Car: Bombou de serviço hoje"
+                      className="w-full h-full object-cover object-top"
+                      loading="lazy"
+                    />
+
+                    {/* Tag de Destaque Flutuante sobre o Print */}
+                    <div className="absolute bottom-12 left-3 right-3 p-3 rounded-xl bg-ink/90 border border-emerald-500/50 backdrop-blur-md shadow-2xl">
+                      <div className="flex items-center gap-1.5">
+                        <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
+                        <p className="text-[10px] font-bold text-emerald-300 uppercase tracking-wider">Destaque do Cliente</p>
+                      </div>
+                      <p className="mt-1 text-xs sm:text-sm font-black text-white">
+                        “Bombou de serviço hoje 🙏”
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* ENTREGA REAL: RAIO-X INTERATIVO */}
         <section aria-labelledby="raio-x-na-pratica" className="mx-auto max-w-6xl px-5 pt-16">
           <div className="grid items-center gap-8 rounded-3xl border border-line bg-panel p-6 sm:p-8 lg:grid-cols-2 lg:p-10">
