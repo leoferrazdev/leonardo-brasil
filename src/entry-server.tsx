@@ -25,6 +25,8 @@ import GoogleMeuNegocioNicheHub from "./pages/GoogleMeuNegocioNicheHub";
 import GoogleMeuNegocioLocalLanding from "./pages/GoogleMeuNegocioLocalLanding";
 import GestaoGoogleMeuNegocio from "./pages/GestaoGoogleMeuNegocio";
 import CriarVerificarGoogleMeuNegocio from "./pages/CriarVerificarGoogleMeuNegocio";
+import CorrigirLocalizacaoFotoGoogleMaps from "./pages/CorrigirLocalizacaoFotoGoogleMaps";
+import NaoConsigoVerificarGoogleMeuNegocio from "./pages/NaoConsigoVerificarGoogleMeuNegocio";
 import GoogleAdsLanding from "./pages/GoogleAdsLanding";
 import GoogleAdsNicheHub from "./pages/GoogleAdsNicheHub";
 import GoogleAdsEGmn from "./pages/GoogleAdsEGmn";
@@ -93,6 +95,8 @@ export function render(url: string): { appHtml: string; head: string } {
           {/* Serviços Específicos de Google Meu Negócio */}
           <Route path="/gestao-google-meu-negocio" element={<GestaoGoogleMeuNegocio />} />
           <Route path="/criar-e-verificar-google-meu-negocio" element={<CriarVerificarGoogleMeuNegocio />} />
+          <Route path="/corrigir-localizacao-e-foto-google-maps" element={<CorrigirLocalizacaoFotoGoogleMaps />} />
+          <Route path="/nao-consigo-verificar-google-meu-negocio" element={<NaoConsigoVerificarGoogleMeuNegocio />} />
 
           {/* Vertical 5: Google Ads & Tráfego Pago Local */}
           <Route path="/google-ads" element={<GoogleAdsLanding />} />

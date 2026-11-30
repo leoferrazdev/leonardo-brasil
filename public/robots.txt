@@ -1,6 +1,52 @@
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /crm/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /crm/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /crm/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /crm/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /crm/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /crm/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /crm/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /crm/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /crm/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /crm/
+
+User-agent: bingbot
+Allow: /
+Disallow: /crm/
+
 User-agent: *
 Allow: /
+Disallow: /crm/
 
-Content-Signal: ai-train=no, search=yes, ai-input=no
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 Sitemap: https://leobrasil.com.br/sitemap.xml
+Sitemap: https://leobrasil.com.br/sitemap-core.xml

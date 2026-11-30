@@ -51,6 +51,8 @@ function buildRoutes() {
     "/especialista-google-maps",
     "/gestao-google-meu-negocio",
     "/criar-e-verificar-google-meu-negocio",
+    "/corrigir-localizacao-e-foto-google-maps",
+    "/nao-consigo-verificar-google-meu-negocio",
     "/recuperar-perfil-suspenso-google",
     "/auditoria-perfil-google",
     "/google-meu-negocio/medicos-cfm",

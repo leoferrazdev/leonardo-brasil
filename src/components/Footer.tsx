@@ -34,6 +34,16 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link to="/corrigir-localizacao-e-foto-google-maps" className="hover:text-accent transition-colors font-medium text-text">
+                  Corrigir Localização e Foto no Maps
+                </Link>
+              </li>
+              <li>
+                <Link to="/nao-consigo-verificar-google-meu-negocio" className="hover:text-accent transition-colors font-medium text-text">
+                  Não Consigo Verificar Perfil
+                </Link>
+              </li>
+              <li>
                 <Link to="/consultor-google-meu-negocio" className="hover:text-accent transition-colors">
                   Consultor Google Meu Negócio
                 </Link>
@@ -302,10 +312,12 @@ export function Footer() {
             </a>
           </div>
 
-          <div className="flex items-center gap-4 text-xs">
-            <a href="mailto:contato@leobrasil.com.br" className="hover:text-text transition-colors">contato@leobrasil.com.br</a>
+          <div className="flex flex-wrap items-center gap-4 text-xs">
+            <a href="https://wa.me/5551996737359" target="_blank" rel="noreferrer" className="hover:text-accent transition-colors font-medium text-text">
+              WhatsApp: (51) 99673-7359
+            </a>
             <span className="text-line-strong">·</span>
-
+            <a href="mailto:contato@leobrasil.com.br" className="hover:text-text transition-colors">contato@leobrasil.com.br</a>
           </div>
         </div>
         
@@ -318,6 +330,10 @@ export function Footer() {
             <Link to="/google-meu-negocio" className="hover:text-accent text-accent transition-colors font-medium">Google Meu Negócio</Link>
             <span className="text-line-strong">·</span>
             <Link to="/otimizacao-google-meu-negocio" className="hover:text-accent transition-colors">Otimização Maps</Link>
+            <span className="text-line-strong">·</span>
+            <Link to="/corrigir-localizacao-e-foto-google-maps" className="hover:text-accent transition-colors">Localização e Foto no Maps</Link>
+            <span className="text-line-strong">·</span>
+            <Link to="/nao-consigo-verificar-google-meu-negocio" className="hover:text-accent transition-colors">Erro na Verificação</Link>
             <span className="text-line-strong">·</span>
             <Link to="/consultor-google-meu-negocio" className="hover:text-accent transition-colors">Consultor GMN</Link>
             <span className="text-line-strong">·</span>

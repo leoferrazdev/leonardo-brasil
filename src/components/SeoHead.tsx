@@ -63,6 +63,7 @@ export function SeoHead({
             url: "https://leobrasil.com.br",
             logo: "https://leobrasil.com.br/logo-completo.png",
             image: "https://leobrasil.com.br/logo-completo.png",
+            founder: { "@id": "https://leobrasil.com.br/#person" },
             telephone: "+55-51-99673-7359",
             email: "contato@leobrasil.com.br",
             taxID: "65.993.728/0001-07",
@@ -91,7 +92,7 @@ export function SeoHead({
               },
             ],
             description:
-              "Especialista em SEO Local e Google Meu Negócio: posicionamento no topo do Google Maps, atração de clientes locais e otimização de perfil comercial.",
+              "Especialista em SEO Local, Google Meu Negócio e Google Ads: posicionamento no topo do Google Maps, gestão de anúncios locais e captação de clientes via WhatsApp.",
             sameAs: [
               "https://www.linkedin.com/in/oleonardobrasil/",
               "https://www.instagram.com/oleonardobrasil/",
@@ -114,6 +115,15 @@ export function SeoHead({
               "Posicionamento no Topo das Buscas Locais",
               "Captação de Clientes Locais",
               "Generative Engine Optimization (GEO)",
+              "Correção de Localização e Pino no Google Maps",
+              "Correção de Foto de Fachada e Street View no Google Maps",
+              "Verificação por Vídeo do Google Meu Negócio",
+              "Desbloqueio de Verificação no Google Meu Negócio",
+              "Recuperação de Perfil Suspenso no Google",
+              "Remoção de Perfil Duplicado no Google Maps",
+              "Google Meu Negócio para Dentistas (CFO)",
+              "Google Meu Negócio para Médicos (CFM)",
+              "Google Meu Negócio para Advogados (OAB)",
             ],
             hasOfferCatalog: {
               "@type": "OfferCatalog",
@@ -123,8 +133,44 @@ export function SeoHead({
                   "@type": "Offer",
                   itemOffered: {
                     "@type": "Service",
+                    name: "Correção de Localização, Pino e Foto no Google Maps",
+                    description: "Ajuste técnico de marcador (pino), endereço oficial, foto da fachada e conflito de Street View no Google Maps sem causar suspensão.",
+                    url: "https://leobrasil.com.br/corrigir-localizacao-e-foto-google-maps",
+                  },
+                },
+                {
+                  "@type": "Offer",
+                  itemOffered: {
+                    "@type": "Service",
+                    name: "Resolução de Erro de Verificação no Google Meu Negócio",
+                    description: "Auditoria cadastral, roteiro técnico para verificação por vídeo e protocolo junto ao suporte para perfis travados ou reprovados.",
+                    url: "https://leobrasil.com.br/nao-consigo-verificar-google-meu-negocio",
+                  },
+                },
+                {
+                  "@type": "Offer",
+                  itemOffered: {
+                    "@type": "Service",
+                    name: "Criação e Verificação de Google Meu Negócio",
+                    description: "Cadastro blindado e aprovação na verificação por vídeo do Perfil da Empresa no Google para local físico ou área de atendimento.",
+                    url: "https://leobrasil.com.br/criar-e-verificar-google-meu-negocio",
+                  },
+                },
+                {
+                  "@type": "Offer",
+                  itemOffered: {
+                    "@type": "Service",
+                    name: "Recuperação de Perfil Suspenso no Google Meu Negócio",
+                    description: "Auditoria de conformidade com diretrizes, montagem de dossiê documental e apelação técnica para reativação de ficha suspensa.",
+                    url: "https://leobrasil.com.br/recuperar-perfil-suspenso-google",
+                  },
+                },
+                {
+                  "@type": "Offer",
+                  itemOffered: {
+                    "@type": "Service",
                     name: "Otimização de Google Meu Negócio",
-                    description: "Colocamos sua empresa nas 3 primeiras posições do Google Maps para atrair clientes prontos para comprar.",
+                    description: "Organização, melhoria técnica e acompanhamento do Perfil da Empresa no Google para apresentar informações claras e corretas na Pesquisa Google e no Google Maps.",
                     url: "https://leobrasil.com.br/google-meu-negocio",
                   },
                 },
@@ -181,6 +227,9 @@ export function SeoHead({
             "@id": "https://leobrasil.com.br/#person",
             name: "Leonardo Brasil",
             jobTitle: "Especialista em SEO Local, Google Meu Negócio e Google Ads",
+            url: "https://leobrasil.com.br",
+            telephone: "+55-51-99673-7359",
+            email: "contato@leobrasil.com.br",
             worksFor: { "@id": "https://leobrasil.com.br/#organization" },
             image: "https://leobrasil.com.br/avatar-leonardo-brasil.jpg",
             sameAs: [
@@ -198,6 +247,10 @@ export function SeoHead({
               "Gestão de Tráfego Pago Local",
               "SEO Programático Local",
               "Otimização de Conversão no Google",
+              "Verificação por Vídeo do Google Meu Negócio",
+              "Correção de Pino e Localização no Google Maps",
+              "Recuperação de Perfil Suspenso no Google",
+              "Conformidade CFO, CFM e OAB no Google",
             ],
           },
           {
@@ -206,6 +259,8 @@ export function SeoHead({
             name: "Leonardo Brasil — Especialista em Google Meu Negócio e Google Ads",
             url: "https://leobrasil.com.br",
             telephone: "+55-51-99673-7359",
+            email: "contato@leobrasil.com.br",
+            founder: { "@id": "https://leobrasil.com.br/#person" },
             address: {
               "@type": "PostalAddress",
               addressLocality: "Porto Alegre",

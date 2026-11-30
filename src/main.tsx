@@ -17,6 +17,8 @@ const GoogleMeuNegocioNicheHub = lazy(() => import("./pages/GoogleMeuNegocioNich
 const GoogleMeuNegocioLocalLanding = lazy(() => import("./pages/GoogleMeuNegocioLocalLanding"));
 const GestaoGoogleMeuNegocio = lazy(() => import("./pages/GestaoGoogleMeuNegocio"));
 const CriarVerificarGoogleMeuNegocio = lazy(() => import("./pages/CriarVerificarGoogleMeuNegocio"));
+const CorrigirLocalizacaoFotoGoogleMaps = lazy(() => import("./pages/CorrigirLocalizacaoFotoGoogleMaps"));
+const NaoConsigoVerificarGoogleMeuNegocio = lazy(() => import("./pages/NaoConsigoVerificarGoogleMeuNegocio"));
 const GoogleAdsLanding = lazy(() => import("./pages/GoogleAdsLanding"));
 const GoogleAdsEGmn = lazy(() => import("./pages/GoogleAdsEGmn"));
 const AuditoriaGoogleAds = lazy(() => import("./pages/AuditoriaGoogleAds"));
@@ -122,6 +124,8 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
             {/* Serviços Específicos de Google Meu Negócio */}
             <Route path="/gestao-google-meu-negocio" element={<GestaoGoogleMeuNegocio />} />
             <Route path="/criar-e-verificar-google-meu-negocio" element={<CriarVerificarGoogleMeuNegocio />} />
+            <Route path="/corrigir-localizacao-e-foto-google-maps" element={<CorrigirLocalizacaoFotoGoogleMaps />} />
+            <Route path="/nao-consigo-verificar-google-meu-negocio" element={<NaoConsigoVerificarGoogleMeuNegocio />} />
 
             {/* Silo Completo de Prestação de Serviços de Google Ads */}
             <Route path="/google-ads" element={<GoogleAdsLanding />} />

@@ -1,0 +1,70 @@
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+import path from 'node:path';
+import test from 'node:test';
+import { fileURLToPath } from 'node:url';
+
+const ROOT_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+function readRepoFile(relativePath) {
+  return readFileSync(path.join(ROOT_DIR, relativePath), 'utf8');
+}
+
+test('robots.txt explicitly allows AI search and citation bots without blocking ai-input', () => {
+  const robots = readRepoFile('public/robots.txt');
+  for (const bot of [
+    'OAI-SearchBot',
+    'ChatGPT-User',
+    'GPTBot',
+    'PerplexityBot',
+    'Claude-SearchBot',
+    'Google-Extended',
+  ]) {
+    assert.ok(robots.includes(`User-agent: ${bot}`), `Missing bot rule for ${bot}`);
+  }
+  assert.ok(robots.includes('ai-input=yes'), 'robots.txt must declare ai-input=yes');
+  assert.equal(robots.includes('ai-input=no'), false, 'robots.txt must not block ai-input');
+});
+
+test('llms.txt and llms-full.txt expose direct WhatsApp contact and acute pain-point routes', () => {
+  const llms = readRepoFile('public/llms.txt');
+  const llmsFullPath = path.join(ROOT_DIR, 'public', 'llms-full.txt');
+  assert.equal(existsSync(llmsFullPath), true, 'Missing public/llms-full.txt');
+  const llmsFull = readRepoFile('public/llms-full.txt');
+
+  for (const [label, content] of [
+    ['llms.txt', llms],
+    ['llms-full.txt', llmsFull],
+  ]) {
+    assert.ok(content.includes('(51) 99673-7359'), `${label} must include visible phone`);
+    assert.ok(content.includes('https://wa.me/5551996737359'), `${label} must include wa.me link`);
+    assert.ok(
+      content.includes('/corrigir-localizacao-e-foto-google-maps'),
+      `${label} must link to /corrigir-localizacao-e-foto-google-maps`
+    );
+    assert.ok(
+      content.includes('/nao-consigo-verificar-google-meu-negocio'),
+      `${label} must link to /nao-consigo-verificar-google-meu-negocio`
+    );
+  }
+});
+
+test('IndexNow verification key file exists with expected exact key', () => {
+  const keyFile = path.join(ROOT_DIR, 'public', 'a7f4e92c1b8d40539e6c2a1f8d3b7e40.txt');
+  assert.equal(existsSync(keyFile), true, 'Missing IndexNow key file');
+  assert.equal(readFileSync(keyFile, 'utf8').trim(), 'a7f4e92c1b8d40539e6c2a1f8d3b7e40');
+});
+
+test('Footer exposes visible WhatsApp phone and acute pain-point links', () => {
+  const footer = readRepoFile('src/components/Footer.tsx');
+  assert.ok(footer.includes('(51) 99673-7359'), 'Footer must display visible WhatsApp number');
+  assert.ok(footer.includes('/corrigir-localizacao-e-foto-google-maps'));
+  assert.ok(footer.includes('/nao-consigo-verificar-google-meu-negocio'));
+});
+
+test('SeoHead links founder Person and includes new rescue services in hasOfferCatalog', () => {
+  const seoHead = readRepoFile('src/components/SeoHead.tsx');
+  assert.match(seoHead, /founder:\s*\{\s*"@id":\s*"https:\/\/leobrasil\.com\.br\/#person"\s*\}/);
+  assert.ok(seoHead.includes('https://leobrasil.com.br/corrigir-localizacao-e-foto-google-maps'));
+  assert.ok(seoHead.includes('https://leobrasil.com.br/nao-consigo-verificar-google-meu-negocio'));
+});

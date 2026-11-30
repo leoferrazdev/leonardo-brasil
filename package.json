@@ -12,6 +12,8 @@
     "test": "node --test server/*.test.mjs",
     "verify": "npm run typecheck && npm run build && npm test",
     "verify:porto-alegre": "node scripts/verify-porto-alegre-digital.mjs",
+    "indexnow": "node scripts/ping-indexnow.mjs",
+    "indexnow:dry": "node scripts/ping-indexnow.mjs --dry-run",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"
   },
