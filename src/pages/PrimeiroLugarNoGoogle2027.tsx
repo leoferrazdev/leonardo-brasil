@@ -172,7 +172,7 @@ export default function PrimeiroLugarNoGoogle2027() {
   };
 
   return (
-    <div className="min-h-screen bg-white text-text selection:bg-accent selection:text-white">
+    <div className="min-h-screen bg-ink text-text selection:bg-accent selection:text-white">
       <SeoHead
         title="Google Maps 2027: Como Ficar em Primeiro Lugar no Google | Leonardo Brasil"
         description="Descubra como colocar sua empresa em primeiro lugar no Google Maps em 2027. Técnicas avançadas de SEO Local, algoritmos de IA (GEO), Perfil da Empresa e conversão no WhatsApp."
@@ -182,10 +182,10 @@ export default function PrimeiroLugarNoGoogle2027() {
       />
 
       {/* HEADER */}
-      <header className="sticky top-0 z-40 border-b border-line bg-white/80 backdrop-blur-xl">
+      <header className="sticky top-0 z-40 border-b border-line bg-ink/80 backdrop-blur-xl">
         <div className="mx-auto max-w-6xl px-5 h-16 flex items-center justify-between gap-4">
           <Link to="/" className="flex items-center gap-2 group">
-            <span className="font-semibold text-lg text-[#111111] group-hover:text-accent transition-colors">
+            <span className="font-semibold text-lg text-white group-hover:text-accent transition-colors">
               Leonardo Brasil
             </span>
             <span className="text-xs px-2 py-0.5 rounded-full bg-accent/10 border border-accent/20 text-accent font-medium">
@@ -305,7 +305,7 @@ export default function PrimeiroLugarNoGoogle2027() {
             <div className="overflow-x-auto">
               <table className="w-full text-left text-xs sm:text-sm">
                 <thead>
-                  <tr className="border-b border-line bg-white/60 text-[#111111] font-semibold">
+                  <tr className="border-b border-line bg-panel/60 text-text font-semibold">
                     <th className="p-4">Dimensão</th>
                     <th className="p-4 text-text-muted">SEO do Passado</th>
                     <th className="p-4 text-accent">Novo Primeiro Lugar (2027)</th>
@@ -314,9 +314,9 @@ export default function PrimeiroLugarNoGoogle2027() {
                 <tbody className="divide-y divide-line/60">
                   {COMPARATIVO_EVOLUCAO.map((row, idx) => (
                     <tr key={idx} className="hover:bg-ink-card/40 transition-colors">
-                      <td className="p-4 font-semibold text-[#111111] whitespace-nowrap">{row.criterio}</td>
+                      <td className="p-4 font-semibold text-text whitespace-nowrap">{row.criterio}</td>
                       <td className="p-4 text-text-muted">{row.passado}</td>
-                      <td className="p-4 text-[#1E7E34] font-medium">{row.cenario2027}</td>
+                      <td className="p-4 text-emerald-400 font-medium">{row.cenario2027}</td>
                     </tr>
                   ))}
                 </tbody>

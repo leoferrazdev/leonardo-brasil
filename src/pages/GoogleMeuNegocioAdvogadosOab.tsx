@@ -41,7 +41,7 @@ export default function GoogleMeuNegocioAdvogadosOab() {
   };
 
   return (
-    <div className="min-h-screen bg-white text-text selection:bg-accent selection:text-white">
+    <div className="min-h-screen bg-ink text-text selection:bg-accent selection:text-white">
       <SeoHead
         title="Google Meu Negócio para Advogados — Provimento 205/2021 OAB | Leonardo Brasil"
         description="Atraia clientes para seu escritório de advocacia no Google Maps com sobriedade. Posicionamento no Top 3 dentro das normas do Provimento 205/2021 da OAB."
@@ -51,7 +51,7 @@ export default function GoogleMeuNegocioAdvogadosOab() {
       />
 
       {/* HEADER */}
-      <header className="sticky top-0 z-40 border-b border-line bg-white/80 backdrop-blur-xl">
+      <header className="sticky top-0 z-40 border-b border-line bg-ink/80 backdrop-blur-xl">
         <div className="mx-auto max-w-6xl px-5 h-16 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2.5 font-extrabold tracking-tight hover:text-accent transition-colors">
             <span className="grid place-items-center w-8 h-8 rounded-lg bg-accent/15 border border-accent/30">
@@ -163,9 +163,9 @@ export default function GoogleMeuNegocioAdvogadosOab() {
         </section>
 
         {/* CTA FINAL */}
-        <section className="py-16 border-t border-line bg-white text-center">
+        <section className="py-16 border-t border-line bg-ink text-center">
           <div className="mx-auto max-w-3xl px-5">
-            <h2 className="text-3xl font-black tracking-tight text-[#111111]">
+            <h2 className="text-3xl font-black tracking-tight text-text">
               Pronto para colocar sua banca de advocacia no topo do Google Maps?
             </h2>
             <p className="mt-4 text-muted text-base max-w-xl mx-auto">

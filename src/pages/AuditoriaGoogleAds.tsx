@@ -144,7 +144,7 @@ export default function AuditoriaGoogleAds() {
   ];
 
   return (
-    <div className="min-h-screen bg-white text-text font-sans">
+    <div className="min-h-screen bg-ink text-text font-sans">
       <SeoHead
         title="Auditoria de Google Ads e Tráfego Pago: Elimine Desperdício e Reduza seu CPL | Leonardo Brasil"
         description="Auditoria técnica de Google Ads e tráfego pago para negócios locais. Identifique ralos de orçamento, termos de pesquisa negativos, segmentação geográfica e rastreamento no WhatsApp."
@@ -153,7 +153,7 @@ export default function AuditoriaGoogleAds() {
         schema={schema}
       />
 
-      <header className="sticky top-0 z-40 border-b border-line bg-white/90 backdrop-blur-xl">
+      <header className="sticky top-0 z-40 border-b border-line bg-ink/80 backdrop-blur-xl">
         <div className="mx-auto max-w-6xl px-5 h-16 flex items-center justify-between gap-4">
           <Link to="/" className="flex items-center gap-2 font-black text-lg tracking-tight text-text hover:text-accent transition-colors">
             <span className="w-2.5 h-2.5 rounded-full bg-accent"></span>
@@ -177,7 +177,7 @@ export default function AuditoriaGoogleAds() {
       </header>
 
       <main>
-        <section className="border-b border-line py-20 md:py-24 bg-gradient-to-b from-amber-50/60 to-white">
+        <section className="border-b border-line py-20 md:py-24 bg-gradient-to-b from-amber-500/10 via-ink to-ink">
           <div className="mx-auto max-w-4xl px-5 text-center">
             <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#8A6400] bg-amber-100 px-4 py-1.5 rounded-full border border-amber-200 mb-6">
               Auditoria Técnica Independente · Google Ads
@@ -212,8 +212,8 @@ export default function AuditoriaGoogleAds() {
                       onClick={() => toggleItem(item.id)}
                       className={`w-full text-left rounded-2xl border p-4 transition-all ${
                         isSelected
-                          ? "border-amber-400 bg-amber-50"
-                          : "border-line bg-white hover:border-accent/50"
+                          ? "border-amber-400/40 bg-amber-500/10"
+                          : "border-line bg-panel hover:border-accent/50"
                       }`}
                     >
                       <div className="flex items-start gap-3">
@@ -234,7 +234,7 @@ export default function AuditoriaGoogleAds() {
                 })}
               </div>
 
-              <div className="mt-8 rounded-2xl border border-blue-200 bg-blue-50/70 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+              <div className="mt-8 rounded-2xl border border-accent/30 bg-accent/10 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
                 <div>
                   <p className="text-xs uppercase tracking-wider font-bold text-muted">Índice de Vazamento de Verba</p>
                   <p className="text-3xl font-black text-accent mt-1">{riskScore} / 100</p>
@@ -253,7 +253,7 @@ export default function AuditoriaGoogleAds() {
           </div>
         </section>
 
-        <section className="py-20 border-b border-line bg-white">
+        <section className="py-20 border-b border-line bg-panel">
           <div className="mx-auto max-w-6xl px-5">
             <div className="max-w-2xl mb-12">
               <span className="text-xs font-bold uppercase tracking-widest text-accent">Profundidade Técnica</span>
@@ -262,8 +262,8 @@ export default function AuditoriaGoogleAds() {
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {PONTOS_AUDITORIA.map((p) => (
-                <div key={p.n} className="ui-card p-6">
-                  <span className="text-xs font-black text-[#8A6400]">{p.n}</span>
+                <div key={p.n} className="rounded-2xl border border-line bg-ink/60 p-6">
+                  <span className="text-xs font-black text-gold">{p.n}</span>
                   <h3 className="text-lg font-bold text-text mt-2 mb-2">{p.titulo}</h3>
                   <p className="text-sm text-muted leading-relaxed">{p.desc}</p>
                 </div>
@@ -272,12 +272,12 @@ export default function AuditoriaGoogleAds() {
           </div>
         </section>
 
-        <section className="py-20 bg-white">
+        <section className="py-20 bg-ink">
           <div className="mx-auto max-w-3xl px-5">
             <h2 className="text-2xl sm:text-3xl font-black text-center mb-10 text-text">Perguntas Frequentes</h2>
             <div className="space-y-3">
               {FAQ.map((item, idx) => (
-                <div key={item.q} className="ui-card overflow-hidden">
+                <div key={item.q} className="rounded-2xl border border-line bg-panel overflow-hidden">
                   <button
                     type="button"
                     onClick={() => setOpenFaq(openFaq === idx ? null : idx)}

@@ -436,7 +436,7 @@ export default function CityHubLanding() {
   };
 
   return (
-    <div className="min-h-screen bg-white text-text font-sans selection:bg-accent selection:text-white">
+    <div className="min-h-screen bg-ink text-text font-sans selection:bg-accent selection:text-white">
       <SeoHead
         title={pageTitle}
         description={pageDesc}
@@ -446,7 +446,7 @@ export default function CityHubLanding() {
       />
 
       {/* HEADER */}
-      <header className="sticky top-0 z-40 border-b border-line bg-white/80 backdrop-blur-xl">
+      <header className="sticky top-0 z-40 border-b border-line bg-ink/80 backdrop-blur-xl">
         <div className="mx-auto max-w-6xl px-5 h-16 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2.5 font-extrabold tracking-tight hover:text-accent transition-colors">
             <span className="grid place-items-center w-8 h-8 rounded-lg bg-accent/15 border border-accent/30">
@@ -504,7 +504,7 @@ export default function CityHubLanding() {
               </a>
               <Link
                 to="/auditoria-perfil-google"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl border border-line bg-white px-7 py-4 text-sm font-bold text-text hover:border-accent transition-all"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-xl border border-line bg-panel px-7 py-4 text-sm font-bold text-text hover:border-accent transition-all"
               >
                 Fazer Raio-X Gratuito do Perfil
               </Link>
@@ -605,7 +605,7 @@ export default function CityHubLanding() {
                 <Link
                   key={niche.slug}
                   to={`/google-meu-negocio/${niche.slug}/${cityInfo.uf.toLowerCase()}/${slug}`}
-                  className="rounded-xl border border-line bg-white p-4 hover:border-accent hover:shadow-sm transition-all flex items-center gap-3"
+                  className="rounded-xl border border-line bg-panel p-4 hover:border-accent hover:shadow-sm transition-all flex items-center gap-3"
                 >
                   <span className="w-2 h-2 rounded-full bg-accent" />
                   <span className="text-sm font-semibold text-text">
