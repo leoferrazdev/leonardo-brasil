@@ -15,6 +15,62 @@ interface CityMeta {
 }
 
 const CITIES_METADATA: Record<string, CityMeta> = {
+  "campos-dos-goytacazes": {
+    name: "Campos dos Goytacazes",
+    state: "Rio de Janeiro",
+    uf: "RJ",
+    regiao: "no principal polo econômico, médico e universitário do Norte Fluminense",
+    descriptionSnippet: "em Campos dos Goytacazes e Norte Fluminense (RJ)",
+  },
+  "vila-velha": {
+    name: "Vila Velha",
+    state: "Espírito Santo",
+    uf: "ES",
+    regiao: "no maior mercado residencial, médico e de serviços da Grande Vitória",
+    descriptionSnippet: "em Vila Velha e região metropolitana de Vitória (ES)",
+  },
+  "feira-de-santana": {
+    name: "Feira de Santana",
+    state: "Bahia",
+    uf: "BA",
+    regiao: "no maior entroncamento comercial, médico e rodoviário do interior da Bahia",
+    descriptionSnippet: "em Feira de Santana e centro-norte baiano",
+  },
+  "contagem": {
+    name: "Contagem",
+    state: "Minas Gerais",
+    uf: "MG",
+    regiao: "no principal eixo industrial, logístico e comercial da Região Metropolitana de Belo Horizonte",
+    descriptionSnippet: "em Contagem e região metropolitana de Belo Horizonte (MG)",
+  },
+  "osasco": {
+    name: "Osasco",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no grande polo corporativo, financeiro e de serviços da Zona Oeste da Grande São Paulo",
+    descriptionSnippet: "em Osasco e Zona Oeste da Grande São Paulo",
+  },
+  "santo-andre": {
+    name: "Santo André",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no polo comercial, médico e residencial de alto padrão do ABC Paulista",
+    descriptionSnippet: "em Santo André e região do Grande ABC (SP)",
+  },
+  "sao-bernardo-do-campo": {
+    name: "São Bernardo do Campo",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no coração econômico e industrial do Grande ABC Paulista",
+    descriptionSnippet: "em São Bernardo do Campo e no Grande ABC (SP)",
+  },
+  "guarulhos": {
+    name: "Guarulhos",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "na segunda maior cidade paulista e maior polo logístico e industrial da Grande São Paulo",
+    descriptionSnippet: "em Guarulhos e região metropolitana de São Paulo",
+  },
   "uberaba": {
     name: "Uberaba",
     state: "Minas Gerais",

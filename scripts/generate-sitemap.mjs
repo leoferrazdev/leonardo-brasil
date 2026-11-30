@@ -152,6 +152,14 @@ function generateSitemap() {
 
   // City Hubs das Capitais e Polos Prioritários
   const priorityCities = [
+    "campos-dos-goytacazes",
+    "vila-velha",
+    "feira-de-santana",
+    "contagem",
+    "osasco",
+    "santo-andre",
+    "sao-bernardo-do-campo",
+    "guarulhos",
     "uberaba",
     "franca",
     "itajai",

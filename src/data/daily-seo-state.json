@@ -39,7 +39,15 @@
     "direito-medico",
     "direito-sucessorio",
     "engenharia-civil",
-    "piscinas-e-lazer"
+    "piscinas-e-lazer",
+    "angiologia",
+    "proctologia",
+    "periodontia",
+    "fonoaudiologia",
+    "direito-bancario",
+    "direito-digital",
+    "dedetizacao",
+    "vidracaria-alto-padrao"
   ],
   "publishedCityHubs": [
     "campinas",
@@ -81,7 +89,15 @@
     "chapeco",
     "itajai",
     "franca",
-    "uberaba"
+    "uberaba",
+    "guarulhos",
+    "sao-bernardo-do-campo",
+    "santo-andre",
+    "osasco",
+    "contagem",
+    "feira-de-santana",
+    "vila-velha",
+    "campos-dos-goytacazes"
   ],
   "publishedBlogSlugs": [
     "como-funciona-o-leilao-do-google-ads-para-negocios-locais",
@@ -123,7 +139,15 @@
     "como-usar-perguntas-e-respostas-no-google-meu-negocio-para-converter-mais",
     "remarketing-no-google-ads-para-negocios-locais-vale-a-pena-e-como-configurar",
     "como-reduzir-o-custo-por-lead-no-google-ads-sem-perder-qualidade",
-    "checklist-de-landing-page-de-alta-conversao-para-google-ads-local"
+    "checklist-de-landing-page-de-alta-conversao-para-google-ads-local",
+    "google-ads-para-psiquiatras-e-psicologos-captacao-etica-pacientes-particulares",
+    "como-configurar-rastreamento-de-conversao-whatsapp-google-ads-gtm",
+    "como-evitar-suspensao-por-pratica-comercial-inaceitavel-no-google-ads",
+    "google-meu-negocio-para-clinicas-odontologicas-como-destacar-especialidades",
+    "como-ganhar-autoridade-local-com-citacoes-e-diretorios-brasileiros",
+    "como-responder-avaliacoes-positivas-no-google-para-fortalecer-seo-local",
+    "google-ads-para-servicos-residenciais-como-filtrar-curiosos-por-ticket",
+    "como-estruturar-atendimento-comercial-no-whatsapp-para-leads-de-alto-ticket"
   ],
   "runs": [
     {
@@ -289,6 +313,39 @@
         "remarketing-no-google-ads-para-negocios-locais-vale-a-pena-e-como-configurar",
         "como-reduzir-o-custo-por-lead-no-google-ads-sem-perder-qualidade",
         "checklist-de-landing-page-de-alta-conversao-para-google-ads-local"
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T12:05:46.409Z",
+      "batchNiches": [
+        "angiologia",
+        "proctologia",
+        "periodontia",
+        "fonoaudiologia",
+        "direito-bancario",
+        "direito-digital",
+        "dedetizacao",
+        "vidracaria-alto-padrao"
+      ],
+      "batchCities": [
+        "guarulhos",
+        "sao-bernardo-do-campo",
+        "santo-andre",
+        "osasco",
+        "contagem",
+        "feira-de-santana",
+        "vila-velha",
+        "campos-dos-goytacazes"
+      ],
+      "batchBlog": [
+        "google-ads-para-psiquiatras-e-psicologos-captacao-etica-pacientes-particulares",
+        "como-configurar-rastreamento-de-conversao-whatsapp-google-ads-gtm",
+        "como-evitar-suspensao-por-pratica-comercial-inaceitavel-no-google-ads",
+        "google-meu-negocio-para-clinicas-odontologicas-como-destacar-especialidades",
+        "como-ganhar-autoridade-local-com-citacoes-e-diretorios-brasileiros",
+        "como-responder-avaliacoes-positivas-no-google-para-fortalecer-seo-local",
+        "google-ads-para-servicos-residenciais-como-filtrar-curiosos-por-ticket",
+        "como-estruturar-atendimento-comercial-no-whatsapp-para-leads-de-alto-ticket"
       ]
     }
   ]

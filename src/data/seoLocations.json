@@ -28120,6 +28120,38 @@
     {
       "slug": "piscinas-e-lazer",
       "nome": "Piscinas e Lazer"
+    },
+    {
+      "slug": "angiologia",
+      "nome": "Angiologia e Vascular"
+    },
+    {
+      "slug": "proctologia",
+      "nome": "Coloproctologia"
+    },
+    {
+      "slug": "periodontia",
+      "nome": "Periodontia"
+    },
+    {
+      "slug": "fonoaudiologia",
+      "nome": "Fonoaudiologia"
+    },
+    {
+      "slug": "direito-bancario",
+      "nome": "Direito Bancário"
+    },
+    {
+      "slug": "direito-digital",
+      "nome": "Direito Digital & LGPD"
+    },
+    {
+      "slug": "dedetizacao",
+      "nome": "Dedetização & Controle de Pragas"
+    },
+    {
+      "slug": "vidracaria-alto-padrao",
+      "nome": "Vidraçarias e Esquadrias"
     }
   ]
 }

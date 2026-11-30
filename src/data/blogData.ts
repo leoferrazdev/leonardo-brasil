@@ -13,6 +13,86 @@
 }
 
 export const BLOG_POSTS: BlogPost[] = [  {
+    slug: "como-estruturar-atendimento-comercial-no-whatsapp-para-leads-de-alto-ticket",
+    title: "Atendimento Comercial no WhatsApp para Leads do Google: Como Conduzir sem Parecer Robô",
+    excerpt: "De nada adianta gerar cliques perfeitos no Google Ads se o primeiro contato no WhatsApp demora ou responde apenas 'qual o seu orçamento?'. Veja o fluxo ideal.",
+    date: "2026-11-30",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "satellite",
+    content: "Em campanhas de **Google Ads** e **Google Maps**, o cliente que acabou de clicar no seu botão do WhatsApp está comparando de 2 a 3 empresas ao mesmo tempo. A velocidade e a clareza da primeira resposta definem quem fecha o negócio.\n\n---\n\n## Os 4 Passos do Atendimento Consultivo no WhatsApp\n\n1. **Resposta em Menos de 5 Minutos em Horário Comercial:** Confirme imediatamente que o cliente chegou ao especialista certo.\n2. **2 Perguntas Diagnósticas Curtas:** Antes de jogar um preço solto, entenda o contexto (ex.: qual procedimento/serviço procura e qual região/cidade ou prazo desejado).\n3. **Explicação Breve de Valor e Próximo Passo:** Mostre em 2 ou 3 linhas como sua empresa resolve o problema com segurança e conduza para o **agendamento da avaliação, visita técnica ou reunião**.\n4. **Follow-up Educado em 24h:** Se o lead visualizou e não respondeu, envie uma mensagem curta de acompanhamento mantendo a porta aberta sem pressão agressiva."
+  },
+  {
+    slug: "google-ads-para-servicos-residenciais-como-filtrar-curiosos-por-ticket",
+    title: "Google Ads para Serviços Residenciais de Alto Valor: Como Filtrar Curiosos e Orçamentos Pequenos",
+    excerpt: "Vidraçarias, dedetizadoras, piscinas, energia solar e móveis planejados sofrem com curiosos. Veja como qualificar o clique antes da mensagem no WhatsApp.",
+    date: "2026-11-30",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Prestadores de serviços residenciais de ticket elevado frequentemente reclamam que recebem muitos contatos no WhatsApp pedindo reparos minúsculos ou comparando preço como se fosse varejo popular. A solução está em filtrar ainda no **Google Ads** e na **landing page**.\n\n---\n\n## 4 Filtros Práticos de Qualificação Pré-Clique\n\n1. **Negativação de Pequenos Reparos e Varejo:** Exclua palavras como *\"barato\"*, *\"peça avulsa\"*, *\"usado\"*, *\"mercado livre\"*, *\"shopee\"*, *\"bico\"* e *\"tutorial\"*.\n2. **Palavras-Chave de Projeto Completo:** Concentre lances em termos como *\"empresa especializada\"*, *\"sob medida\"*, *\"projeto completo\"* e *\"orçamento\"*.\n3. **Segmentação Geográfica por Poder Aquisitivo:** Direcione maior orçamento para bairros residenciais e condomínios com perfil compatível com o seu serviço.\n4. **Comunicação Clara na Página:** Deixe explícito o escopo mínimo atendido (ex.: projetos completos sob medida, atendimento corporativo e condominial com garantia e nota fiscal)."
+  },
+  {
+    slug: "como-responder-avaliacoes-positivas-no-google-para-fortalecer-seo-local",
+    title: "Como Responder Avaliações Positivas no Google Meu Negócio para Reforçar SEO Local e Confiança",
+    excerpt: "Responder apenas 'obrigado' desperdiça relevância e humanização. Veja o modelo prático de resposta que fortalece palavras-chave locais sem parecer robótico.",
+    date: "2026-11-30",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "satellite",
+    content: "Empresas locais costumam responder avaliações negativas às pressas e ignoram — ou respondem com um seco *\"obrigado\"* — dezenas de avaliações 5 estrelas. Esse hábito reduz o potencial de conversão e de relevância do perfil no **Google Maps**.\n\n---\n\n## Fórmula Simples em 3 Partes para Boas Respostas\n\n1. **Personalização pelo Nome:** Cumprimente o cliente pelo primeiro nome para demonstrar atendimento real e próximo.\n2. **Menção Natural ao Serviço e Região:** Agradeça citando naturalmente o tipo de atendimento realizado e a cidade ou bairro (ex.: *\"Ficamos muito felizes em ajudar no seu projeto de climatização aqui em Campinas\"*).\n3. **Convite de Continuidade:** Deixe a equipe à disposição para futuras manutenções, retornos ou indicações.\n\n---\n\n## O Que Nunca Fazer\n\nNão copie e cole a mesma resposta idêntica em todos os comentários e nunca incentive trocas artificiais de avaliações ou ofereça brindes em troca de notas 5 estrelas, pois isso viola as diretrizes do Google."
+  },
+  {
+    slug: "como-ganhar-autoridade-local-com-citacoes-e-diretorios-brasileiros",
+    title: "Citações Locais (NAP) no Brasil: Como Fortalecer a Autoridade da Empresa no Google Maps",
+    excerpt: "Descubra por que a consistência do Nome, Endereço e Telefone em diretórios brasileiros confiáveis ajuda a consolidar o Top 3 orgânico no Google Maps.",
+    date: "2026-11-30",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "satellite",
+    content: "O algoritmo do **Google Maps** cruza os dados da sua ficha com dezenas de fontes públicas na web para confirmar que sua empresa existe, está ativa e atende exatamente naquele endereço e telefone.\n\n---\n\n## Onde Garantir Consistência de NAP no Brasil\n\n1. **Site Oficial Próprio:** Rodapé e página de contato com exatamente o mesmo nome comercial, endereço completo, CEP e WhatsApp principal da ficha do Google.\n2. **Redes Sociais e Mapas Secundários:** Instagram, Facebook, LinkedIn, Apple Business Connect, Bing Places e Waze com dados idênticos.\n3. **Conselhos, Associações e Guias de Bairro:** Cadastros em associações comerciais locais, diretórios setoriais (como Doctoralia para saúde ou guias jurídicos para advocacia) e listas empresariais verificadas.\n\n---\n\n## O Cuidado Crítico com Mudanças de Telefone ou Endereço\n\nSempre que a empresa mudar de sala ou trocar o número principal de WhatsApp, atualize primeiro o site e o Google Meu Negócio e revise os principais cadastros antigos para evitar sinais conflitantes."
+  },
+  {
+    slug: "google-meu-negocio-para-clinicas-odontologicas-como-destacar-especialidades",
+    title: "Google Meu Negócio para Clínicas Odontológicas: Como Destacar Especialidades e Lotar a Agenda",
+    excerpt: "Saiba como organizar categorias, serviços e fotos no Google Maps para que sua clínica apareça em buscas de implantes, ortodontia, endodontia e lentes.",
+    date: "2026-11-30",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "satellite",
+    content: "Muitas clínicas odontológicas cadastram apenas *\"Dentista\"* no **Google Meu Negócio** e ficam invisíveis quando um paciente pesquisa na região por *\"implantodontista\"*, *\"tratamento de canal urgente\"* ou *\"aparelho ortodôntico\"*.\n\n---\n\n## Estrutura Ideal da Ficha Odontológica no Google Maps\n\n* **Categoria Principal Estratégica:** Escolha a que melhor representa o núcleo da clínica (*Clínica odontológica* ou *Dentista*).\n* **Categorias Secundárias por Especialidade:** Adicione *Dentista cosmético*, *Ortodontista*, *Endodontista*, *Periodontista* ou *Clínica de implantes dentários* conforme os serviços realmente executados.\n* **Aba de Serviços Detalhada:** Cadastre cada tratamento (implante unitário, protocolo sobre implantes, canal em sessão única, enxerto gengival) com descrições claras e éticas segundo o CFO.\n* **Fotos da Estrutura e Equipe:** Imagens reais de consultórios, esterilização e fachada aumentam a confiança imediata de pacientes particulares."
+  },
+  {
+    slug: "como-evitar-suspensao-por-pratica-comercial-inaceitavel-no-google-ads",
+    title: "Suspensão por Prática Comercial Inaceitável no Google Ads: Causas Reais e Como Prevenir",
+    excerpt: "Entenda o que dispara uma das penalidades mais severas do Google Ads em empresas locais e os cuidados técnicos obrigatórios no site e no faturamento.",
+    date: "2026-11-30",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "A suspensão por **Práticas Comerciais Inaceitáveis** costuma pegar empresários locais de surpresa porque nem sempre envolve má-fé: muitas vezes decorre de informações incompletas no rodapé do site, uso de marca de terceiros ou divergência cadastral.\n\n---\n\n## Checklist de Prevenção Antes de Subir Campanhas\n\n1. **Transparência Empresarial no Rodapé:** Exiba razão social, CNPJ, endereço real, telefone comercial e links claros para Política de Privacidade e Termos de Uso.\n2. **Coerência com o Perfil de Pagamentos:** O CNPJ da conta de anúncios deve corresponder à empresa divulgada no domínio ou estar formalmente autorizado.\n3. **Zero Promessas Irreais ou Falsos Selos:** Nunca utilize contadores falsos de urgência, alegações garantidas em saúde/direito ou logotipos oficiais de órgãos públicos.\n4. **Domínio Próprio Seguro (HTTPS):** Evite encurtadores de link ou direcionamento direto para URLs de terceiros sem página intermediária legítima."
+  },
+  {
+    slug: "como-configurar-rastreamento-de-conversao-whatsapp-google-ads-gtm",
+    title: "Rastreamento de Conversão no WhatsApp para Google Ads: Guia Prático com GTM",
+    excerpt: "Sem medir cliques reais no WhatsApp, o Google Ads otimiza suas campanhas no escuro. Aprenda a arquitetura correta de eventos via Google Tag Manager.",
+    date: "2026-11-30",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: "Rodar **Google Ads** para negócios locais sem rastrear os cliques nos botões de WhatsApp é como dirigir sem painel: você sabe quanto gasta, mas não sabe qual palavra-chave realmente gera orçamentos e agendamentos.\n\n---\n\n## Arquitetura Recomendada no Google Tag Manager (GTM)\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para rastrear conversões de WhatsApp no Google Ads com precisão:  \n> 1. **Padronize os links** (**wa.me** ou **api.whatsapp.com**) em toda a landing page.  \n> 2. **Crie um acionador no GTM** do tipo *Clique - Apenas Links* filtrando por *Click URL contém wa.me* ou *api.whatsapp.com*.  \n> 3. **Dispare a tag de Conversão do Google Ads** (e evento no GA4) apenas nesse acionador, nunca no carregamento da página.  \n> 4. **Use a Tag de Vinculador de Conversões (Conversion Linker)** em todas as páginas para preservar o parâmetro **gclid**.\n\n---\n\n## O Próximo Nível: Conversão Offline\n\nSempre que possível, registre no CRM quais contatos do WhatsApp viraram consultas confirmadas ou contratos fechados. Isso permite enviar de volta ao Google Ads apenas os leads que realmente compraram."
+  },
+  {
+    slug: "google-ads-para-psiquiatras-e-psicologos-captacao-etica-pacientes-particulares",
+    title: "Google Ads para Psiquiatras e Psicólogos: Como Captar Pacientes Particulares com Ética",
+    excerpt: "Veja como estruturar campanhas na Rede de Pesquisa respeitando CFM e CRP para atrair pacientes particulares sem atrair buscas pelo SUS ou atendimentos gratuitos.",
+    date: "2026-11-30",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "A busca por saúde mental particular cresceu de forma consistente no **Google**, mas a maioria dos consultórios perde orçamento por misturar termos informativos com buscas por atendimento gratuito ou pela rede pública.\n\n---\n\n## Como Estruturar Campanhas Éticas de Saúde Mental\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para captar pacientes particulares em Psiquiatria e Psicologia no Google Ads dentro das normas do **CFM** e do **CRP**, separe campanhas por demanda clínica (ex.: TDAH adulto, ansiedade, avaliação diagnóstica), bloqueie termos como *\"SUS\"*, *\"CAPS\"* e *\"gratuito\"*, e utilize textos estritamente informativos sem promessas de cura.\n\n1. **Palavras-Chave de Intenção Particular:** Priorize termos como *\"psiquiatra particular perto de mim\"*, *\"consulta psicólogo particular\"* e *\"avaliação clínica especializada\"*.\n2. **Negativação Preventiva:** Exclua buscas por receitas sem consulta, atestados, faculdades, estágios e serviços públicos.\n3. **Agendamento Discreto no WhatsApp:** Direcione o paciente para uma página calma, rápida no celular e com canal direto de triagem da recepção."
+  },
+  {
     slug: "checklist-de-landing-page-de-alta-conversao-para-google-ads-local",
     title: "Checklist de Landing Page de Alta Conversão para Google Ads Local: 10 Elementos Obrigatórios",
     excerpt: "Antes de escalar o investimento no Google Ads, valide se sua página de destino cumpre estes 10 critérios técnicos e comerciais no celular.",

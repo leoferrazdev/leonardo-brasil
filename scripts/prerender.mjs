@@ -103,6 +103,14 @@ function buildRoutes() {
   const blogRoutes = blogSlugs.map((slug) => `/blog/${slug}`);
 
   const priorityCities = [
+    "campos-dos-goytacazes",
+    "vila-velha",
+    "feira-de-santana",
+    "contagem",
+    "osasco",
+    "santo-andre",
+    "sao-bernardo-do-campo",
+    "guarulhos",
     "uberaba",
     "franca",
     "itajai",

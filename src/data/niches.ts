@@ -13,6 +13,134 @@ export interface NicheData {
 
 export const NICHES: NicheData[] = [
   {
+    slug: "vidracaria-alto-padrao",
+    title: "Google Meu Negócio para Vidraçarias e Esquadrias | Leonardo Brasil",
+    description: "Coloque seu negócio de Vidraçarias e Esquadrias no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Vidraçarias e Esquadrias",
+    h1: "Sua empresa de Vidraçarias e Esquadrias fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Gere orçamentos de maior ticket para fechamento de sacadas, esquadrias de alumínio termoacústicas, fachadas pele de vidro, espelhos e box sob medida.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Vidraçarias e Esquadrias",
+    waMessage: "Olá, Leonardo! Trabalho com vidraçaria e esquadrias de alto padrão e quero gerar mais orçamentos pelo Google."
+  },
+  {
+    slug: "dedetizacao",
+    title: "Google Meu Negócio para Dedetização & Controle de Pragas | Leonardo Brasil",
+    description: "Coloque seu negócio de Dedetização & Controle de Pragas no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Dedetização & Controle de Pragas",
+    h1: "Sua empresa de Dedetização & Controle de Pragas fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Apareça no topo do Google para quem precisa de descupinização, desratização, dedetização com laudo técnico para vigilância sanitária e contratos mensais.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Dedetização & Controle de Pragas",
+    waMessage: "Olá, Leonardo! Tenho empresa de dedetização e controle de pragas e quero gerar mais orçamentos e contratos pelo Google."
+  },
+  {
+    slug: "direito-digital",
+    title: "Google Meu Negócio para Direito Digital & LGPD | Leonardo Brasil",
+    description: "Coloque seu negócio de Direito Digital & LGPD no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Direito Digital & LGPD",
+    h1: "Sua empresa de Direito Digital & LGPD fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Atraia empresas e executivos que necessitam de implementação da LGPD, contratos de tecnologia, remoção de conteúdo ilícito e resposta a incidentes cibernéticos.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Direito Digital & LGPD",
+    waMessage: "Olá, Leonardo! Atuo em Direito Digital e LGPD e quero atrair clientes empresariais pelo Google."
+  },
+  {
+    slug: "direito-bancario",
+    title: "Google Meu Negócio para Direito Bancário | Leonardo Brasil",
+    description: "Coloque seu negócio de Direito Bancário no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Direito Bancário",
+    h1: "Sua empresa de Direito Bancário fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Posicione seu escritório para demandas técnicas em revisão de contratos empresariais, defesa contra busca e apreensão, fraudes bancárias e renegociação de dívidas.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Direito Bancário",
+    waMessage: "Olá, Leonardo! Atuo em Direito Bancário e quero posicionar meu escritório no Google com segurança jurídica."
+  },
+  {
+    slug: "fonoaudiologia",
+    title: "Google Meu Negócio para Fonoaudiologia | Leonardo Brasil",
+    description: "Coloque seu negócio de Fonoaudiologia no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Fonoaudiologia",
+    h1: "Sua empresa de Fonoaudiologia fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Conecte seu consultório a famílias e pacientes particulares que buscam avaliação de fala infantil, motricidade orofacial, reabilitação vocal e adaptação auditiva.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Fonoaudiologia",
+    waMessage: "Olá, Leonardo! Tenho consultório de Fonoaudiologia e quero estruturar a captação de pacientes particulares no Google."
+  },
+  {
+    slug: "periodontia",
+    title: "Google Meu Negócio para Periodontia | Leonardo Brasil",
+    description: "Coloque seu negócio de Periodontia no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Periodontia",
+    h1: "Sua empresa de Periodontia fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Capte pacientes particulares para tratamento de gengivite e periodontite avançada, enxerto gengival, plástica periodontal e manutenção de implantes.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Periodontia",
+    waMessage: "Olá, Leonardo! Sou periodontista e quero estruturar o Google Ads e Maps para atrair pacientes particulares."
+  },
+  {
+    slug: "proctologia",
+    title: "Google Meu Negócio para Coloproctologia | Leonardo Brasil",
+    description: "Coloque seu negócio de Coloproctologia no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Coloproctologia",
+    h1: "Sua empresa de Coloproctologia fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Posicione sua clínica no topo das buscas locais para atendimento especializado em doenças orificiais, colonoscopia, cirurgia minimamente invasiva e prevenção intestinal.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Coloproctologia",
+    waMessage: "Olá, Leonardo! Atuo em Coloproctologia e quero ampliar meus atendimentos particulares pelo Google."
+  },
+  {
+    slug: "angiologia",
+    title: "Google Meu Negócio para Angiologia e Vascular | Leonardo Brasil",
+    description: "Coloque seu negócio de Angiologia e Vascular no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Angiologia e Vascular",
+    h1: "Sua empresa de Angiologia e Vascular fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Atraia pacientes particulares para tratamento de varizes, laser transdérmico, escleroterapia com espuma e exames de Eco-Doppler vascular dentro das normas do CFM.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Angiologia e Vascular",
+    waMessage: "Olá, Leonardo! Sou angiologista / cirurgião vascular e quero estruturar o Google Ads e Maps para atrair pacientes particulares."
+  },
+  {
     slug: "piscinas-e-lazer",
     title: "Google Meu Negócio para Piscinas e Lazer | Leonardo Brasil",
     description: "Coloque seu negócio de Piscinas e Lazer no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
