@@ -47,7 +47,15 @@
     "direito-bancario",
     "direito-digital",
     "dedetizacao",
-    "vidracaria-alto-padrao"
+    "vidracaria-alto-padrao",
+    "pneumologia",
+    "mastologia",
+    "odontopediatria",
+    "pilates-clinico",
+    "direito-condominial",
+    "direito-agrario",
+    "marmoraria-alto-padrao",
+    "paisagismo-e-jardinagem"
   ],
   "publishedCityHubs": [
     "campinas",
@@ -97,7 +105,15 @@
     "contagem",
     "feira-de-santana",
     "vila-velha",
-    "campos-dos-goytacazes"
+    "campos-dos-goytacazes",
+    "serra",
+    "betim",
+    "montes-claros",
+    "anapolis",
+    "ponta-grossa",
+    "foz-do-iguacu",
+    "criciuma",
+    "canoas"
   ],
   "publishedBlogSlugs": [
     "como-funciona-o-leilao-do-google-ads-para-negocios-locais",
@@ -147,7 +163,15 @@
     "como-ganhar-autoridade-local-com-citacoes-e-diretorios-brasileiros",
     "como-responder-avaliacoes-positivas-no-google-para-fortalecer-seo-local",
     "google-ads-para-servicos-residenciais-como-filtrar-curiosos-por-ticket",
-    "como-estruturar-atendimento-comercial-no-whatsapp-para-leads-de-alto-ticket"
+    "como-estruturar-atendimento-comercial-no-whatsapp-para-leads-de-alto-ticket",
+    "google-ads-para-fisioterapia-e-pilates-como-atrair-pacientes-particulares",
+    "como-configurar-horario-de-exibicao-de-anuncios-no-google-ads-local",
+    "como-usar-relatorio-de-termos-de-pesquisa-no-google-ads-toda-semana",
+    "google-meu-negocio-para-empresas-com-mais-de-uma-unidade-ou-filial",
+    "como-lidar-com-avaliacoes-falsas-ou-spam-no-google-meu-negocio",
+    "erros-no-nome-da-empresa-no-google-meu-negocio-que-geram-suspensao",
+    "como-criar-link-de-whatsapp-com-mensagem-pronta-para-google-ads-e-maps",
+    "metricas-essenciais-do-funil-google-whatsapp-cliques-conversas-e-fechamentos"
   ],
   "runs": [
     {
@@ -346,6 +370,39 @@
         "como-responder-avaliacoes-positivas-no-google-para-fortalecer-seo-local",
         "google-ads-para-servicos-residenciais-como-filtrar-curiosos-por-ticket",
         "como-estruturar-atendimento-comercial-no-whatsapp-para-leads-de-alto-ticket"
+      ]
+    },
+    {
+      "timestamp": "2026-12-01T12:24:40.554Z",
+      "batchNiches": [
+        "pneumologia",
+        "mastologia",
+        "odontopediatria",
+        "pilates-clinico",
+        "direito-condominial",
+        "direito-agrario",
+        "marmoraria-alto-padrao",
+        "paisagismo-e-jardinagem"
+      ],
+      "batchCities": [
+        "serra",
+        "betim",
+        "montes-claros",
+        "anapolis",
+        "ponta-grossa",
+        "foz-do-iguacu",
+        "criciuma",
+        "canoas"
+      ],
+      "batchBlog": [
+        "google-ads-para-fisioterapia-e-pilates-como-atrair-pacientes-particulares",
+        "como-configurar-horario-de-exibicao-de-anuncios-no-google-ads-local",
+        "como-usar-relatorio-de-termos-de-pesquisa-no-google-ads-toda-semana",
+        "google-meu-negocio-para-empresas-com-mais-de-uma-unidade-ou-filial",
+        "como-lidar-com-avaliacoes-falsas-ou-spam-no-google-meu-negocio",
+        "erros-no-nome-da-empresa-no-google-meu-negocio-que-geram-suspensao",
+        "como-criar-link-de-whatsapp-com-mensagem-pronta-para-google-ads-e-maps",
+        "metricas-essenciais-do-funil-google-whatsapp-cliques-conversas-e-fechamentos"
       ]
     }
   ]

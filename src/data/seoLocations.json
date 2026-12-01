@@ -28152,6 +28152,38 @@
     {
       "slug": "vidracaria-alto-padrao",
       "nome": "Vidraçarias e Esquadrias"
+    },
+    {
+      "slug": "pneumologia",
+      "nome": "Pneumologia"
+    },
+    {
+      "slug": "mastologia",
+      "nome": "Mastologia"
+    },
+    {
+      "slug": "odontopediatria",
+      "nome": "Odontopediatria"
+    },
+    {
+      "slug": "pilates-clinico",
+      "nome": "Pilates Clínico"
+    },
+    {
+      "slug": "direito-condominial",
+      "nome": "Direito Condominial"
+    },
+    {
+      "slug": "direito-agrario",
+      "nome": "Direito Agrário"
+    },
+    {
+      "slug": "marmoraria-alto-padrao",
+      "nome": "Marmoraria Alto Padrão"
+    },
+    {
+      "slug": "paisagismo-e-jardinagem",
+      "nome": "Paisagismo de Alto Padrão"
     }
   ]
 }

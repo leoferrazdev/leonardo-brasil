@@ -13,6 +13,86 @@
 }
 
 export const BLOG_POSTS: BlogPost[] = [  {
+    slug: "metricas-essenciais-do-funil-google-whatsapp-cliques-conversas-e-fechamentos",
+    title: "Métricas do Funil Google → WhatsApp: O Que Medir Além de Cliques e Impressões",
+    excerpt: "CTR alto e CPC baixo não pagam boletos se as conversas no WhatsApp não viram orçamentos e vendas. Conheça os 4 indicadores que realmente governam o ROI local.",
+    date: "2026-12-01",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "pillar",
+    content: "Muitos relatórios de marketing mostram gráficos bonitos de impressões e cliques, mas deixam o dono do negócio local sem saber se a operação está realmente dando lucro. No funil **Google → WhatsApp**, a leitura precisa conectar tráfego e caixa.\n\n---\n\n## Os 4 Indicadores que Governam o Resultado Local\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para avaliar o desempenho real de campanhas locais no Google voltadas para WhatsApp, acompanhe mensalmente quatro métricas conectadas:  \n> 1. **Custo por Clique no Botão de WhatsApp (Conversão na Página):** Quantos reais custa gerar cada intenção real de contato.  \n> 2. **Taxa de Conversa Iniciada:** Percentual de cliques no botão que efetivamente enviam a primeira mensagem.  \n> 3. **Taxa de Lead Qualificado:** Proporção de contatos dentro do perfil de serviço, região e ticket atendidos pela empresa.  \n> 4. **Taxa de Agendamento / Fechamento e CAC:** Quanto custou adquirir cada cliente pagante em relação ao ticket médio do serviço.\n\n---\n\n## Decisão Baseada em Dados Reais\n\nQuando você mede até o fechamento no CRM ou planilha simples, descobre rapidamente se o gargalo está na **palavra-chave do Google Ads**, na **clareza da landing page** ou na **velocidade de resposta no WhatsApp**."
+  },
+  {
+    slug: "como-criar-link-de-whatsapp-com-mensagem-pronta-para-google-ads-e-maps",
+    title: "Link de WhatsApp com Mensagem Pronta para Google Ads e Maps: Como Usar para Identificar a Origem",
+    excerpt: "Com uma mensagem inicial pré-preenchida estratégica, sua equipe sabe exatamente de qual campanha ou serviço o cliente veio sem precisar perguntar.",
+    date: "2026-12-01",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "satellite",
+    content: "Quando o mesmo número de WhatsApp recebe contatos do Instagram, indicações, **Google Maps** e campanhas do **Google Ads**, o empresário muitas vezes não percebe de onde vêm os melhores fechamentos.\n\n---\n\n## Padrão Prático de Mensagem Pré-Preenchida\n\n1. **Use o Formato Oficial `wa.me`:** Evite encurtadores genéricos que quebram parâmetros ou geram desconfiança no usuário e nos sistemas de anúncios.\n2. **Diferencie a Saudação por Origem:**\n   - **Landing Page Google Ads (por serviço):** *\"Olá! Vim pelo Google e gostaria de informações sobre [Serviço].\"*\n   - **Link do Site no Google Meu Negócio:** *\"Olá! Encontrei sua empresa no Google Maps e gostaria de agendar/solicitar um orçamento.\"*\n3. **Facilite a Vida do Cliente e da Recepção:** O cliente não precisa pensar no que escrever e sua equipe já inicia o atendimento sabendo o serviço de interesse."
+  },
+  {
+    slug: "erros-no-nome-da-empresa-no-google-meu-negocio-que-geram-suspensao",
+    title: "Erros no Nome da Empresa no Google Meu Negócio (Keyword Stuffing) que Geram Suspensão",
+    excerpt: "Colocar palavras-chave, bairro, telefone ou 'melhor preço' no nome da ficha no Google Maps é o caminho mais rápido para perder o perfil. Entenda o limite exato.",
+    date: "2026-12-01",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "satellite",
+    content: "Um dos motivos mais frequentes de **suspensão no Google Meu Negócio** é o chamado *keyword stuffing* — encher o campo de nome da empresa com termos de busca, nomes de cidades, telefones ou adjetivos promocionais que não existem na fachada real.\n\n---\n\n## O Que Viola as Diretrizes do Google Maps\n\n* **Incluir Cidades ou Bairros Artificialmente:** Ex.: *\"Clínica Odonto Silva - Implante Dentário em Campinas Centro\"*.\n* **Inserir Telefone, WhatsApp ou Slogans no Título:** Ex.: *\"Desentupidora Rápida 24h Orçamento Grátis (11) 99999-0000\"*.\n* **Usar Caixa Alta ou Emojis no Nome Comercial:** Reduz credibilidade e aciona revisões automáticas e denúncias de concorrentes.\n\n---\n\n## Como Corrigir com Segurança\n\nUse exatamente o **nome fantasia real** presente na sua fachada, papelaria, site oficial e documentos da empresa. A relevância para serviços e bairros deve ser construída nas **categorias, aba de serviços, descrição, fotos e site vinculado**."
+  },
+  {
+    slug: "como-lidar-com-avaliacoes-falsas-ou-spam-no-google-meu-negocio",
+    title: "Avaliações Falsas ou Spam no Google Meu Negócio: Como Denunciar e Proteger Sua Reputação",
+    excerpt: "Recebeu nota 1 estrela de alguém que nunca foi seu cliente ou ataque coordenado de spam? Veja o fluxo oficial para responder e solicitar remoção ao Google.",
+    date: "2026-12-01",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "satellite",
+    content: "Avaliações injustas de perfis que nunca contrataram sua empresa — ou ataques de spam fora de contexto — assustam empresários locais. Antes de reagir por impulso, é importante combinar **resposta profissional** com **solicitação formal de revisão**.\n\n---\n\n## Passo a Passo Diante de uma Avaliação Suspeita\n\n1. **Responda com Sobriedade (Para os Próximos Clientes Lerem):** Informe educadamente que não foi encontrado registro de atendimento com aquele nome e disponibilize o canal oficial da empresa para esclarecimento.\n2. **Sinalize pela Ferramenta Oficial de Gerenciamento de Avaliações:** Acesse a central de suporte do Perfil da Empresa no Google, marque a avaliação indicando a violação específica (spam, conflito de interesses, conteúdo fora do tema ou assédio).\n3. **Dilua com Avaliações Reais Contínuas:** Continue pedindo avaliações legítimas aos clientes satisfeitos logo após a entrega do serviço para manter sua média sólida e recente."
+  },
+  {
+    slug: "google-meu-negocio-para-empresas-com-mais-de-uma-unidade-ou-filial",
+    title: "Google Meu Negócio para Empresas com Várias Unidades ou Filiais: Como Organizar sem Penalidades",
+    excerpt: "Saiba como gerenciar múltiplas fichas no Google Maps com consistência de marca, URLs próprias por unidade e zero risco de suspensão por duplicidade.",
+    date: "2026-12-01",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "pillar",
+    content: "Empresas locais em expansão que abrem uma segunda clínica, escritório ou loja frequentemente erram ao tentar concentrar tudo em uma única ficha ou ao criar perfis com endereço virtual sem estrutura física de atendimento.\n\n---\n\n## Boas Práticas para Múltiplas Unidades\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para gerenciar várias unidades no **Google Meu Negócio** em conformidade com as diretrizes do Google:  \n> 1. **Crie uma ficha exclusiva por endereço físico real** com fachada sinalizada e equipe própria de atendimento.  \n> 2. **Agrupe todas as fichas em um Grupo de Locais** na mesma conta gerenciadora para manter controle centralizado.  \n> 3. **Vincule cada ficha a uma página local dedicada** no seu site (com endereço, telefone, mapa e horário daquela unidade específica).  \n> 4. **Evite colocar nome de cidade ou bairro no título da ficha**, a menos que faça parte oficial da razão social ou marca registrada na fachada.\n\n---\n\n## Como Evitar Conflito de NAP entre Filiais\n\nMantenha telefones e WhatsApps distintos ou claramente atribuídos a cada unidade no rodapé do site e nas páginas locais correspondentes para que o algoritmo associe corretamente cada bairro e cidade."
+  },
+  {
+    slug: "como-usar-relatorio-de-termos-de-pesquisa-no-google-ads-toda-semana",
+    title: "Relatório de Termos de Pesquisa no Google Ads: A Rotina Semanal que Elimina Verba Jogada Fora",
+    excerpt: "Existe uma diferença enorme entre a palavra-chave que você comprou e o que o usuário realmente digitou no Google. Aprenda o método semanal de limpeza e escala.",
+    date: "2026-12-01",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: "Mesmo usando correspondência de frase ou exata, o **Google Ads** exibe seus anúncios para variações aproximadas. Sem auditar o **Relatório de Termos de Pesquisa** toda semana, parte do orçamento escapa para buscas de curiosos, concorrentes ou serviços que você não executa.\n\n---\n\n## Rotina Semanal em 3 Passos\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para otimizar campanhas locais no Google Ads usando o **Relatório de Termos de Pesquisa**:  \n> 1. **Acesse Insights e relatórios > Termos de pesquisa** filtrando os últimos 7 a 14 dias.  \n> 2. **Negative imediatamente** buscas irrelevantes (gratuito, curso, vaga de emprego, cidades fora da cobertura, marcas concorrentes indesejadas).  \n> 3. **Promova para Palavra-Chave Exata** os termos reais que geraram cliques qualificados e conversões no WhatsApp, aumentando o controle de lance e relevância do anúncio.\n\n---\n\n## Benefício Direto no Custo por Lead\n\nEm negócios locais, essa limpeza contínua costuma reduzir desperdício de cliques nas primeiras semanas e melhora o **Índice de Qualidade**, deixando cada contato no WhatsApp mais previsível."
+  },
+  {
+    slug: "como-configurar-horario-de-exibicao-de-anuncios-no-google-ads-local",
+    title: "Programação de Anúncios no Google Ads Local: Quando Pausar ou Ajustar Lances por Horário",
+    excerpt: "Rodar campanhas 24 horas quando ninguém responde ao WhatsApp derruba a conversão e encarece o lead. Aprenda a ajustar o calendário de exibição com inteligência.",
+    date: "2026-12-01",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "No mercado local, um lead gerado às 23h30 que só recebe resposta às 10h do dia seguinte já fechou orçamento com o primeiro concorrente que atendeu cedo. A **programação de anúncios (Ad Schedule)** protege seu orçamento diário.\n\n---\n\n## Regras Práticas por Tipo de Negócio\n\n1. **Atendimento em Horário Comercial (Clínicas e Escritórios):** Concentre a maior parte da verba nos horários em que a recepção ou equipe comercial consegue responder no WhatsApp em menos de 5 minutos.\n2. **Serviços de Urgência 24h (Desentupidoras, Chaveiros, Guinchos):** Mantenha cobertura ampliada somente se houver plantão real atendendo telefone e WhatsApp no turno da noite e finais de semana.\n3. **Ajuste de Lances por Desempenho:** Após 30 dias de histórico, reduza lances nas faixas horárias com cliques caros e baixa taxa de conversão em conversas reais."
+  },
+  {
+    slug: "google-ads-para-fisioterapia-e-pilates-como-atrair-pacientes-particulares",
+    title: "Google Ads para Fisioterapia e Pilates Clínico: Como Atrair Pacientes Particulares",
+    excerpt: "Veja como separar campanhas de reabilitação ortopédica, coluna e pilates terapêutico no Google Ads para gerar agendamentos particulares fora dos planos de convênio.",
+    date: "2026-12-01",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Clínicas de **fisioterapia** e **pilates clínico** frequentemente desperdiçam verba no Google Ads porque misturam buscas por convênios, aulas recreativas e atendimentos pelo SUS no mesmo grupo de anúncios.\n\n---\n\n## Como Estruturar Campanhas Rentáveis em Reabilitação\n\n1. **Separe Especialidades por Grupo de Anúncio:** Crie grupos distintos para *fisioterapia ortopédica*, *tratamento de hérnia de disco/coluna*, *fisioterapia pélvica* e *pilates clínico com fisioterapeuta*.\n2. **Negativação de Baixo Ticket e Convênios Não Atendidos:** Bloqueie termos como *\"SUS\"*, *\"gratuito\"*, *\"aula grátis\"*, *\"curso\"* e nomes de planos ou aplicativos corporativos que reduzem sua margem.\n3. **Página Focada em Avaliação Diagnóstica:** Em vez de prometer sessões avulsas, conduza o paciente pelo botão de WhatsApp para agendar a avaliação fisioterapêutica inicial."
+  },
+  {
     slug: "como-estruturar-atendimento-comercial-no-whatsapp-para-leads-de-alto-ticket",
     title: "Atendimento Comercial no WhatsApp para Leads do Google: Como Conduzir sem Parecer Robô",
     excerpt: "De nada adianta gerar cliques perfeitos no Google Ads se o primeiro contato no WhatsApp demora ou responde apenas 'qual o seu orçamento?'. Veja o fluxo ideal.",

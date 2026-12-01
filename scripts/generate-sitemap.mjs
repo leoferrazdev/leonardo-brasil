@@ -154,6 +154,14 @@ function generateSitemap() {
 
   // City Hubs das Capitais e Polos Prioritários
   const priorityCities = [
+    "canoas",
+    "criciuma",
+    "foz-do-iguacu",
+    "ponta-grossa",
+    "anapolis",
+    "montes-claros",
+    "betim",
+    "serra",
     "campos-dos-goytacazes",
     "vila-velha",
     "feira-de-santana",

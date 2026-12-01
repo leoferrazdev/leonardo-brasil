@@ -105,6 +105,14 @@ function buildRoutes() {
   const blogRoutes = blogSlugs.map((slug) => `/blog/${slug}`);
 
   const priorityCities = [
+    "canoas",
+    "criciuma",
+    "foz-do-iguacu",
+    "ponta-grossa",
+    "anapolis",
+    "montes-claros",
+    "betim",
+    "serra",
     "campos-dos-goytacazes",
     "vila-velha",
     "feira-de-santana",

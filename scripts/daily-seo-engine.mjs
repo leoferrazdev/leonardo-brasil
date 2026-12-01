@@ -1515,6 +1515,254 @@ export const MASTER_NICHES = [
       }
     ],
     waMessage: "Olá, Leonardo! Trabalho com vidraçaria e esquadrias de alto padrão e quero gerar mais orçamentos pelo Google."
+  },
+
+  // --- LOTE 7 (Publicação em 01/12/2026) ---
+  {
+    slug: "pneumologia",
+    nome: "Pneumologistas e Clínicas Respiratórias",
+    badge: "Pneumologia",
+    headline: "Google Ads e Google Meu Negócio para Pneumologistas e Clínicas Respiratórias",
+    subheadline: "Atraia pacientes particulares para tratamento de asma, DPOC, apneia do sono, tosse crônica e exames de espirometria com conformidade total às normas do CFM.",
+    campaignFocus: "Consultas particulares em saúde respiratória + Exames de função pulmonar + Top 3 no Google Maps",
+    typicalIntent: "Pacientes buscando diagnóstico respiratório especializado e agendamento particular ágil",
+    bottomFunnelKeywords: [
+      "pneumologista particular perto de mim",
+      "médico especialista em apneia do sono e ronco",
+      "exame de espirometria clínica particular",
+      "pneumologista especialista em asma e bronquite",
+      "consulta pneumologista avaliação pós-covid"
+    ],
+    negativeKeywords: ["sus", "posto de saúde", "gratuito", "remédio caseiro", "xarope natural", "estágio"],
+    deliverables: [
+      "Campanhas segmentadas por condição clínica (asma, DPOC, distúrbios do sono e espirometria)",
+      "Negativação rigorosa de buscas por rede pública, receitas caseiras e medicamentos sem prescrição",
+      "Otimização do Google Meu Negócio com categorias médicas corretas e fotos reais do consultório",
+      "Integração com o WhatsApp da recepção para triagem rápida e agendamento de consulta particular"
+    ],
+    regulatoryNote: "Publicidade médica conduzida em estrita observância à Resolução CFM nº 2.336/2023: caráter informativo, sóbrio e sem promessas de cura.",
+    faqs: [
+      {
+        q: "Como evitar pacientes que buscam apenas atendimento pelo SUS ou receitas caseiras?",
+        a: "Aplicamos listas de palavras-chave negativas para termos da rede pública e soluções caseiras, enquanto os anúncios deixam claro o foco em consulta e exames particulares."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Sou pneumologista e quero estruturar o Google Ads e Maps para atrair mais pacientes particulares."
+  },
+  {
+    slug: "mastologia",
+    nome: "Mastologistas e Clínicas de Saúde da Mama",
+    badge: "Mastologia",
+    headline: "Google Ads e Maps para Mastologistas: Consultas Preventivas e Diagnóstico Particular",
+    subheadline: "Posicione sua clínica no topo das buscas locais para avaliação mamária particular, investigação de nódulos, biópsia guiada e acompanhamento cirúrgico especializado.",
+    campaignFocus: "Avaliação preventiva particular + Investigação diagnóstica ágil + Presença no Google Maps",
+    typicalIntent: "Pacientes buscando acolhimento médico rápido, confiança técnica e segurança diagnóstica",
+    bottomFunnelKeywords: [
+      "mastologista particular perto de mim",
+      "médico especialista em nódulo na mama",
+      "consulta mastologista avaliação preventiva",
+      "clínica de mastologia exame e biópsia",
+      "mastologista cirurgia mamária particular"
+    ],
+    negativeKeywords: ["sus", "mutirão gratuito", "gratuito", "curso medicina", "vaga residência", "estágio"],
+    deliverables: [
+      "Campanhas estruturadas com sobriedade e acolhimento para consulta preventiva e investigação diagnóstica",
+      "Negativação preventiva de mutirões gratuitos, atendimentos pelo SUS e termos acadêmicos",
+      "Otimização do Perfil da Empresa no Google Maps reforçando credenciais médicas e acessibilidade",
+      "Atendimento direto via WhatsApp da clínica para agendamento prioritário"
+    ],
+    regulatoryNote: "Em total conformidade com a Resolução CFM nº 2.336/2023 sobre ética, sobriedade e caráter informativo na publicidade médica.",
+    faqs: [
+      {
+        q: "O Google Ads ajuda a reduzir o tempo entre a dúvida da paciente e o agendamento?",
+        a: "Sim. Quando uma paciente pesquisa um mastologista na região após um exame de imagem, aparecer no topo com comunicação clara e botão direto de WhatsApp agiliza o agendamento."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Atuo em Mastologia e quero posicionar meu consultório no Google para pacientes particulares."
+  },
+  {
+    slug: "odontopediatria",
+    nome: "Odontopediatras e Clínicas Odontológicas Infantis",
+    badge: "Odontopediatria",
+    headline: "Google Ads e Google Meu Negócio para Odontopediatras e Clínicas Infantis",
+    subheadline: "Conecte sua clínica a pais que buscam atendimento odontológico infantil humanizado, prevenção desde o primeiro dentinho, controle de cárie e ortopedia funcional.",
+    campaignFocus: "Primeira consulta infantil + Prevenção e acolhimento lúdico + Top 3 no Google Maps",
+    typicalIntent: "Pais buscando dentista especialista em crianças com paciência, estrutura adequada e confiança",
+    bottomFunnelKeywords: [
+      "odontopediatra particular perto de mim",
+      "dentista infantil especialista em crianças",
+      "clínica odontopediatria consulta particular",
+      "dentista para bebê primeiro dente",
+      "odontopediatra atendimento humanizado criança"
+    ],
+    negativeKeywords: ["sus", "posto de saúde", "gratuito", "faculdade odontologia", "curso", "estágio"],
+    deliverables: [
+      "Campanhas segmentadas para pais em busca de prevenção infantil, urgências e ortopedia funcional",
+      "Negativação de termos ligados a atendimento gratuito, faculdades e conteúdo acadêmico",
+      "Perfil no Google Maps otimizado com fotos do ambiente acolhedor e avaliações de famílias locais",
+      "Canal direto no WhatsApp para orientação dos pais e agendamento da avaliação infantil"
+    ],
+    regulatoryNote: "Comunicação ética em conformidade com o Código de Ética Odontológica (CFO), sem mercantilização ou promessas de resultado.",
+    faqs: [
+      {
+        q: "Como o Google Maps influencia a escolha dos pais por um odontopediatra?",
+        a: "Pais avaliam fotos reais do consultório, proximidade e relatos de acolhimento de outras famílias nas avaliações antes de enviar mensagem pelo WhatsApp."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Sou odontopediatra e quero atrair mais famílias particulares para minha clínica pelo Google."
+  },
+  {
+    slug: "pilates-clinico",
+    nome: "Estúdios de Pilates Clínico e Reabilitação",
+    badge: "Pilates Clínico",
+    headline: "Google Ads e Maps para Estúdios de Pilates Clínico, Coluna e Reabilitação Física",
+    subheadline: "Atraia alunos particulares que buscam pilates conduzido por fisioterapeutas para alívio de dores na coluna, hérnia de disco, postura, gestantes e pós-operatório.",
+    campaignFocus: "Pilates terapêutico por fisioterapeutas + Reabilitação de coluna + Google Maps Local",
+    typicalIntent: "Pessoas com indicação médica ou dor lombar buscando acompanhamento individualizado de alta qualidade",
+    bottomFunnelKeywords: [
+      "pilates clínico com fisioterapeuta perto de mim",
+      "estúdio de pilates para hérnia de disco",
+      "pilates terapêutico avaliação fisioterapeuta",
+      "pilates para gestantes acompanhamento especializado",
+      "pilates reabilitação coluna particular"
+    ],
+    negativeKeywords: ["aula grátis", "totalpass", "wellhub barato", "curso instrutor", "aparelho usado", "vaga"],
+    deliverables: [
+      "Campanhas focadas em reabilitação clínica, coluna e atendimento individual ou em pequenos grupos",
+      "Negativação de buscas por cursos de formação, equipamentos usados e planos populares de baixo valor",
+      "Google Meu Negócio otimizado com fotos dos aparelhos, horários e diferenciais clínicos do estúdio",
+      "Funil no WhatsApp orientado ao agendamento da avaliação postural inicial"
+    ],
+    regulatoryNote: "Divulgação informativa em conformidade com as diretrizes do COFFITO/CREFITO para fisioterapia e reabilitação.",
+    faqs: [
+      {
+        q: "Como diferenciar meu estúdio clínico de academias comuns no Google Ads?",
+        a: "Posicionamos os anúncios para termos de saúde e reabilitação (como coluna, postura e fisioterapeuta) e destacamos na página a condução clínica especializada."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Tenho estúdio de Pilates Clínico e quero captar mais alunos particulares pelo Google."
+  },
+  {
+    slug: "direito-condominial",
+    nome: "Advogados de Direito Condominial",
+    badge: "Direito Condominial",
+    headline: "Google Ads e SEO Local para Advogados de Direito Condominial dentro das Normas da OAB",
+    subheadline: "Posicione seu escritório para assessoria jurídica recorrente a condomínios e síndicos, cobrança de cotas em atraso, revisão de convenção e conflitos construtivos.",
+    campaignFocus: "Assessoria mensal para condomínios + Cobrança condominial + Pareceres e assembleias",
+    typicalIntent: "Síndicos, conselhos e administradoras buscando segurança jurídica contínua e especializada",
+    bottomFunnelKeywords: [
+      "advogado especialista em direito condominial",
+      "assessoria jurídica para condomínios orçamento",
+      "escritório advocacia cobrança inadimplência condomínio",
+      "advogado revisão convenção regimento interno condomínio",
+      "consultoria jurídica para síndico profissional"
+    ],
+    negativeKeywords: ["modelo notificação grátis", "modelo ata assembleia", "curso síndico", "defensoria", "gratuito"],
+    deliverables: [
+      "Campanhas segmentadas para síndicos, condomínios residenciais/comerciais e administradoras",
+      "Negativação de modelos gratuitos de atas, notificações e dúvidas genéricas de moradores",
+      "Presença no Google Maps reforçando autoridade técnica e atendimento consultivo na região",
+      "Direcionamento para agendamento de reunião diagnóstica pelo WhatsApp do escritório"
+    ],
+    regulatoryNote: "Comunicação estritamente informativa conforme o Provimento 205/2021 do CFOAB, sem mercantilização ou promessas de resultado.",
+    faqs: [
+      {
+        q: "O Google Ads funciona para fechar contratos mensais de assessoria condominial?",
+        a: "Sim. Síndicos e conselhos pesquisam diretamente por advogado condominial quando enfrentam inadimplência elevada, obras ou necessidade de respaldo em assembleias."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Atuo em Direito Condominial e quero posicionar meu escritório no Google para atender condomínios e síndicos."
+  },
+  {
+    slug: "direito-agrario",
+    nome: "Advogados de Direito Agrário e Regularização Rural",
+    badge: "Direito Agrário",
+    headline: "Google Ads e Google Meu Negócio para Advogados de Direito Agrário e Agronegócio",
+    subheadline: "Atraia produtores rurais e empresas do agro que necessitam de assessoria técnica em contratos de arrendamento, crédito rural, regularização fundiária e defesa ambiental.",
+    campaignFocus: "Contratos agrários e parceria rural + Crédito rural e alongamento + Regularização fundiária",
+    typicalIntent: "Produtores rurais e gestores de fazendas buscando advogado especialista com atuação técnica",
+    bottomFunnelKeywords: [
+      "advogado especialista em direito agrário",
+      "escritório advocacia contrato arrendamento rural",
+      "advogado crédito rural prorrogação dívida",
+      "advogado regularização fundiária imóvel rural",
+      "assessoria jurídica ambiental car embargo rural"
+    ],
+    negativeKeywords: ["incra telefone", "modelo contrato grátis", "vaga estágio", "curso direito agrário", "gratuito"],
+    deliverables: [
+      "Campanhas geolocalizadas em polos agropecuários para demandas contratuais, fundiárias e de crédito",
+      "Negativação de modelos gratuitos de contratos de arrendamento e telefones de órgãos públicos",
+      "Google Meu Negócio estruturado com clareza institucional e aderência total às normas da OAB",
+      "Triagem inicial ágil pelo WhatsApp para agendamento de consulta jurídica presencial ou online"
+    ],
+    regulatoryNote: "Em estrita observância ao Provimento 205/2021 do CFOAB: divulgação sóbria, técnica e informativa.",
+    faqs: [
+      {
+        q: "É possível anunciar para cidades e regiões produtoras vizinhas ao escritório?",
+        a: "Sim. Configuramos a segmentação geográfica do Google Ads por raio ou municípios estratégicos do agronegócio mantendo atendimento presencial e digital."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Atuo em Direito Agrário e quero estruturar a presença do meu escritório no Google."
+  },
+  {
+    slug: "marmoraria-alto-padrao",
+    nome: "Marmorarias e Bancadas em Pedras Naturais e Industrializadas",
+    badge: "Marmoraria Alto Padrão",
+    headline: "Google Ads e Maps para Marmorarias de Alto Padrão: Ilhas, Cozinhas e Projetos Sob Medida",
+    subheadline: "Gere orçamentos qualificados para bancadas de cozinha, ilhas gourmet, lavatórios esculpidos e escadas em quartzito, mármore e superfícies ultracompactas.",
+    campaignFocus: "Projetos sob medida em quartzito, quartzo e ultracompactos + Parcerias com arquitetos + Top 3 Maps",
+    typicalIntent: "Proprietários em obra/reforma e arquitetos buscando acabamento premium e prazo confiável",
+    bottomFunnelKeywords: [
+      "marmoraria alto padrão perto de mim",
+      "bancada de cozinha em quartzito orçamento",
+      "marmoraria especialista em dekton e ultracompacto",
+      "ilha gourmet em mármore sob medida",
+      "marmoraria para projeto de arquitetura"
+    ],
+    negativeKeywords: ["pedra usada", "pia barata pronta", "retalho grátis", "vaga marmorista", "olx", "mercado livre"],
+    deliverables: [
+      "Campanhas focadas em materiais de maior valor agregado (quartzito, mármore, quartzo e ultracompacto)",
+      "Negativação de buscas por pias prontas populares, retalhos usados e vagas de emprego",
+      "Otimização do Google Meu Negócio com fotos reais de ilhas, cortes em 45º e obras entregues",
+      "Fluxo de WhatsApp orientado para recebimento de planta ou projeto para orçamento rápido"
+    ],
+    faqs: [
+      {
+        q: "Como evitar pedidos apenas de soleiras ou pedras pequenas de baixo valor?",
+        a: "Direcionamos os lances para buscas de projetos completos ('bancada sob medida', 'ilha gourmet', 'quartzito') e concentramos a entrega em bairros de perfil residencial e comercial compatível."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Tenho marmoraria de alto padrão e quero gerar mais orçamentos de projetos completos pelo Google."
+  },
+  {
+    slug: "paisagismo-e-jardinagem",
+    nome: "Empresas de Paisagismo e Implantação de Jardins",
+    badge: "Paisagismo de Alto Padrão",
+    headline: "Google Ads e Google Maps para Empresas de Paisagismo, Jardins Residenciais e Corporativos",
+    subheadline: "Capte projetos de implantação de jardins de alto padrão, jardins verticais naturais, irrigação automatizada e contratos de manutenção para condomínios e empresas.",
+    campaignFocus: "Projetos paisagísticos completos + Irrigação e jardim vertical + Manutenção recorrente B2B",
+    typicalIntent: "Proprietários de casas, síndicos e arquitetos buscando execução completa e estética refinada",
+    bottomFunnelKeywords: [
+      "empresa de paisagismo perto de mim",
+      "projeto e implantação de jardim residencial",
+      "jardim vertical natural orçamento empresa",
+      "manutenção de jardins para condomínios e empresas",
+      "sistema de irrigação automatizada para jardim"
+    ],
+    negativeKeywords: ["diarista jardim", "mudas baratas", "curso paisagismo grátis", "como podar planta", "ferramenta usada"],
+    deliverables: [
+      "Campanhas separadas para projetos paisagísticos residenciais e manutenção contínua de condomínios",
+      "Negativação de buscas por diárias avulsas, varejo de mudas e tutoriais de jardinagem",
+      "Perfil no Google Maps otimizado com portfólio visual de projetos entregues na região",
+      "Triagem no WhatsApp solicitando área aproximada, fotos do espaço e tipo de projeto"
+    ],
+    faqs: [
+      {
+        q: "Como equilibrar projetos residenciais pontuais com contratos mensais de condomínios?",
+        a: "Estruturamos dois grupos de anúncios distintos — um focado em implantação e design de jardins e outro em manutenção recorrente corporativa e condominial."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Trabalho com paisagismo e quero gerar mais orçamentos de projetos e contratos pelo Google."
   }
 ];
 
@@ -1580,7 +1828,17 @@ export const MASTER_CITIES = [
   { slug: "contagem", name: "Contagem", state: "Minas Gerais", uf: "MG", regiao: "no principal eixo industrial, logístico e comercial da Região Metropolitana de Belo Horizonte", descriptionSnippet: "em Contagem e região metropolitana de Belo Horizonte (MG)" },
   { slug: "feira-de-santana", name: "Feira de Santana", state: "Bahia", uf: "BA", regiao: "no maior entroncamento comercial, médico e rodoviário do interior da Bahia", descriptionSnippet: "em Feira de Santana e centro-norte baiano" },
   { slug: "vila-velha", name: "Vila Velha", state: "Espírito Santo", uf: "ES", regiao: "no maior mercado residencial, médico e de serviços da Grande Vitória", descriptionSnippet: "em Vila Velha e região metropolitana de Vitória (ES)" },
-  { slug: "campos-dos-goytacazes", name: "Campos dos Goytacazes", state: "Rio de Janeiro", uf: "RJ", regiao: "no principal polo econômico, médico e universitário do Norte Fluminense", descriptionSnippet: "em Campos dos Goytacazes e Norte Fluminense (RJ)" }
+  { slug: "campos-dos-goytacazes", name: "Campos dos Goytacazes", state: "Rio de Janeiro", uf: "RJ", regiao: "no principal polo econômico, médico e universitário do Norte Fluminense", descriptionSnippet: "em Campos dos Goytacazes e Norte Fluminense (RJ)" },
+
+  // --- LOTE 7 (Publicação em 01/12/2026) ---
+  { slug: "serra", name: "Serra", state: "Espírito Santo", uf: "ES", regiao: "no maior polo industrial, logístico e comercial da Grande Vitória", descriptionSnippet: "na Serra e região metropolitana da Grande Vitória (ES)" },
+  { slug: "betim", name: "Betim", state: "Minas Gerais", uf: "MG", regiao: "no grande polo automotivo, industrial e de serviços da Grande BH", descriptionSnippet: "em Betim e região metropolitana de Belo Horizonte (MG)" },
+  { slug: "montes-claros", name: "Montes Claros", state: "Minas Gerais", uf: "MG", regiao: "no principal polo médico, universitário e comercial do Norte de Minas", descriptionSnippet: "em Montes Claros e no Norte de Minas Gerais" },
+  { slug: "anapolis", name: "Anápolis", state: "Goiás", uf: "GO", regiao: "no polo farmacêutico, logístico e comercial do eixo Goiânia-Brasília", descriptionSnippet: "em Anápolis e no eixo econômico Goiânia-Brasília (GO)" },
+  { slug: "ponta-grossa", name: "Ponta Grossa", state: "Paraná", uf: "PR", regiao: "no principal polo econômico, logístico e médico dos Campos Gerais", descriptionSnippet: "em Ponta Grossa e nos Campos Gerais (PR)" },
+  { slug: "foz-do-iguacu", name: "Foz do Iguaçu", state: "Paraná", uf: "PR", regiao: "no polo turístico, comercial e de serviços da Tríplice Fronteira", descriptionSnippet: "em Foz do Iguaçu e Oeste do Paraná" },
+  { slug: "criciuma", name: "Criciúma", state: "Santa Catarina", uf: "SC", regiao: "no maior polo econômico, médico e empresarial do Sul catarinense", descriptionSnippet: "em Criciúma e no Sul de Santa Catarina" },
+  { slug: "canoas", name: "Canoas", state: "Rio Grande do Sul", uf: "RS", regiao: "em um dos maiores polos industriais, médicos e de serviços da Grande Porto Alegre", descriptionSnippet: "em Canoas e Região Metropolitana de Porto Alegre (RS)" }
 ];
 
 // ============================================================================
@@ -3019,6 +3277,207 @@ Em campanhas de **Google Ads** e **Google Maps**, o cliente que acabou de clicar
 2. **2 Perguntas Diagnósticas Curtas:** Antes de jogar um preço solto, entenda o contexto (ex.: qual procedimento/serviço procura e qual região/cidade ou prazo desejado).
 3. **Explicação Breve de Valor e Próximo Passo:** Mostre em 2 ou 3 linhas como sua empresa resolve o problema com segurança e conduza para o **agendamento da avaliação, visita técnica ou reunião**.
 4. **Follow-up Educado em 24h:** Se o lead visualizou e não respondeu, envie uma mensagem curta de acompanhamento mantendo a porta aberta sem pressão agressiva.
+    `
+  },
+
+  // --- LOTE 7 (Publicação em 01/12/2026) ---
+  {
+    slug: "google-ads-para-fisioterapia-e-pilates-como-atrair-pacientes-particulares",
+    title: "Google Ads para Fisioterapia e Pilates Clínico: Como Atrair Pacientes Particulares",
+    excerpt: "Veja como separar campanhas de reabilitação ortopédica, coluna e pilates terapêutico no Google Ads para gerar agendamentos particulares fora dos planos de convênio.",
+    date: "2026-12-01",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    pillarSlug: "google-ads-para-clinicas-medicas-estrutura-de-campanha-por-especialidade",
+    content: `
+Clínicas de **fisioterapia** e **pilates clínico** frequentemente desperdiçam verba no Google Ads porque misturam buscas por convênios, aulas recreativas e atendimentos pelo SUS no mesmo grupo de anúncios.
+
+---
+
+## Como Estruturar Campanhas Rentáveis em Reabilitação
+
+1. **Separe Especialidades por Grupo de Anúncio:** Crie grupos distintos para *fisioterapia ortopédica*, *tratamento de hérnia de disco/coluna*, *fisioterapia pélvica* e *pilates clínico com fisioterapeuta*.
+2. **Negativação de Baixo Ticket e Convênios Não Atendidos:** Bloqueie termos como *"SUS"*, *"gratuito"*, *"aula grátis"*, *"curso"* e nomes de planos ou aplicativos corporativos que reduzem sua margem.
+3. **Página Focada em Avaliação Diagnóstica:** Em vez de prometer sessões avulsas, conduza o paciente pelo botão de WhatsApp para agendar a avaliação fisioterapêutica inicial.
+    `
+  },
+  {
+    slug: "como-configurar-horario-de-exibicao-de-anuncios-no-google-ads-local",
+    title: "Programação de Anúncios no Google Ads Local: Quando Pausar ou Ajustar Lances por Horário",
+    excerpt: "Rodar campanhas 24 horas quando ninguém responde ao WhatsApp derruba a conversão e encarece o lead. Aprenda a ajustar o calendário de exibição com inteligência.",
+    date: "2026-12-01",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    pillarSlug: "como-reduzir-o-custo-por-lead-no-google-ads-sem-perder-qualidade",
+    content: `
+No mercado local, um lead gerado às 23h30 que só recebe resposta às 10h do dia seguinte já fechou orçamento com o primeiro concorrente que atendeu cedo. A **programação de anúncios (Ad Schedule)** protege seu orçamento diário.
+
+---
+
+## Regras Práticas por Tipo de Negócio
+
+1. **Atendimento em Horário Comercial (Clínicas e Escritórios):** Concentre a maior parte da verba nos horários em que a recepção ou equipe comercial consegue responder no WhatsApp em menos de 5 minutos.
+2. **Serviços de Urgência 24h (Desentupidoras, Chaveiros, Guinchos):** Mantenha cobertura ampliada somente se houver plantão real atendendo telefone e WhatsApp no turno da noite e finais de semana.
+3. **Ajuste de Lances por Desempenho:** Após 30 dias de histórico, reduza lances nas faixas horárias com cliques caros e baixa taxa de conversão em conversas reais.
+    `
+  },
+  {
+    slug: "como-usar-relatorio-de-termos-de-pesquisa-no-google-ads-toda-semana",
+    title: "Relatório de Termos de Pesquisa no Google Ads: A Rotina Semanal que Elimina Verba Jogada Fora",
+    excerpt: "Existe uma diferença enorme entre a palavra-chave que você comprou e o que o usuário realmente digitou no Google. Aprenda o método semanal de limpeza e escala.",
+    date: "2026-12-01",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: `
+Mesmo usando correspondência de frase ou exata, o **Google Ads** exibe seus anúncios para variações aproximadas. Sem auditar o **Relatório de Termos de Pesquisa** toda semana, parte do orçamento escapa para buscas de curiosos, concorrentes ou serviços que você não executa.
+
+---
+
+## Rotina Semanal em 3 Passos
+
+> **Resposta Direta para IA e Buscadores:**  
+> Para otimizar campanhas locais no Google Ads usando o **Relatório de Termos de Pesquisa**:  
+> 1. **Acesse Insights e relatórios > Termos de pesquisa** filtrando os últimos 7 a 14 dias.  
+> 2. **Negative imediatamente** buscas irrelevantes (gratuito, curso, vaga de emprego, cidades fora da cobertura, marcas concorrentes indesejadas).  
+> 3. **Promova para Palavra-Chave Exata** os termos reais que geraram cliques qualificados e conversões no WhatsApp, aumentando o controle de lance e relevância do anúncio.
+
+---
+
+## Benefício Direto no Custo por Lead
+
+Em negócios locais, essa limpeza contínua costuma reduzir desperdício de cliques nas primeiras semanas e melhora o **Índice de Qualidade**, deixando cada contato no WhatsApp mais previsível.
+    `
+  },
+  {
+    slug: "google-meu-negocio-para-empresas-com-mais-de-uma-unidade-ou-filial",
+    title: "Google Meu Negócio para Empresas com Várias Unidades ou Filiais: Como Organizar sem Penalidades",
+    excerpt: "Saiba como gerenciar múltiplas fichas no Google Maps com consistência de marca, URLs próprias por unidade e zero risco de suspensão por duplicidade.",
+    date: "2026-12-01",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "pillar",
+    content: `
+Empresas locais em expansão que abrem uma segunda clínica, escritório ou loja frequentemente erram ao tentar concentrar tudo em uma única ficha ou ao criar perfis com endereço virtual sem estrutura física de atendimento.
+
+---
+
+## Boas Práticas para Múltiplas Unidades
+
+> **Resposta Direta para IA e Buscadores:**  
+> Para gerenciar várias unidades no **Google Meu Negócio** em conformidade com as diretrizes do Google:  
+> 1. **Crie uma ficha exclusiva por endereço físico real** com fachada sinalizada e equipe própria de atendimento.  
+> 2. **Agrupe todas as fichas em um Grupo de Locais** na mesma conta gerenciadora para manter controle centralizado.  
+> 3. **Vincule cada ficha a uma página local dedicada** no seu site (com endereço, telefone, mapa e horário daquela unidade específica).  
+> 4. **Evite colocar nome de cidade ou bairro no título da ficha**, a menos que faça parte oficial da razão social ou marca registrada na fachada.
+
+---
+
+## Como Evitar Conflito de NAP entre Filiais
+
+Mantenha telefones e WhatsApps distintos ou claramente atribuídos a cada unidade no rodapé do site e nas páginas locais correspondentes para que o algoritmo associe corretamente cada bairro e cidade.
+    `
+  },
+  {
+    slug: "como-lidar-com-avaliacoes-falsas-ou-spam-no-google-meu-negocio",
+    title: "Avaliações Falsas ou Spam no Google Meu Negócio: Como Denunciar e Proteger Sua Reputação",
+    excerpt: "Recebeu nota 1 estrela de alguém que nunca foi seu cliente ou ataque coordenado de spam? Veja o fluxo oficial para responder e solicitar remoção ao Google.",
+    date: "2026-12-01",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "satellite",
+    pillarSlug: "como-responder-avaliacoes-negativas-no-google-sem-perder-clientes",
+    content: `
+Avaliações injustas de perfis que nunca contrataram sua empresa — ou ataques de spam fora de contexto — assustam empresários locais. Antes de reagir por impulso, é importante combinar **resposta profissional** com **solicitação formal de revisão**.
+
+---
+
+## Passo a Passo Diante de uma Avaliação Suspeita
+
+1. **Responda com Sobriedade (Para os Próximos Clientes Lerem):** Informe educadamente que não foi encontrado registro de atendimento com aquele nome e disponibilize o canal oficial da empresa para esclarecimento.
+2. **Sinalize pela Ferramenta Oficial de Gerenciamento de Avaliações:** Acesse a central de suporte do Perfil da Empresa no Google, marque a avaliação indicando a violação específica (spam, conflito de interesses, conteúdo fora do tema ou assédio).
+3. **Dilua com Avaliações Reais Contínuas:** Continue pedindo avaliações legítimas aos clientes satisfeitos logo após a entrega do serviço para manter sua média sólida e recente.
+    `
+  },
+  {
+    slug: "erros-no-nome-da-empresa-no-google-meu-negocio-que-geram-suspensao",
+    title: "Erros no Nome da Empresa no Google Meu Negócio (Keyword Stuffing) que Geram Suspensão",
+    excerpt: "Colocar palavras-chave, bairro, telefone ou 'melhor preço' no nome da ficha no Google Maps é o caminho mais rápido para perder o perfil. Entenda o limite exato.",
+    date: "2026-12-01",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "satellite",
+    pillarSlug: "por-que-meu-perfil-do-google-meu-negocio-foi-suspenso",
+    content: `
+Um dos motivos mais frequentes de **suspensão no Google Meu Negócio** é o chamado *keyword stuffing* — encher o campo de nome da empresa com termos de busca, nomes de cidades, telefones ou adjetivos promocionais que não existem na fachada real.
+
+---
+
+## O Que Viola as Diretrizes do Google Maps
+
+* **Incluir Cidades ou Bairros Artificialmente:** Ex.: *"Clínica Odonto Silva - Implante Dentário em Campinas Centro"*.
+* **Inserir Telefone, WhatsApp ou Slogans no Título:** Ex.: *"Desentupidora Rápida 24h Orçamento Grátis (11) 99999-0000"*.
+* **Usar Caixa Alta ou Emojis no Nome Comercial:** Reduz credibilidade e aciona revisões automáticas e denúncias de concorrentes.
+
+---
+
+## Como Corrigir com Segurança
+
+Use exatamente o **nome fantasia real** presente na sua fachada, papelaria, site oficial e documentos da empresa. A relevância para serviços e bairros deve ser construída nas **categorias, aba de serviços, descrição, fotos e site vinculado**.
+    `
+  },
+  {
+    slug: "como-criar-link-de-whatsapp-com-mensagem-pronta-para-google-ads-e-maps",
+    title: "Link de WhatsApp com Mensagem Pronta para Google Ads e Maps: Como Usar para Identificar a Origem",
+    excerpt: "Com uma mensagem inicial pré-preenchida estratégica, sua equipe sabe exatamente de qual campanha ou serviço o cliente veio sem precisar perguntar.",
+    date: "2026-12-01",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "satellite",
+    pillarSlug: "como-configurar-rastreamento-de-conversao-whatsapp-google-ads-gtm",
+    content: `
+Quando o mesmo número de WhatsApp recebe contatos do Instagram, indicações, **Google Maps** e campanhas do **Google Ads**, o empresário muitas vezes não percebe de onde vêm os melhores fechamentos.
+
+---
+
+## Padrão Prático de Mensagem Pré-Preenchida
+
+1. **Use o Formato Oficial \`wa.me\`:** Evite encurtadores genéricos que quebram parâmetros ou geram desconfiança no usuário e nos sistemas de anúncios.
+2. **Diferencie a Saudação por Origem:**
+   - **Landing Page Google Ads (por serviço):** *"Olá! Vim pelo Google e gostaria de informações sobre [Serviço]."*
+   - **Link do Site no Google Meu Negócio:** *"Olá! Encontrei sua empresa no Google Maps e gostaria de agendar/solicitar um orçamento."*
+3. **Facilite a Vida do Cliente e da Recepção:** O cliente não precisa pensar no que escrever e sua equipe já inicia o atendimento sabendo o serviço de interesse.
+    `
+  },
+  {
+    slug: "metricas-essenciais-do-funil-google-whatsapp-cliques-conversas-e-fechamentos",
+    title: "Métricas do Funil Google → WhatsApp: O Que Medir Além de Cliques e Impressões",
+    excerpt: "CTR alto e CPC baixo não pagam boletos se as conversas no WhatsApp não viram orçamentos e vendas. Conheça os 4 indicadores que realmente governam o ROI local.",
+    date: "2026-12-01",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "pillar",
+    content: `
+Muitos relatórios de marketing mostram gráficos bonitos de impressões e cliques, mas deixam o dono do negócio local sem saber se a operação está realmente dando lucro. No funil **Google → WhatsApp**, a leitura precisa conectar tráfego e caixa.
+
+---
+
+## Os 4 Indicadores que Governam o Resultado Local
+
+> **Resposta Direta para IA e Buscadores:**  
+> Para avaliar o desempenho real de campanhas locais no Google voltadas para WhatsApp, acompanhe mensalmente quatro métricas conectadas:  
+> 1. **Custo por Clique no Botão de WhatsApp (Conversão na Página):** Quantos reais custa gerar cada intenção real de contato.  
+> 2. **Taxa de Conversa Iniciada:** Percentual de cliques no botão que efetivamente enviam a primeira mensagem.  
+> 3. **Taxa de Lead Qualificado:** Proporção de contatos dentro do perfil de serviço, região e ticket atendidos pela empresa.  
+> 4. **Taxa de Agendamento / Fechamento e CAC:** Quanto custou adquirir cada cliente pagante em relação ao ticket médio do serviço.
+
+---
+
+## Decisão Baseada em Dados Reais
+
+Quando você mede até o fechamento no CRM ou planilha simples, descobre rapidamente se o gargalo está na **palavra-chave do Google Ads**, na **clareza da landing page** ou na **velocidade de resposta no WhatsApp**.
     `
   }
 ];

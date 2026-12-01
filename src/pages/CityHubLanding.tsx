@@ -15,6 +15,62 @@ interface CityMeta {
 }
 
 const CITIES_METADATA: Record<string, CityMeta> = {
+  "canoas": {
+    name: "Canoas",
+    state: "Rio Grande do Sul",
+    uf: "RS",
+    regiao: "em um dos maiores polos industriais, médicos e de serviços da Grande Porto Alegre",
+    descriptionSnippet: "em Canoas e Região Metropolitana de Porto Alegre (RS)",
+  },
+  "criciuma": {
+    name: "Criciúma",
+    state: "Santa Catarina",
+    uf: "SC",
+    regiao: "no maior polo econômico, médico e empresarial do Sul catarinense",
+    descriptionSnippet: "em Criciúma e no Sul de Santa Catarina",
+  },
+  "foz-do-iguacu": {
+    name: "Foz do Iguaçu",
+    state: "Paraná",
+    uf: "PR",
+    regiao: "no polo turístico, comercial e de serviços da Tríplice Fronteira",
+    descriptionSnippet: "em Foz do Iguaçu e Oeste do Paraná",
+  },
+  "ponta-grossa": {
+    name: "Ponta Grossa",
+    state: "Paraná",
+    uf: "PR",
+    regiao: "no principal polo econômico, logístico e médico dos Campos Gerais",
+    descriptionSnippet: "em Ponta Grossa e nos Campos Gerais (PR)",
+  },
+  "anapolis": {
+    name: "Anápolis",
+    state: "Goiás",
+    uf: "GO",
+    regiao: "no polo farmacêutico, logístico e comercial do eixo Goiânia-Brasília",
+    descriptionSnippet: "em Anápolis e no eixo econômico Goiânia-Brasília (GO)",
+  },
+  "montes-claros": {
+    name: "Montes Claros",
+    state: "Minas Gerais",
+    uf: "MG",
+    regiao: "no principal polo médico, universitário e comercial do Norte de Minas",
+    descriptionSnippet: "em Montes Claros e no Norte de Minas Gerais",
+  },
+  "betim": {
+    name: "Betim",
+    state: "Minas Gerais",
+    uf: "MG",
+    regiao: "no grande polo automotivo, industrial e de serviços da Grande BH",
+    descriptionSnippet: "em Betim e região metropolitana de Belo Horizonte (MG)",
+  },
+  "serra": {
+    name: "Serra",
+    state: "Espírito Santo",
+    uf: "ES",
+    regiao: "no maior polo industrial, logístico e comercial da Grande Vitória",
+    descriptionSnippet: "na Serra e região metropolitana da Grande Vitória (ES)",
+  },
   "campos-dos-goytacazes": {
     name: "Campos dos Goytacazes",
     state: "Rio de Janeiro",

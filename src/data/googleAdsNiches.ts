@@ -20,6 +20,305 @@ export interface GoogleAdsNicheConfig {
 }
 
 export const GOOGLE_ADS_NICHES: Record<string, GoogleAdsNicheConfig> = {
+  "paisagismo-e-jardinagem": {
+    "slug": "paisagismo-e-jardinagem",
+    "nome": "Empresas de Paisagismo e Implantação de Jardins",
+    "badge": "Google Ads · Paisagismo de Alto Padrão",
+    "headline": "Google Ads e Google Maps para Empresas de Paisagismo, Jardins Residenciais e Corporativos",
+    "subheadline": "Capte projetos de implantação de jardins de alto padrão, jardins verticais naturais, irrigação automatizada e contratos de manutenção para condomínios e empresas.",
+    "campaignFocus": "Projetos paisagísticos completos + Irrigação e jardim vertical + Manutenção recorrente B2B",
+    "typicalIntent": "Proprietários de casas, síndicos e arquitetos buscando execução completa e estética refinada",
+    "bottomFunnelKeywords": [
+      "empresa de paisagismo perto de mim",
+      "projeto e implantação de jardim residencial",
+      "jardim vertical natural orçamento empresa",
+      "manutenção de jardins para condomínios e empresas",
+      "sistema de irrigação automatizada para jardim"
+    ],
+    "negativeKeywords": [
+      "diarista jardim",
+      "mudas baratas",
+      "curso paisagismo grátis",
+      "como podar planta",
+      "ferramenta usada"
+    ],
+    "deliverables": [
+      "Campanhas separadas para projetos paisagísticos residenciais e manutenção contínua de condomínios",
+      "Negativação de buscas por diárias avulsas, varejo de mudas e tutoriais de jardinagem",
+      "Perfil no Google Maps otimizado com portfólio visual de projetos entregues na região",
+      "Triagem no WhatsApp solicitando área aproximada, fotos do espaço e tipo de projeto"
+    ],
+    "faqs": [
+      {
+        "q": "Como equilibrar projetos residenciais pontuais com contratos mensais de condomínios?",
+        "a": "Estruturamos dois grupos de anúncios distintos — um focado em implantação e design de jardins e outro em manutenção recorrente corporativa e condominial."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Trabalho com paisagismo e quero gerar mais orçamentos de projetos e contratos pelo Google."
+  },
+  "marmoraria-alto-padrao": {
+    "slug": "marmoraria-alto-padrao",
+    "nome": "Marmorarias e Bancadas em Pedras Naturais e Industrializadas",
+    "badge": "Google Ads · Marmoraria Alto Padrão",
+    "headline": "Google Ads e Maps para Marmorarias de Alto Padrão: Ilhas, Cozinhas e Projetos Sob Medida",
+    "subheadline": "Gere orçamentos qualificados para bancadas de cozinha, ilhas gourmet, lavatórios esculpidos e escadas em quartzito, mármore e superfícies ultracompactas.",
+    "campaignFocus": "Projetos sob medida em quartzito, quartzo e ultracompactos + Parcerias com arquitetos + Top 3 Maps",
+    "typicalIntent": "Proprietários em obra/reforma e arquitetos buscando acabamento premium e prazo confiável",
+    "bottomFunnelKeywords": [
+      "marmoraria alto padrão perto de mim",
+      "bancada de cozinha em quartzito orçamento",
+      "marmoraria especialista em dekton e ultracompacto",
+      "ilha gourmet em mármore sob medida",
+      "marmoraria para projeto de arquitetura"
+    ],
+    "negativeKeywords": [
+      "pedra usada",
+      "pia barata pronta",
+      "retalho grátis",
+      "vaga marmorista",
+      "olx",
+      "mercado livre"
+    ],
+    "deliverables": [
+      "Campanhas focadas em materiais de maior valor agregado (quartzito, mármore, quartzo e ultracompacto)",
+      "Negativação de buscas por pias prontas populares, retalhos usados e vagas de emprego",
+      "Otimização do Google Meu Negócio com fotos reais de ilhas, cortes em 45º e obras entregues",
+      "Fluxo de WhatsApp orientado para recebimento de planta ou projeto para orçamento rápido"
+    ],
+    "faqs": [
+      {
+        "q": "Como evitar pedidos apenas de soleiras ou pedras pequenas de baixo valor?",
+        "a": "Direcionamos os lances para buscas de projetos completos ('bancada sob medida', 'ilha gourmet', 'quartzito') e concentramos a entrega em bairros de perfil residencial e comercial compatível."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Tenho marmoraria de alto padrão e quero gerar mais orçamentos de projetos completos pelo Google."
+  },
+  "direito-agrario": {
+    "slug": "direito-agrario",
+    "nome": "Advogados de Direito Agrário e Regularização Rural",
+    "badge": "Google Ads · Direito Agrário",
+    "headline": "Google Ads e Google Meu Negócio para Advogados de Direito Agrário e Agronegócio",
+    "subheadline": "Atraia produtores rurais e empresas do agro que necessitam de assessoria técnica em contratos de arrendamento, crédito rural, regularização fundiária e defesa ambiental.",
+    "campaignFocus": "Contratos agrários e parceria rural + Crédito rural e alongamento + Regularização fundiária",
+    "typicalIntent": "Produtores rurais e gestores de fazendas buscando advogado especialista com atuação técnica",
+    "bottomFunnelKeywords": [
+      "advogado especialista em direito agrário",
+      "escritório advocacia contrato arrendamento rural",
+      "advogado crédito rural prorrogação dívida",
+      "advogado regularização fundiária imóvel rural",
+      "assessoria jurídica ambiental car embargo rural"
+    ],
+    "negativeKeywords": [
+      "incra telefone",
+      "modelo contrato grátis",
+      "vaga estágio",
+      "curso direito agrário",
+      "gratuito"
+    ],
+    "deliverables": [
+      "Campanhas geolocalizadas em polos agropecuários para demandas contratuais, fundiárias e de crédito",
+      "Negativação de modelos gratuitos de contratos de arrendamento e telefones de órgãos públicos",
+      "Google Meu Negócio estruturado com clareza institucional e aderência total às normas da OAB",
+      "Triagem inicial ágil pelo WhatsApp para agendamento de consulta jurídica presencial ou online"
+    ],
+    "regulatoryNote": "Em estrita observância ao Provimento 205/2021 do CFOAB: divulgação sóbria, técnica e informativa.",
+    "faqs": [
+      {
+        "q": "É possível anunciar para cidades e regiões produtoras vizinhas ao escritório?",
+        "a": "Sim. Configuramos a segmentação geográfica do Google Ads por raio ou municípios estratégicos do agronegócio mantendo atendimento presencial e digital."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo em Direito Agrário e quero estruturar a presença do meu escritório no Google."
+  },
+  "direito-condominial": {
+    "slug": "direito-condominial",
+    "nome": "Advogados de Direito Condominial",
+    "badge": "Google Ads · Direito Condominial",
+    "headline": "Google Ads e SEO Local para Advogados de Direito Condominial dentro das Normas da OAB",
+    "subheadline": "Posicione seu escritório para assessoria jurídica recorrente a condomínios e síndicos, cobrança de cotas em atraso, revisão de convenção e conflitos construtivos.",
+    "campaignFocus": "Assessoria mensal para condomínios + Cobrança condominial + Pareceres e assembleias",
+    "typicalIntent": "Síndicos, conselhos e administradoras buscando segurança jurídica contínua e especializada",
+    "bottomFunnelKeywords": [
+      "advogado especialista em direito condominial",
+      "assessoria jurídica para condomínios orçamento",
+      "escritório advocacia cobrança inadimplência condomínio",
+      "advogado revisão convenção regimento interno condomínio",
+      "consultoria jurídica para síndico profissional"
+    ],
+    "negativeKeywords": [
+      "modelo notificação grátis",
+      "modelo ata assembleia",
+      "curso síndico",
+      "defensoria",
+      "gratuito"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas para síndicos, condomínios residenciais/comerciais e administradoras",
+      "Negativação de modelos gratuitos de atas, notificações e dúvidas genéricas de moradores",
+      "Presença no Google Maps reforçando autoridade técnica e atendimento consultivo na região",
+      "Direcionamento para agendamento de reunião diagnóstica pelo WhatsApp do escritório"
+    ],
+    "regulatoryNote": "Comunicação estritamente informativa conforme o Provimento 205/2021 do CFOAB, sem mercantilização ou promessas de resultado.",
+    "faqs": [
+      {
+        "q": "O Google Ads funciona para fechar contratos mensais de assessoria condominial?",
+        "a": "Sim. Síndicos e conselhos pesquisam diretamente por advogado condominial quando enfrentam inadimplência elevada, obras ou necessidade de respaldo em assembleias."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo em Direito Condominial e quero posicionar meu escritório no Google para atender condomínios e síndicos."
+  },
+  "pilates-clinico": {
+    "slug": "pilates-clinico",
+    "nome": "Estúdios de Pilates Clínico e Reabilitação",
+    "badge": "Google Ads · Pilates Clínico",
+    "headline": "Google Ads e Maps para Estúdios de Pilates Clínico, Coluna e Reabilitação Física",
+    "subheadline": "Atraia alunos particulares que buscam pilates conduzido por fisioterapeutas para alívio de dores na coluna, hérnia de disco, postura, gestantes e pós-operatório.",
+    "campaignFocus": "Pilates terapêutico por fisioterapeutas + Reabilitação de coluna + Google Maps Local",
+    "typicalIntent": "Pessoas com indicação médica ou dor lombar buscando acompanhamento individualizado de alta qualidade",
+    "bottomFunnelKeywords": [
+      "pilates clínico com fisioterapeuta perto de mim",
+      "estúdio de pilates para hérnia de disco",
+      "pilates terapêutico avaliação fisioterapeuta",
+      "pilates para gestantes acompanhamento especializado",
+      "pilates reabilitação coluna particular"
+    ],
+    "negativeKeywords": [
+      "aula grátis",
+      "totalpass",
+      "wellhub barato",
+      "curso instrutor",
+      "aparelho usado",
+      "vaga"
+    ],
+    "deliverables": [
+      "Campanhas focadas em reabilitação clínica, coluna e atendimento individual ou em pequenos grupos",
+      "Negativação de buscas por cursos de formação, equipamentos usados e planos populares de baixo valor",
+      "Google Meu Negócio otimizado com fotos dos aparelhos, horários e diferenciais clínicos do estúdio",
+      "Funil no WhatsApp orientado ao agendamento da avaliação postural inicial"
+    ],
+    "regulatoryNote": "Divulgação informativa em conformidade com as diretrizes do COFFITO/CREFITO para fisioterapia e reabilitação.",
+    "faqs": [
+      {
+        "q": "Como diferenciar meu estúdio clínico de academias comuns no Google Ads?",
+        "a": "Posicionamos os anúncios para termos de saúde e reabilitação (como coluna, postura e fisioterapeuta) e destacamos na página a condução clínica especializada."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Tenho estúdio de Pilates Clínico e quero captar mais alunos particulares pelo Google."
+  },
+  "odontopediatria": {
+    "slug": "odontopediatria",
+    "nome": "Odontopediatras e Clínicas Odontológicas Infantis",
+    "badge": "Google Ads · Odontopediatria",
+    "headline": "Google Ads e Google Meu Negócio para Odontopediatras e Clínicas Infantis",
+    "subheadline": "Conecte sua clínica a pais que buscam atendimento odontológico infantil humanizado, prevenção desde o primeiro dentinho, controle de cárie e ortopedia funcional.",
+    "campaignFocus": "Primeira consulta infantil + Prevenção e acolhimento lúdico + Top 3 no Google Maps",
+    "typicalIntent": "Pais buscando dentista especialista em crianças com paciência, estrutura adequada e confiança",
+    "bottomFunnelKeywords": [
+      "odontopediatra particular perto de mim",
+      "dentista infantil especialista em crianças",
+      "clínica odontopediatria consulta particular",
+      "dentista para bebê primeiro dente",
+      "odontopediatra atendimento humanizado criança"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "posto de saúde",
+      "gratuito",
+      "faculdade odontologia",
+      "curso",
+      "estágio"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas para pais em busca de prevenção infantil, urgências e ortopedia funcional",
+      "Negativação de termos ligados a atendimento gratuito, faculdades e conteúdo acadêmico",
+      "Perfil no Google Maps otimizado com fotos do ambiente acolhedor e avaliações de famílias locais",
+      "Canal direto no WhatsApp para orientação dos pais e agendamento da avaliação infantil"
+    ],
+    "regulatoryNote": "Comunicação ética em conformidade com o Código de Ética Odontológica (CFO), sem mercantilização ou promessas de resultado.",
+    "faqs": [
+      {
+        "q": "Como o Google Maps influencia a escolha dos pais por um odontopediatra?",
+        "a": "Pais avaliam fotos reais do consultório, proximidade e relatos de acolhimento de outras famílias nas avaliações antes de enviar mensagem pelo WhatsApp."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou odontopediatra e quero atrair mais famílias particulares para minha clínica pelo Google."
+  },
+  "mastologia": {
+    "slug": "mastologia",
+    "nome": "Mastologistas e Clínicas de Saúde da Mama",
+    "badge": "Google Ads · Mastologia",
+    "headline": "Google Ads e Maps para Mastologistas: Consultas Preventivas e Diagnóstico Particular",
+    "subheadline": "Posicione sua clínica no topo das buscas locais para avaliação mamária particular, investigação de nódulos, biópsia guiada e acompanhamento cirúrgico especializado.",
+    "campaignFocus": "Avaliação preventiva particular + Investigação diagnóstica ágil + Presença no Google Maps",
+    "typicalIntent": "Pacientes buscando acolhimento médico rápido, confiança técnica e segurança diagnóstica",
+    "bottomFunnelKeywords": [
+      "mastologista particular perto de mim",
+      "médico especialista em nódulo na mama",
+      "consulta mastologista avaliação preventiva",
+      "clínica de mastologia exame e biópsia",
+      "mastologista cirurgia mamária particular"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "mutirão gratuito",
+      "gratuito",
+      "curso medicina",
+      "vaga residência",
+      "estágio"
+    ],
+    "deliverables": [
+      "Campanhas estruturadas com sobriedade e acolhimento para consulta preventiva e investigação diagnóstica",
+      "Negativação preventiva de mutirões gratuitos, atendimentos pelo SUS e termos acadêmicos",
+      "Otimização do Perfil da Empresa no Google Maps reforçando credenciais médicas e acessibilidade",
+      "Atendimento direto via WhatsApp da clínica para agendamento prioritário"
+    ],
+    "regulatoryNote": "Em total conformidade com a Resolução CFM nº 2.336/2023 sobre ética, sobriedade e caráter informativo na publicidade médica.",
+    "faqs": [
+      {
+        "q": "O Google Ads ajuda a reduzir o tempo entre a dúvida da paciente e o agendamento?",
+        "a": "Sim. Quando uma paciente pesquisa um mastologista na região após um exame de imagem, aparecer no topo com comunicação clara e botão direto de WhatsApp agiliza o agendamento."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo em Mastologia e quero posicionar meu consultório no Google para pacientes particulares."
+  },
+  "pneumologia": {
+    "slug": "pneumologia",
+    "nome": "Pneumologistas e Clínicas Respiratórias",
+    "badge": "Google Ads · Pneumologia",
+    "headline": "Google Ads e Google Meu Negócio para Pneumologistas e Clínicas Respiratórias",
+    "subheadline": "Atraia pacientes particulares para tratamento de asma, DPOC, apneia do sono, tosse crônica e exames de espirometria com conformidade total às normas do CFM.",
+    "campaignFocus": "Consultas particulares em saúde respiratória + Exames de função pulmonar + Top 3 no Google Maps",
+    "typicalIntent": "Pacientes buscando diagnóstico respiratório especializado e agendamento particular ágil",
+    "bottomFunnelKeywords": [
+      "pneumologista particular perto de mim",
+      "médico especialista em apneia do sono e ronco",
+      "exame de espirometria clínica particular",
+      "pneumologista especialista em asma e bronquite",
+      "consulta pneumologista avaliação pós-covid"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "posto de saúde",
+      "gratuito",
+      "remédio caseiro",
+      "xarope natural",
+      "estágio"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas por condição clínica (asma, DPOC, distúrbios do sono e espirometria)",
+      "Negativação rigorosa de buscas por rede pública, receitas caseiras e medicamentos sem prescrição",
+      "Otimização do Google Meu Negócio com categorias médicas corretas e fotos reais do consultório",
+      "Integração com o WhatsApp da recepção para triagem rápida e agendamento de consulta particular"
+    ],
+    "regulatoryNote": "Publicidade médica conduzida em estrita observância à Resolução CFM nº 2.336/2023: caráter informativo, sóbrio e sem promessas de cura.",
+    "faqs": [
+      {
+        "q": "Como evitar pacientes que buscam apenas atendimento pelo SUS ou receitas caseiras?",
+        "a": "Aplicamos listas de palavras-chave negativas para termos da rede pública e soluções caseiras, enquanto os anúncios deixam claro o foco em consulta e exames particulares."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou pneumologista e quero estruturar o Google Ads e Maps para atrair mais pacientes particulares."
+  },
   "vidracaria-alto-padrao": {
     "slug": "vidracaria-alto-padrao",
     "nome": "Vidraçarias, Envidraçamento de Sacadas e Esquadrias",
