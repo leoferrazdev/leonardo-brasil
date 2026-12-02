@@ -28184,6 +28184,38 @@
     {
       "slug": "paisagismo-e-jardinagem",
       "nome": "Paisagismo de Alto Padrão"
+    },
+    {
+      "slug": "nefrologia",
+      "nome": "Nefrologia"
+    },
+    {
+      "slug": "geriatria",
+      "nome": "Geriatria"
+    },
+    {
+      "slug": "proteses-dentarias",
+      "nome": "Próteses Dentárias"
+    },
+    {
+      "slug": "terapia-ocupacional",
+      "nome": "Terapia Ocupacional"
+    },
+    {
+      "slug": "direito-ambiental",
+      "nome": "Direito Ambiental"
+    },
+    {
+      "slug": "direito-administrativo",
+      "nome": "Direito Administrativo"
+    },
+    {
+      "slug": "esquadrias-de-aluminio",
+      "nome": "Esquadrias de Alumínio"
+    },
+    {
+      "slug": "impermeabilizacao",
+      "nome": "Impermeabilização"
     }
   ]
 }

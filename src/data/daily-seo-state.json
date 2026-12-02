@@ -55,7 +55,15 @@
     "direito-condominial",
     "direito-agrario",
     "marmoraria-alto-padrao",
-    "paisagismo-e-jardinagem"
+    "paisagismo-e-jardinagem",
+    "nefrologia",
+    "geriatria",
+    "proteses-dentarias",
+    "terapia-ocupacional",
+    "direito-ambiental",
+    "direito-administrativo",
+    "esquadrias-de-aluminio",
+    "impermeabilizacao"
   ],
   "publishedCityHubs": [
     "campinas",
@@ -113,7 +121,15 @@
     "ponta-grossa",
     "foz-do-iguacu",
     "criciuma",
-    "canoas"
+    "canoas",
+    "palmas",
+    "porto-velho",
+    "mogi-das-cruzes",
+    "taubate",
+    "limeira",
+    "sao-jose-dos-pinhais",
+    "campina-grande",
+    "vitoria-da-conquista"
   ],
   "publishedBlogSlugs": [
     "como-funciona-o-leilao-do-google-ads-para-negocios-locais",
@@ -171,7 +187,15 @@
     "como-lidar-com-avaliacoes-falsas-ou-spam-no-google-meu-negocio",
     "erros-no-nome-da-empresa-no-google-meu-negocio-que-geram-suspensao",
     "como-criar-link-de-whatsapp-com-mensagem-pronta-para-google-ads-e-maps",
-    "metricas-essenciais-do-funil-google-whatsapp-cliques-conversas-e-fechamentos"
+    "metricas-essenciais-do-funil-google-whatsapp-cliques-conversas-e-fechamentos",
+    "como-estruturar-campanha-google-ads-por-servico-e-nao-tudo-misturado",
+    "palavras-chave-negativas-para-clinicas-e-consultorios-no-google-ads",
+    "como-pedir-avaliacoes-no-google-meu-negocio-pelo-whatsapp-sem-ser-chato",
+    "atributos-e-horarios-especiais-no-google-meu-negocio-impacto-no-maps",
+    "como-qualificar-leads-no-whatsapp-em-3-perguntas-antes-do-orcamento",
+    "velocidade-da-landing-page-por-que-site-lento-faz-voce-pagar-mais-caro-no-google-ads",
+    "como-definir-raio-de-atendimento-no-google-ads-para-negocios-locais",
+    "seo-local-e-ia-como-preparar-sua-empresa-para-aparecer-no-chatgpt-e-ai-overviews"
   ],
   "runs": [
     {
@@ -403,6 +427,39 @@
         "erros-no-nome-da-empresa-no-google-meu-negocio-que-geram-suspensao",
         "como-criar-link-de-whatsapp-com-mensagem-pronta-para-google-ads-e-maps",
         "metricas-essenciais-do-funil-google-whatsapp-cliques-conversas-e-fechamentos"
+      ]
+    },
+    {
+      "timestamp": "2026-12-02T12:06:49.338Z",
+      "batchNiches": [
+        "nefrologia",
+        "geriatria",
+        "proteses-dentarias",
+        "terapia-ocupacional",
+        "direito-ambiental",
+        "direito-administrativo",
+        "esquadrias-de-aluminio",
+        "impermeabilizacao"
+      ],
+      "batchCities": [
+        "palmas",
+        "porto-velho",
+        "mogi-das-cruzes",
+        "taubate",
+        "limeira",
+        "sao-jose-dos-pinhais",
+        "campina-grande",
+        "vitoria-da-conquista"
+      ],
+      "batchBlog": [
+        "como-estruturar-campanha-google-ads-por-servico-e-nao-tudo-misturado",
+        "palavras-chave-negativas-para-clinicas-e-consultorios-no-google-ads",
+        "como-pedir-avaliacoes-no-google-meu-negocio-pelo-whatsapp-sem-ser-chato",
+        "atributos-e-horarios-especiais-no-google-meu-negocio-impacto-no-maps",
+        "como-qualificar-leads-no-whatsapp-em-3-perguntas-antes-do-orcamento",
+        "velocidade-da-landing-page-por-que-site-lento-faz-voce-pagar-mais-caro-no-google-ads",
+        "como-definir-raio-de-atendimento-no-google-ads-para-negocios-locais",
+        "seo-local-e-ia-como-preparar-sua-empresa-para-aparecer-no-chatgpt-e-ai-overviews"
       ]
     }
   ]

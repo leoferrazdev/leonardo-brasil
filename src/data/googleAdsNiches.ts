@@ -20,6 +20,305 @@ export interface GoogleAdsNicheConfig {
 }
 
 export const GOOGLE_ADS_NICHES: Record<string, GoogleAdsNicheConfig> = {
+  "impermeabilizacao": {
+    "slug": "impermeabilizacao",
+    "nome": "Empresas de Impermeabilização Predial e Residencial",
+    "badge": "Google Ads · Impermeabilização",
+    "headline": "Google Ads e Google Maps para Empresas de Impermeabilização de Lajes, Piscinas e Condomínios",
+    "subheadline": "Capte orçamentos técnicos de alta demanda para impermeabilização de lajes, terraços, piscinas, reservatórios, subsolos e fachadas prediais.",
+    "campaignFocus": "Lajes, piscinas e reservatórios + Contratos com condomínios e construtoras + Google Maps Local",
+    "typicalIntent": "Síndicos, engenheiros e proprietários com problema ativo de infiltração buscando solução técnica definitiva",
+    "bottomFunnelKeywords": [
+      "empresa de impermeabilização perto de mim",
+      "impermeabilização de laje com manta asfáltica orçamento",
+      "empresa impermeabilização de piscina e reservatório",
+      "impermeabilização predial para condomínios",
+      "tratamento de infiltração em subsolo e garagem"
+    ],
+    "negativeKeywords": [
+      "produto impermeabilizante preço",
+      "balde tinta borracha",
+      "como fazer em casa",
+      "leroy merlin",
+      "vaga pedreiro"
+    ],
+    "deliverables": [
+      "Campanhas divididas por aplicação técnica (lajes expostas, piscinas, caixas d'água e condomínios)",
+      "Negativação de buscas por compra de latas no varejo e tutoriais caseiros de 'faça você mesmo'",
+      "Otimização do Google Meu Negócio destacando garantia técnica, ART/laudo e obras atendidas",
+      "Atendimento rápido no WhatsApp para agendamento de vistoria técnica no local"
+    ],
+    "faqs": [
+      {
+        "q": "Como impedir que meu orçamento no Google Ads vá para quem só quer comprar manta ou tinta?",
+        "a": "Negativamos nomes de lojas de materiais de construção, marcas de baldes e termos como 'preço m2 produto', focando os anúncios em serviço técnico executado com garantia."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Tenho empresa de impermeabilização e quero captar mais obras e condomínios pelo Google."
+  },
+  "esquadrias-de-aluminio": {
+    "slug": "esquadrias-de-aluminio",
+    "nome": "Empresas de Esquadrias de Alumínio e Fachadas",
+    "badge": "Google Ads · Esquadrias de Alumínio",
+    "headline": "Google Ads e Maps para Esquadrias de Alumínio de Alto Padrão e Pele de Vidro",
+    "subheadline": "Gere orçamentos qualificados de portas pivotantes, janelas acústicas, fachadas em pele de vidro e linhas Gold e Suprema para obras residenciais e corporativas.",
+    "campaignFocus": "Obras completas e alto padrão + Linhas acústicas e minimalistas + Top 3 no Google Maps",
+    "typicalIntent": "Proprietários em fase de obra, construtoras e arquitetos buscando fornecedor confiável para projeto completo",
+    "bottomFunnelKeywords": [
+      "fábrica de esquadrias de alumínio perto de mim",
+      "esquadrias de alumínio alto padrão orçamento",
+      "janela acústica alumínio sob medida",
+      "porta pivotante alumínio linha gold",
+      "fachada pele de vidro empresa especialista"
+    ],
+    "negativeKeywords": [
+      "esquadria usada",
+      "sucata alumínio",
+      "perfil avulso barato",
+      "vaga serralheiro",
+      "olx",
+      "mercado livre"
+    ],
+    "deliverables": [
+      "Campanhas voltadas a projetos completos de obras, linhas premium e isolamento termoacústico",
+      "Negativação de vendas de sucata, perfis avulsos, esquadrias usadas e vagas de oficina",
+      "Google Meu Negócio otimizado com fotos de obras entregues, showroom e avaliações reais",
+      "Fluxo de WhatsApp estruturado para recebimento do caderno de esquadrias ou projeto arquitetônico"
+    ],
+    "faqs": [
+      {
+        "q": "Como evitar pedidos de conserto simples ou janelinhas prontas de varejo?",
+        "a": "Segmentamos palavras-chave de projeto sob medida e linhas técnicas (Gold, Suprema, Minimalista, Acústica), negativando termos de reparo simples e varejo popular."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Tenho empresa de esquadrias de alumínio e quero gerar mais orçamentos de obras completas pelo Google."
+  },
+  "direito-administrativo": {
+    "slug": "direito-administrativo",
+    "nome": "Advogados de Direito Administrativo e Licitações",
+    "badge": "Google Ads · Direito Administrativo",
+    "headline": "Google Ads e Google Meu Negócio para Advogados de Direito Administrativo e Licitações",
+    "subheadline": "Posicione seu escritório para assessoria em licitações públicas (Lei 14.133), impugnações, contratos administrativos, improbidade e defesa de servidores.",
+    "campaignFocus": "Licitações e contratos públicos + Recursos administrativos + Defesa de servidores e agentes públicos",
+    "typicalIntent": "Empresas licitantes e servidores buscando orientação jurídica ágil com prazos administrativos curtos",
+    "bottomFunnelKeywords": [
+      "advogado especialista em direito administrativo",
+      "advogado para licitações e contratos públicos",
+      "assessoria jurídica impugnação edital pregão",
+      "advogado defesa pad servidor público",
+      "escritório direito administrativo consulta"
+    ],
+    "negativeKeywords": [
+      "portal transparência",
+      "diário oficial grátis",
+      "concurso público edital",
+      "modelo recurso grátis",
+      "apostila"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas entre assessoria para empresas licitantes e demandas de servidores públicos",
+      "Negativação de portais governamentais, editais de concursos e modelos gratuitos de petição",
+      "Otimização do Perfil da Empresa no Google Maps com foco em autoridade institucional",
+      "Integração direta com o WhatsApp do escritório para atendimento rápido dentro dos prazos legais"
+    ],
+    "regulatoryNote": "Em estrita observância ao Provimento 205/2021 do CFOAB: divulgação técnica, discreta e sem promessas de êxito.",
+    "faqs": [
+      {
+        "q": "Empresas que participam de pregões realmente buscam advogado pelo Google?",
+        "a": "Sim. Quando há inabilitação, desclassificação ou penalidade contratual com prazo curto de recurso, a busca no Google por especialista em licitações é imediata."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo em Direito Administrativo e quero gerar mais consultas qualificadas para meu escritório via Google."
+  },
+  "direito-ambiental": {
+    "slug": "direito-ambiental",
+    "nome": "Advogados de Direito Ambiental e Licenciamento",
+    "badge": "Google Ads · Direito Ambiental",
+    "headline": "Google Ads e SEO Local para Advogados de Direito Ambiental dentro das Normas da OAB",
+    "subheadline": "Atraia empresas, indústrias e produtores rurais que necessitam de defesa em autos de infração, desembargos, licenciamento ambiental e compliance.",
+    "campaignFocus": "Defesa em autuações e embargos + Licenciamento e regularização + Consultoria preventiva B2B",
+    "typicalIntent": "Empresários e gestores buscando assessoria jurídica imediata e técnica diante de fiscalizações ou projetos",
+    "bottomFunnelKeywords": [
+      "advogado especialista em direito ambiental",
+      "escritório advocacia defesa auto de infração ibama",
+      "advogado desembargo ambiental e multa",
+      "consultoria jurídica licenciamento ambiental empresas",
+      "advogado ambiental para indústria e agronegócio"
+    ],
+    "negativeKeywords": [
+      "ibama telefone",
+      "concurso ibama",
+      "modelo recurso grátis",
+      "curso direito ambiental",
+      "vaga estágio"
+    ],
+    "deliverables": [
+      "Campanhas B2B orientadas para defesas administrativas/judiciais, embargos e compliance ambiental",
+      "Negativação de concursos públicos, telefones de órgãos ambientais e modelos gratuitos de recursos",
+      "Presença institucional no Google Maps reforçando atuação técnica e atendimento corporativo",
+      "Rastreamento de contatos recebidos no WhatsApp para agendamento de reunião consultiva"
+    ],
+    "regulatoryNote": "Comunicação estritamente informativa e sóbria, conforme o Provimento 205/2021 do CFOAB.",
+    "faqs": [
+      {
+        "q": "Como o escritório evita cliques de estudantes ou pessoas buscando telefone do IBAMA?",
+        "a": "Aplicamos listas específicas de negativação para órgãos públicos, concursos e materiais de estudo, mantendo o anúncio focado em assessoria jurídica empresarial."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo em Direito Ambiental e quero posicionar meu escritório no Google para atender empresas e produtores."
+  },
+  "terapia-ocupacional": {
+    "slug": "terapia-ocupacional",
+    "nome": "Clínicas de Terapia Ocupacional e Reabilitação",
+    "badge": "Google Ads · Terapia Ocupacional",
+    "headline": "Google Ads e Maps para Clínicas de Terapia Ocupacional e Integração Sensorial",
+    "subheadline": "Posicione sua clínica para atendimento particular em integração sensorial infantil, reabilitação neurológica de adultos e autonomia funcional.",
+    "campaignFocus": "Integração sensorial infantil + Reabilitação pós-AVC e mão + Google Maps Local",
+    "typicalIntent": "Pais e familiares buscando clínica multidisciplinar estruturada com terapeuta ocupacional habilitado",
+    "bottomFunnelKeywords": [
+      "terapia ocupacional particular perto de mim",
+      "clínica de terapia ocupacional infantil integração sensorial",
+      "terapeuta ocupacional especialista em autismo tea",
+      "terapia ocupacional reabilitação neurológica adulto",
+      "avaliação terapia ocupacional particular"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "caps gratuito",
+      "vaga terapeuta ocupacional",
+      "salário to",
+      "curso online",
+      "faculdade"
+    ],
+    "deliverables": [
+      "Campanhas separadas entre terapia ocupacional infantil (integração sensorial) e reabilitação de adultos",
+      "Negativação de vagas de emprego, faculdades, estágios e serviços públicos gratuitos",
+      "Google Meu Negócio otimizado com fotos reais das salas terapêuticas e clareza de localização",
+      "Direcionamento direto para o WhatsApp da coordenação para triagem de horários e avaliação"
+    ],
+    "regulatoryNote": "Divulgação técnica e informativa em conformidade com as diretrizes do COFFITO/CREFITO.",
+    "faqs": [
+      {
+        "q": "O Google Ads funciona bem para clínicas particulares de integração sensorial?",
+        "a": "Sim. Pais frequentemente pesquisam no Google logo após o encaminhamento médico ou escolar, buscando clínicas próximas com sala equipada e disponibilidade de horário."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Administro uma clínica de Terapia Ocupacional e quero estruturar nossa captação particular no Google."
+  },
+  "proteses-dentarias": {
+    "slug": "proteses-dentarias",
+    "nome": "Clínicas de Próteses Dentárias e Reabilitação Oral",
+    "badge": "Google Ads · Próteses Dentárias",
+    "headline": "Google Ads e Google Meu Negócio para Próteses Dentárias e Reabilitação Oral",
+    "subheadline": "Atraia pacientes decididos buscando prótese protocolo sobre implantes, prótese fixa em porcelana e reabilitação oral completa de alto padrão.",
+    "campaignFocus": "Prótese protocolo e fixa + Reabilitação oral estética e funcional + Top 3 no Google Maps",
+    "typicalIntent": "Pacientes buscando recuperar função mastigatória e estética com segurança clínica e planejamento previsível",
+    "bottomFunnelKeywords": [
+      "clínica de prótese dentária perto de mim",
+      "prótese protocolo sobre implantes avaliação",
+      "dentista especialista em reabilitação oral",
+      "prótese dentária fixa em porcelana particular",
+      "especialista em prótese dentária consulta"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "dentadura grátis",
+      "posto de saúde",
+      "cola para dentadura",
+      "curso protético",
+      "faculdade"
+    ],
+    "deliverables": [
+      "Campanhas estruturadas por tipo de reabilitação (protocolo, coroas em zircônia, prótese fixa e overdenture)",
+      "Negativação severa de termos ligados a atendimento gratuito, produtos de farmácia e faculdades",
+      "Otimização do perfil no Google Maps com foco em estrutura da clínica e avaliações de pacientes atendidos",
+      "Fluxo de WhatsApp orientado ao agendamento da avaliação odontológica presencial"
+    ],
+    "regulatoryNote": "Comunicação ética em conformidade com o Código de Ética Odontológica (CFO), sem divulgação de preços promocionais ou promessas irreais.",
+    "faqs": [
+      {
+        "q": "Como filtrar curiosos que só querem tabela de preço de dentadura popular?",
+        "a": "Segmentamos palavras-chave de reabilitação oral e prótese protocolo/fixa, negativamos termos populares e estruturamos o anúncio focado em avaliação clínica personalizada."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Tenho clínica focada em próteses dentárias e reabilitação oral e quero atrair mais pacientes qualificados no Google."
+  },
+  "geriatria": {
+    "slug": "geriatria",
+    "nome": "Geriatras e Clínicas de Saúde do Idoso",
+    "badge": "Google Ads · Geriatria",
+    "headline": "Google Ads e Maps para Geriatras: Consultas Particulares e Longevidade Saudável",
+    "subheadline": "Conecte seu consultório a familiares e pacientes que buscam acompanhamento geriátrico completo, revisão de polifarmácia, memória e envelhecimento ativo.",
+    "campaignFocus": "Avaliação geriátrica ampla + Acompanhamento familiar contínuo + Presença de confiança no Google Maps",
+    "typicalIntent": "Filhos e familiares buscando médico geriatra atencioso e experiente para atendimento presencial ou domiciliar",
+    "bottomFunnelKeywords": [
+      "médico geriatra particular perto de mim",
+      "consulta com geriatra especialista em idosos",
+      "geriatra atendimento domiciliar particular",
+      "clínica de geriatria avaliação de memória",
+      "médico especialista em longevidade e terceira idade"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "asilo gratuito",
+      "lar de idosos barato",
+      "vaga cuidador",
+      "curso geriatria",
+      "gratuito"
+    ],
+    "deliverables": [
+      "Campanhas direcionadas a familiares decisores buscando acompanhamento geriátrico particular e humanizado",
+      "Negativação de buscas por instituições asilares gratuitas, vagas de cuidador e atendimento pelo SUS",
+      "Google Meu Negócio otimizado destacando acessibilidade da clínica, horários e credenciais médicas",
+      "Canal direto no WhatsApp para orientar familiares e agendar a primeira avaliação geriátrica"
+    ],
+    "regulatoryNote": "Em conformidade integral com a Resolução CFM nº 2.336/2023 sobre ética, sobriedade e caráter informativo na divulgação médica.",
+    "faqs": [
+      {
+        "q": "É possível anunciar especificamente para atendimento geriátrico domiciliar?",
+        "a": "Sim. Criamos grupos de anúncios dedicados para visita médica domiciliar na sua área de cobertura e outros focados em consultas no consultório."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo em Geriatria e quero posicionar minha clínica no Google para atrair mais pacientes particulares."
+  },
+  "nefrologia": {
+    "slug": "nefrologia",
+    "nome": "Nefrologistas e Clínicas de Saúde Renal",
+    "badge": "Google Ads · Nefrologia",
+    "headline": "Google Ads e Google Meu Negócio para Nefrologistas e Clínicas Renais",
+    "subheadline": "Atraia pacientes particulares para prevenção de doença renal crônica, investigação de hipertensão de difícil controle e acompanhamento nefrológico contínuo em conformidade com o CFM.",
+    "campaignFocus": "Consultas nefrológicas particulares + Prevenção renal e cálculo renal recorrente + Top 3 no Google Maps",
+    "typicalIntent": "Pacientes encaminhados após alterações em exames de creatinina ou buscando segunda opinião nefrológica particular",
+    "bottomFunnelKeywords": [
+      "nefrologista particular perto de mim",
+      "médico especialista em rins consulta particular",
+      "nefrologista especialista em creatinina alta",
+      "clínica de nefrologia consulta avaliação renal",
+      "nefrologista prevenção cálculo renal recorrente"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "gratuito",
+      "hemodiálise sus",
+      "vaga técnico enfermagem",
+      "curso nefrologia",
+      "estágio"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas por demanda clínica (função renal, hipertensão secundária, litíase e acompanhamento crônico)",
+      "Negativação de termos ligados à rede pública, vagas hospitalares e conteúdos acadêmicos",
+      "Otimização do Perfil da Empresa no Google Maps com foco em autoridade médica e localização da clínica",
+      "Integração direta com o WhatsApp da recepção para agendamento rápido de consultas particulares"
+    ],
+    "regulatoryNote": "Publicidade médica conduzida em estrita observância à Resolução CFM nº 2.336/2023: caráter informativo, sóbrio e sem promessas de resultado.",
+    "faqs": [
+      {
+        "q": "Como o Google Ads ajuda o nefrologista a captar pacientes de consultório particular?",
+        "a": "Posicionamos sua clínica exatamente no momento em que o paciente recebe um exame alterado ou encaminhamento médico e busca um especialista em rins na sua cidade."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou nefrologista e quero estruturar o Google Ads e Maps para ampliar os agendamentos particulares do meu consultório."
+  },
   "paisagismo-e-jardinagem": {
     "slug": "paisagismo-e-jardinagem",
     "nome": "Empresas de Paisagismo e Implantação de Jardins",

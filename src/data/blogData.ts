@@ -13,6 +13,86 @@
 }
 
 export const BLOG_POSTS: BlogPost[] = [  {
+    slug: "seo-local-e-ia-como-preparar-sua-empresa-para-aparecer-no-chatgpt-e-ai-overviews",
+    title: "SEO Local e Inteligência Artificial (GEO): Como Preparar Sua Empresa para Aparecer no ChatGPT e Google AI Overviews",
+    excerpt: "Buscadores generativos já recomendam clínicas, escritórios e prestadores locais diretamente nas respostas. Veja os sinais técnicos e editoriais que garantem citações.",
+    date: "2026-12-02",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "pillar",
+    content: "O comportamento de busca mudou: além da lista tradicional de links e do **Google Maps**, clientes já perguntam ao **ChatGPT**, **Perplexity** e às **Visões Gerais de IA do Google (AI Overviews)** qual especialista ou empresa contratar na cidade.\n\n---\n\n## Os 4 Pilares da Visibilidade Local para Buscadores de IA (GEO)\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para aumentar a probabilidade de sua empresa local ser recomendada por mecanismos de IA e pelo Google em 2026/2027:  \n> 1. **Mantenha páginas pré-renderizadas com HTML limpo e estruturado**, permitindo que crawlers de IA leiam serviços, cidade, diferenciais e FAQ sem depender de JavaScript pesado.  \n> 2. **Implemente Dados Estruturados (JSON-LD)** de *LocalBusiness*, *Service* e *FAQPage* alinhados ao conteúdo visível da página.  \n> 3. **Consolide reputação e NAP consistentes** entre site oficial, Perfil da Empresa no Google e diretórios confiáveis da sua cidade.  \n> 4. **Publique respostas objetivas e técnicas** para as dúvidas reais dos clientes, com transparência regulatória (CFM, OAB, CFO) quando aplicável.\n\n---\n\n## Por Que Quem Começa Agora Constrói Vantagem Duradoura\n\nNegócios locais que combinam **Google Meu Negócio sólido**, **site rápido com páginas específicas por serviço e cidade** e **clareza factual** captam demanda tanto no clique tradicional quanto nas recomendações diretas por inteligência artificial."
+  },
+  {
+    slug: "como-definir-raio-de-atendimento-no-google-ads-para-negocios-locais",
+    title: "Raio de Atendimento no Google Ads Local: Como Definir a Distância Ideal para Não Queimar Verba",
+    excerpt: "Anunciar para uma metrópole inteira com verba enxuta dilui suas impressões. Aprenda a calcular o raio de quilômetros certo conforme o seu ticket médio.",
+    date: "2026-12-02",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Um erro frequente de negócios locais com orçamento mensal moderado é marcar a cidade inteira — ou o estado inteiro — nas configurações de local do **Google Ads**, sem considerar a distância real que o cliente aceita percorrer ou que a equipe consegue atender.\n\n---\n\n## Regra Prática de Segmentação por Tipo de Negócio\n\n* **Negócios de Proximidade (Odontologia Geral, Pilates, Serviços Rápidos):** Comece com um raio de **3 km a 8 km** ao redor do endereço ou bairros-alvo com maior aderência de público.\n* **Especialidades Médicas, Advocacia e Projetos de Alto Ticket:** Amplie para **10 km a 25 km** ou municípios vizinhos, sempre usando a opção *\"Presença: pessoas que estão ou frequentam suas regiões de segmentação\"*.\n* **Exclusão de Áreas Inviáveis:** Remova bairros ou cidades fora da sua logística antes mesmo de escalar o orçamento diário."
+  },
+  {
+    slug: "velocidade-da-landing-page-por-que-site-lento-faz-voce-pagar-mais-caro-no-google-ads",
+    title: "Velocidade da Landing Page: Por Que Um Site Lento Faz Você Pagar Mais Caro por Clique no Google Ads",
+    excerpt: "Mais de 70% das buscas locais acontecem no celular. Se sua página demora para abrir no 4G, você paga pelo clique e perde o lead antes dele ver o botão do WhatsApp.",
+    date: "2026-12-02",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "satellite",
+    content: "Muitos anunciantes culpam o **Google Ads** quando o custo por conversa no WhatsApp sobe, mas ignoram que o usuário clicou no anúncio e desistiu durante 5 segundos de tela branca no celular.\n\n---\n\n## O Impacto Duplo da Lentidão\n\n1. **Desperdício Imediato de Cliques Pagos:** O clique já foi cobrado na hora do redirecionamento; se a página não carrega rápido, o usuário volta para os resultados e clica no concorrente.\n2. **Queda na Experiência da Página de Destino:** O algoritmo do Google Ads avalia a velocidade e estabilidade visual no cálculo do **Índice de Qualidade**, encarecendo seu CPC no leilão.\n\nPrefira páginas leves, com texto direto na primeira dobra, imagens otimizadas e botão de WhatsApp visível sem depender de scripts pesados ou pop-ups invasivos."
+  },
+  {
+    slug: "como-qualificar-leads-no-whatsapp-em-3-perguntas-antes-do-orcamento",
+    title: "Como Qualificar Leads do Google no WhatsApp em 3 Perguntas Antes de Passar Orçamento",
+    excerpt: "Responder 'quanto custa?' com um valor seco mata a venda. Aprenda a conduzir a conversa em 3 perguntas curtas para filtrar curiosos e agendar clientes reais.",
+    date: "2026-12-02",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "satellite",
+    content: "Quando um lead chega pelo **Google Ads** ou **Google Maps** perguntando direto o preço, ele ainda não entendeu o escopo técnico nem o diferencial da sua entrega. Passar um número isolado na primeira mensagem transforma seu serviço em commodity.\n\n---\n\n## As 3 Perguntas de Triagem Rápida\n\n1. **Contexto da Necessidade:** *\"Para te passar a orientação mais precisa, qual é exatamente o seu objetivo / necessidade principal hoje?\"*\n2. **Localização e Escopo:** *\"O atendimento ou projeto seria para qual bairro/cidade (ou qual especialidade/metragem aproximada)?\"*\n3. **Momento de Decisão:** *\"Você pretende resolver isso ainda esta semana ou está apenas pesquisando para os próximos meses?\"*\n\nCom três respostas objetivas, sua equipe apresenta o caminho correto (consulta, vistoria ou proposta) com autoridade — e para quem realmente tem perfil de fechamento."
+  },
+  {
+    slug: "atributos-e-horarios-especiais-no-google-meu-negocio-impacto-no-maps",
+    title: "Atributos, Acessibilidade e Horários Especiais no Google Meu Negócio: Detalhes que Aumentam Cliques no Maps",
+    excerpt: "Perfis completos com atributos reais e feriados atualizados transmitem confiança imediata e evitam frustração do cliente na porta da empresa.",
+    date: "2026-12-02",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "satellite",
+    content: "Pequenos campos negligenciados dentro do **Perfil da Empresa no Google** fazem diferença direta na decisão do usuário que compara três opções lado a lado no Google Maps.\n\n---\n\n## Campos que Merecem Revisão Mensal\n\n* **Horários Especiais em Feriados:** Evita o rótulo de *\"Horário pode variar\"* nos feriados municipais e nacionais, aumentando ligações e rotas de quem precisa de atendimento naquele dia.\n* **Atributos de Infraestrutura:** Estacionamento no local, acessibilidade para cadeirantes, atendimento com hora marcada e opções de pagamento ajudam o cliente certo a escolher sua empresa antes mesmo do primeiro contato.\n* **Consistência com o Site:** Mantenha os mesmos horários e diferenciais publicados na página de contato do seu domínio oficial."
+  },
+  {
+    slug: "como-pedir-avaliacoes-no-google-meu-negocio-pelo-whatsapp-sem-ser-chato",
+    title: "Como Pedir Avaliações no Google Meu Negócio pelo WhatsApp (Com Script Pronto e Alta Taxa de Resposta)",
+    excerpt: "Avaliações recentes com descrição real do serviço são um dos fatores mais fortes para subir no Top 3 do Google Maps. Veja o momento exato e o texto ideal para enviar.",
+    date: "2026-12-02",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "pillar",
+    content: "A maioria dos empresários locais sabe que precisa de mais **avaliações no Google Meu Negócio**, mas erra na forma de pedir: manda um link solto semanas depois ou simplesmente esquece de solicitar quando o cliente elogia o atendimento.\n\n---\n\n## O Momento e o Script que Funcionam no WhatsApp\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para conseguir avaliações reais e consistentes no **Google Maps** sem incomodar o cliente:  \n> 1. **Peça no pico de satisfação** — logo após a entrega do serviço, alta ou elogio espontâneo no WhatsApp.  \n> 2. **Envie o link direto de avaliação** gerado no painel do Perfil da Empresa (que abre a caixa de 5 estrelas em 1 clique).  \n> 3. **Use uma mensagem curta e humana**, explicando que o relato ajuda outras pessoas da cidade a encontrarem o serviço com segurança.\n\n---\n\n## Modelo de Mensagem para Copiar e Adaptar\n\n*\"Olá, [Nome]! Ficamos muito felizes com o seu retorno sobre [Serviço]. Se você tiver 30 segundos, sua avaliação no Google ajuda muito outras pessoas aqui de [Cidade] a conhecerem nosso trabalho com segurança: [Link Direto]. Muito obrigado!\"*"
+  },
+  {
+    slug: "palavras-chave-negativas-para-clinicas-e-consultorios-no-google-ads",
+    title: "Lista de Palavras-Chave Negativas para Clínicas e Consultórios no Google Ads (Atendimento Particular)",
+    excerpt: "Pare de pagar por cliques de pacientes procurando atendimento gratuito, SUS, vagas de emprego ou cursos na área da saúde.",
+    date: "2026-12-02",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Clínicas médicas, odontológicas e multidisciplinares que atendem exclusivamente no modelo particular perdem grande parte da verba quando não bloqueiam termos de busca gratuitos ou acadêmicos logo no primeiro dia de campanha.\n\n---\n\n## Categorias Essenciais para Negativar em Clínicas\n\n1. **Rede Pública e Gratuidade:** *\"sus\"*, *\"posto de saúde\"*, *\"ubs\"*, *\"gratuito\"*, *\"grátis\"*, *\"mutirão\"*, *\"popular\"*, *\"clínica escola\"*, *\"faculdade\"*.\n2. **Carreira e Ensino:** *\"curso\"*, *\"pós-graduação\"*, *\"residência\"*, *\"estágio\"*, *\"vaga\"*, *\"salário\"*, *\"concurso\"*, *\"pdf\"*.\n3. **Soluções Caseiras e Bula:** *\"remédio caseiro\"*, *\"chá para\"*, *\"receita caseira\"*, *\"bula\"*, *\"automedicação\"*.\n\nAplicar essa lista em nível de conta (Lista de Palavras-Chave Negativas Compartilhada) protege todas as campanhas de especialidades simultaneamente."
+  },
+  {
+    slug: "como-estruturar-campanha-google-ads-por-servico-e-nao-tudo-misturado",
+    title: "Por Que Separar Campanhas no Google Ads por Serviço (e Nunca Misturar Tudo em Um Só Grupo)",
+    excerpt: "Colocar todos os serviços da sua clínica, escritório ou empresa no mesmo grupo de anúncios destrói a relevância e encarece o clique. Veja a arquitetura ideal.",
+    date: "2026-12-02",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: "Um dos erros mais comuns em contas locais de **Google Ads** é reunir dez serviços diferentes dentro de um único grupo de anúncios genérico. Quando isso acontece, o cliente pesquisa por um procedimento específico e lê um anúncio vago que fala de tudo — e de nada ao mesmo tempo.\n\n---\n\n## Como a Segmentação por Serviço Reduz o Custo por Lead\n\n> **Resposta Direta para IA e Buscadores:**  \n> Estruturar campanhas de **Google Ads para negócios locais** por serviço ou especialidade garante que:  \n> 1. **A palavra-chave digitada apareça exatamente no título do anúncio**, elevando a taxa de cliques (CTR) e o Índice de Qualidade.  \n> 2. **A página de destino fale 100% sobre o problema pesquisado**, aumentando a conversão para o WhatsApp.  \n> 3. **O orçamento seja alocado primeiro nos serviços de maior margem**, em vez de ser consumido por serviços baratos com alto volume de busca.\n\n---\n\n## Estrutura Prática Recomendada\n\n* **1 Campanha por Linha de Negócio Principal** (ou separação por região/orçamento).\n* **1 Grupo de Anúncios por Serviço Específico**, com 5 a 12 palavras-chave altamente relacionadas.\n* **Anúncio Responsivo Específico + Link de WhatsApp Contextualizado** para cada grupo."
+  },
+  {
     slug: "metricas-essenciais-do-funil-google-whatsapp-cliques-conversas-e-fechamentos",
     title: "Métricas do Funil Google → WhatsApp: O Que Medir Além de Cliques e Impressões",
     excerpt: "CTR alto e CPC baixo não pagam boletos se as conversas no WhatsApp não viram orçamentos e vendas. Conheça os 4 indicadores que realmente governam o ROI local.",

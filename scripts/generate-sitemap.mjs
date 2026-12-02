@@ -154,6 +154,14 @@ function generateSitemap() {
 
   // City Hubs das Capitais e Polos Prioritários
   const priorityCities = [
+    "vitoria-da-conquista",
+    "campina-grande",
+    "sao-jose-dos-pinhais",
+    "limeira",
+    "taubate",
+    "mogi-das-cruzes",
+    "porto-velho",
+    "palmas",
     "canoas",
     "criciuma",
     "foz-do-iguacu",

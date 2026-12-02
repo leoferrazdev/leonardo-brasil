@@ -15,6 +15,62 @@ interface CityMeta {
 }
 
 const CITIES_METADATA: Record<string, CityMeta> = {
+  "vitoria-da-conquista": {
+    name: "Vitória da Conquista",
+    state: "Bahia",
+    uf: "BA",
+    regiao: "no principal polo médico, educacional e comercial do Sudoeste Baiano",
+    descriptionSnippet: "em Vitória da Conquista e Sudoeste da Bahia",
+  },
+  "campina-grande": {
+    name: "Campina Grande",
+    state: "Paraíba",
+    uf: "PB",
+    regiao: "no maior polo tecnológico, universitário e médico do interior do Nordeste",
+    descriptionSnippet: "em Campina Grande e Agreste da Paraíba",
+  },
+  "sao-jose-dos-pinhais": {
+    name: "São José dos Pinhais",
+    state: "Paraná",
+    uf: "PR",
+    regiao: "no polo automotivo, aeroportuário e comercial da Região Metropolitana de Curitiba",
+    descriptionSnippet: "em São José dos Pinhais e Grande Curitiba (PR)",
+  },
+  "limeira": {
+    name: "Limeira",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no polo industrial, joalheiro e de serviços especializados do interior paulista",
+    descriptionSnippet: "em Limeira e região de Piracicaba/Campinas (SP)",
+  },
+  "taubate": {
+    name: "Taubaté",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "em um dos maiores polos industriais, médicos e de serviços do Vale do Paraíba",
+    descriptionSnippet: "em Taubaté e no Vale do Paraíba (SP)",
+  },
+  "mogi-das-cruzes": {
+    name: "Mogi das Cruzes",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no principal polo médico, universitário e comercial do Alto Tietê",
+    descriptionSnippet: "em Mogi das Cruzes e no Alto Tietê (SP)",
+  },
+  "porto-velho": {
+    name: "Porto Velho",
+    state: "Rondônia",
+    uf: "RO",
+    regiao: "na capital rondoniense e maior polo de serviços e agronegócio de Rondônia",
+    descriptionSnippet: "em Porto Velho e região metropolitana de Rondônia",
+  },
+  "palmas": {
+    name: "Palmas",
+    state: "Tocantins",
+    uf: "TO",
+    regiao: "na capital tocantinense e principal centro médico, jurídico e empresarial do Tocantins",
+    descriptionSnippet: "em Palmas e região central do Tocantins",
+  },
   "canoas": {
     name: "Canoas",
     state: "Rio Grande do Sul",
