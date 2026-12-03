@@ -20,6 +20,304 @@ export interface GoogleAdsNicheConfig {
 }
 
 export const GOOGLE_ADS_NICHES: Record<string, GoogleAdsNicheConfig> = {
+  "isolamento-acustico": {
+    "slug": "isolamento-acustico",
+    "nome": "Empresas de Isolamento e Tratamento Acústico",
+    "badge": "Google Ads · Isolamento Acústico",
+    "headline": "Google Ads e Google Maps para Projetos de Isolamento e Tratamento Acústico",
+    "subheadline": "Capte orçamentos qualificados para isolamento acústico residencial, corporativo, estúdios, auditórios, casas de máquinas e redução de ruído sob medida.",
+    "campaignFocus": "Projetos completos de isolamento e tratamento + Ambientes corporativos e estúdios + Google Maps",
+    "typicalIntent": "Empresários, arquitetos e moradores buscando solução definitiva contra ruído ou reverberação",
+    "bottomFunnelKeywords": [
+      "empresa de isolamento acústico perto de mim",
+      "projeto de tratamento acústico corporativo orçamento",
+      "isolamento acústico para apartamento e quarto",
+      "empresa de acústica para auditório e estúdio",
+      "isolamento acústico casa de máquinas condomínio"
+    ],
+    "negativeKeywords": [
+      "espuma acústica barata",
+      "caixa de ovo",
+      "mercado livre",
+      "shopee",
+      "como fazer em casa",
+      "vaga"
+    ],
+    "deliverables": [
+      "Campanhas estruturadas por aplicação (apartamentos, salas corporativas, estúdios, igrejas e indústrias)",
+      "Negativação agressiva de compras avulsas de placas de espuma em marketplaces e soluções caseiras",
+      "Google Meu Negócio otimizado com fotos de obras executadas, laudos e medições técnicas",
+      "Fluxo de atendimento no WhatsApp para agendamento de visita técnica e medição acústica"
+    ],
+    "faqs": [
+      {
+        "q": "Como evitar leads que querem apenas comprar duas placas de espuma na internet?",
+        "a": "Negativamos nomes de marketplaces e termos como 'espuma avulsa' ou 'preço placa', concentrando os anúncios em projeto, execução técnica e laudo acústico."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Tenho empresa de isolamento e tratamento acústico e quero captar projetos completos pelo Google."
+  },
+  "geradores-de-energia": {
+    "slug": "geradores-de-energia",
+    "nome": "Empresas de Grupos Geradores e Energia Backup",
+    "badge": "Google Ads · Geradores de Energia",
+    "headline": "Google Ads e Maps para Venda, Locação e Manutenção de Grupos Geradores",
+    "subheadline": "Gere contratos B2B recorrentes e orçamentos de alto valor para locação, venda, instalação e manutenção preventiva de geradores a diesel em indústrias, condomínios e hospitais.",
+    "campaignFocus": "Locação e venda B2B + Contratos de manutenção preventiva + Atendimento emergencial 24h",
+    "typicalIntent": "Síndicos, engenheiros de manutenção e gestores industriais com necessidade imediata de continuidade elétrica",
+    "bottomFunnelKeywords": [
+      "empresa de geradores de energia perto de mim",
+      "locação de grupo gerador diesel orçamento",
+      "manutenção preventiva de geradores contrato",
+      "venda e instalação de gerador para condomínio",
+      "aluguel de gerador de energia industrial"
+    ],
+    "negativeKeywords": [
+      "gerador portátil pequeno",
+      "gerador a gasolina usado",
+      "mercado livre",
+      "olx",
+      "vaga eletricista"
+    ],
+    "deliverables": [
+      "Campanhas separadas entre locação emergencial/eventos, venda com QTA e contratos mensais de manutenção",
+      "Negativação de geradores portáteis domésticos, equipamentos usados e varejo online",
+      "Otimização do Perfil da Empresa no Google Maps destacando frota, kVA atendidos e plantão técnico",
+      "Direcionamento direto para o WhatsApp comercial para dimensionamento de carga e proposta"
+    ],
+    "faqs": [
+      {
+        "q": "Como filtrar quem procura apenas gerador portátil residencial barato?",
+        "a": "Focamos as palavras-chave em 'grupo gerador', 'kVA', 'QTA automático', 'condomínio' e 'industrial', além de negativar termos de varejo portátil e marketplaces."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Trabalho com grupos geradores e quero gerar mais contratos B2B e locações pelo Google."
+  },
+  "direito-desportivo": {
+    "slug": "direito-desportivo",
+    "nome": "Advogados de Direito Desportivo",
+    "badge": "Google Ads · Direito Desportivo",
+    "headline": "Google Ads e Google Meu Negócio para Advogados Especialistas em Direito Desportivo",
+    "subheadline": "Conecte seu escritório a atletas profissionais, clubes, intermediários e entidades esportivas em contratos, transferências e defesas nos Tribunais de Justiça Desportiva.",
+    "campaignFocus": "Contratos de atletas e imagem + Rescisões e cobranças desportivas + Defesas em TJD/STJD",
+    "typicalIntent": "Atletas, empresários do esporte e dirigentes buscando assessoria jurídica especializada e ágil",
+    "bottomFunnelKeywords": [
+      "advogado especialista em direito desportivo",
+      "escritório direito esportivo contrato atleta",
+      "advogado defesa tjd stjd processo desportivo",
+      "assessoria jurídica transferência atleta e clube",
+      "advogado cobrança direito de imagem atleta"
+    ],
+    "negativeKeywords": [
+      "curso direito desportivo",
+      "vaga estágio",
+      "regras futebol",
+      "cbf telefone",
+      "salário advogado"
+    ],
+    "deliverables": [
+      "Campanhas orientadas para contratos esportivos, direitos de imagem, mecanismo de solidariedade e TJD",
+      "Negativação de buscas acadêmicas, cursos, vagas e dúvidas de torcedores",
+      "Posicionamento institucional no Google Maps com foco em credibilidade e atendimento nacional",
+      "Rastreamento de reuniões consultivas iniciadas via WhatsApp"
+    ],
+    "regulatoryNote": "Comunicação jurídica informativa e sóbria, em conformidade integral com o Provimento 205/2021 do CFOAB.",
+    "faqs": [
+      {
+        "q": "Um escritório de Direito Desportivo consegue captar clientes de outros estados pelo Google?",
+        "a": "Sim. Combinamos presença local forte na sede do escritório com campanhas de pesquisa segmentadas para polos esportivos e clubes em todo o país."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo em Direito Desportivo e quero estruturar o posicionamento do meu escritório no Google."
+  },
+  "direito-eleitoral": {
+    "slug": "direito-eleitoral",
+    "nome": "Advogados de Direito Eleitoral e Partidário",
+    "badge": "Google Ads · Direito Eleitoral",
+    "headline": "Google Ads e SEO Local para Advogados Eleitoralistas em Conformidade com a OAB",
+    "subheadline": "Posicione seu escritório para assessoria jurídica a candidatos, partidos, mandatos parlamentares, prestação de contas e defesas eleitorais.",
+    "campaignFocus": "Assessoria de campanhas e mandatos + Prestação de contas + Contencioso eleitoral",
+    "typicalIntent": "Pré-candidatos, dirigentes partidários e gestores públicos buscando banca especializada com atuação ágil",
+    "bottomFunnelKeywords": [
+      "advogado especialista em direito eleitoral",
+      "assessoria jurídica eleitoral e prestação de contas",
+      "escritório advocacia defesa processo eleitoral",
+      "advogado direito partidário e registro candidatura",
+      "consultoria jurídica campanha eleitoral"
+    ],
+    "negativeKeywords": [
+      "título de eleitor segunda via",
+      "tse consulta",
+      "local de votação",
+      "concurso tre",
+      "modelo peça grátis"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas para assessoria contínua, prestação de contas e contencioso nos TREs/TSE",
+      "Bloqueio completo de buscas de eleitores comuns (título, zona eleitoral, justificativa) e concursos",
+      "Presença sóbria e institucional no Google Maps e rede de pesquisa dentro do Provimento 205/2021",
+      "Atendimento direto no WhatsApp do escritório para agendamento de reunião reservada"
+    ],
+    "regulatoryNote": "Em estrita observância ao Provimento 205/2021 do CFOAB: comunicação exclusivamente informativa, discreta e sem promessas de êxito.",
+    "faqs": [
+      {
+        "q": "Como evitar cliques de cidadãos procurando serviços gratuitos do TSE?",
+        "a": "Negativamos dezenas de termos ligados a título de eleitor, certidão de quitação, mesário e consulta de urna, restringindo a entrega a termos jurídicos corporativos e partidários."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo em Direito Eleitoral e quero posicionar meu escritório no Google dentro das regras da OAB."
+  },
+  "quiropraxia": {
+    "slug": "quiropraxia",
+    "nome": "Clínicas de Quiropraxia Especializada",
+    "badge": "Google Ads · Quiropraxia",
+    "headline": "Google Ads e Maps para Clínicas de Quiropraxia e Saúde da Coluna",
+    "subheadline": "Lote a agenda da sua clínica com pacientes buscando alívio para hérnia de disco, dor ciática, lombalgia e ajustes quiropráticos com profissionais graduados.",
+    "campaignFocus": "Dor na coluna, ciática e hérnia de disco + Avaliação postural + Top 3 no Google Maps",
+    "typicalIntent": "Pacientes com dor aguda ou crônica na coluna buscando atendimento próximo e seguro sem cirurgia",
+    "bottomFunnelKeywords": [
+      "clínica de quiropraxia perto de mim",
+      "quiropraxista graduado avaliação coluna",
+      "quiropraxia para hérnia de disco e ciática",
+      "ajuste de coluna quiropraxia consulta",
+      "quiropraxia para dor lombar e cervical"
+    ],
+    "negativeKeywords": [
+      "curso quiropraxia",
+      "estalo em casa",
+      "vídeo asmr",
+      "massagem tântrica",
+      "vaga",
+      "gratuito"
+    ],
+    "deliverables": [
+      "Campanhas focadas em dores específicas (lombar, cervical, nervo ciático, hérnia de disco e postura)",
+      "Negativação severa de buscas por cursos livres, vídeos de entretenimento e termos fora de escopo",
+      "Otimização do Google Meu Negócio destacando formação acadêmica, infraestrutura e avaliações reais",
+      "Link de WhatsApp com mensagem pré-preenchida para agendamento rápido da primeira avaliação"
+    ],
+    "faqs": [
+      {
+        "q": "Como diferenciar uma clínica de quiropraxia profissional de curiosos buscando vídeos?",
+        "a": "Negativamos termos ligados a vídeos, cursos e entretenimento, enquanto nossos anúncios destacam avaliação clínica, segurança e atendimento presencial agendado."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Tenho clínica de Quiropraxia e quero atrair mais pacientes particulares pelo Google Ads e Maps."
+  },
+  "buco-maxilo-facial": {
+    "slug": "buco-maxilo-facial",
+    "nome": "Cirurgiões Bucomaxilofaciais e Clínicas",
+    "badge": "Google Ads · Cirurgia Bucomaxilofacial",
+    "headline": "Google Ads e Google Meu Negócio para Cirurgia Bucomaxilofacial e ATM",
+    "subheadline": "Atraia pacientes qualificados para cirurgia ortognática, tratamento de disfunção da ATM, extração de sisos complexos e reconstruções faciais.",
+    "campaignFocus": "Cirurgia ortognática e ATM + Extração de sisos inclusos + Autoridade no Google Maps",
+    "typicalIntent": "Pacientes com indicação ortodôntica ou dor articular buscando cirurgião bucomaxilofacial experiente",
+    "bottomFunnelKeywords": [
+      "cirurgião bucomaxilofacial especialista perto de mim",
+      "cirurgia ortognática consulta avaliação",
+      "especialista em atm e dor facial consulta",
+      "extração de siso incluso cirurgião bucomaxilo",
+      "clínica de cirurgia bucomaxilofacial particular"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "hospital público",
+      "faculdade odontologia",
+      "gratuito",
+      "vaga auxiliar",
+      "curso"
+    ],
+    "deliverables": [
+      "Campanhas separadas por procedimento de maior valor (ortognática, ATM, enxertos e sisos impactados)",
+      "Negativação de termos acadêmicos, faculdades de odontologia e atendimento gratuito",
+      "Perfil no Google Maps fortalecido com foco em estrutura cirúrgica, hospitalar e avaliações",
+      "Triagem organizada no WhatsApp para recebimento de encaminhamentos e exames de imagem"
+    ],
+    "regulatoryNote": "Comunicação ética e técnica alinhada às normas do CFO/CFM, sem exibição sensacionalista ou promessa de resultados.",
+    "faqs": [
+      {
+        "q": "Como o Google Ads capta pacientes para cirurgia ortognática e ATM?",
+        "a": "Posicionamos seu consultório para pesquisas de alta intenção de avaliação cirúrgica e dor na ATM na sua região, facilitando o envio de exames e o agendamento pelo WhatsApp."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou cirurgião bucomaxilofacial e quero estruturar minha captação de pacientes particulares no Google."
+  },
+  "alergia-e-imunologia": {
+    "slug": "alergia-e-imunologia",
+    "nome": "Alergistas e Imunologistas",
+    "badge": "Google Ads · Alergia e Imunologia",
+    "headline": "Google Ads e Maps para Alergistas e Imunologistas: Consultas e Testes Alérgicos",
+    "subheadline": "Posicione sua clínica para pacientes particulares que buscam investigação de rinite, asma, dermatite atópica, alergia alimentar e imunoterapia especializada.",
+    "campaignFocus": "Testes alérgicos diagnósticos + Imunoterapia e alergia alimentar + Presença no Google Maps Local",
+    "typicalIntent": "Adultos e pais buscando diagnóstico preciso e tratamento definitivo para quadros alérgicos recorrentes",
+    "bottomFunnelKeywords": [
+      "médico alergista e imunologista perto de mim",
+      "teste de alergia prick test consulta particular",
+      "alergista infantil alergia alimentar especialista",
+      "clínica de alergia e imunologia avaliação",
+      "tratamento rinite e dermatite atópica alergista"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "posto de saúde",
+      "remédio caseiro",
+      "bula antialérgico",
+      "gratuito",
+      "vaga recepcionista"
+    ],
+    "deliverables": [
+      "Campanhas estruturadas por demanda (testes alérgicos, alergia alimentar infantil, respiratória e cutânea)",
+      "Negativação de buscas por medicamentos de balcão, receitas caseiras e atendimento pelo SUS",
+      "Google Meu Negócio otimizado com serviços médicos descritos com clareza e avaliações reais",
+      "Canal direto no WhatsApp para orientar preparo prévio de exames e agendar a consulta"
+    ],
+    "regulatoryNote": "Divulgação médica ética em conformidade integral com a Resolução CFM nº 2.336/2023 e diretrizes da ASBAI.",
+    "faqs": [
+      {
+        "q": "É possível segmentar campanhas para testes alérgicos e alergia alimentar infantil?",
+        "a": "Sim. Criamos grupos de anúncios dedicados para testes diagnósticos e atendimento pediátrico/adulto, mantendo linguagem informativa dentro das normas do CFM."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo em Alergia e Imunologia e quero atrair mais pacientes particulares para minha clínica no Google."
+  },
+  "hematologia": {
+    "slug": "hematologia",
+    "nome": "Hematologistas e Clínicas de Hematologia",
+    "badge": "Google Ads · Hematologia",
+    "headline": "Google Ads e Google Meu Negócio para Hematologistas e Clínicas Especializadas",
+    "subheadline": "Atraia pacientes particulares para investigação de alterações no hemograma, anemias complexas, trombofilias e acompanhamento hematológico em conformidade com o CFM.",
+    "campaignFocus": "Consultas hematológicas particulares + Investigação de hemograma e trombofilia + Top 3 no Google Maps",
+    "typicalIntent": "Pacientes encaminhados após alteração em exames laboratoriais buscando especialista acessível e confiável",
+    "bottomFunnelKeywords": [
+      "médico hematologista particular perto de mim",
+      "hematologista especialista em trombofilia consulta",
+      "clínica de hematologia consulta particular",
+      "hematologista avaliação anemia e ferritina",
+      "consulta com hematologista especialista"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "hemocentro doação sangue",
+      "gratuito",
+      "vaga biomédico",
+      "curso hematologia",
+      "estágio"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas para investigação de alterações hematológicas, trombofilia e distúrbios de coagulação",
+      "Negativação rigorosa de buscas por doação de sangue, hemocentros públicos e vagas laboratoriais",
+      "Otimização do Perfil da Empresa no Google Maps com foco em credenciais médicas (CRM/RQE) e localização",
+      "Integração com o WhatsApp da recepção para agendamento ágil de consultas particulares"
+    ],
+    "regulatoryNote": "Em estrita observância à Resolução CFM nº 2.336/2023 sobre publicidade médica: caráter informativo, sóbrio e sem promessas de resultado.",
+    "faqs": [
+      {
+        "q": "Como o Google Ads evita pacientes procurando doação de sangue ou hemocentro do SUS?",
+        "a": "Aplicamos listas de palavras-chave negativas para bancos de sangue, doação voluntária e rede pública, direcionando os anúncios exclusivamente a quem busca consulta médica hematológica particular."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou hematologista e quero estruturar o Google Ads e Maps para ampliar os agendamentos particulares do meu consultório."
+  },
   "impermeabilizacao": {
     "slug": "impermeabilizacao",
     "nome": "Empresas de Impermeabilização Predial e Residencial",

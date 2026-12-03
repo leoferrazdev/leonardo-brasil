@@ -105,6 +105,14 @@ function buildRoutes() {
   const blogRoutes = blogSlugs.map((slug) => `/blog/${slug}`);
 
   const priorityCities = [
+    "barueri",
+    "volta-redonda",
+    "governador-valadares",
+    "petrolina",
+    "caruaru",
+    "rio-branco",
+    "boa-vista",
+    "macapa",
     "vitoria-da-conquista",
     "campina-grande",
     "sao-jose-dos-pinhais",

@@ -15,6 +15,62 @@ interface CityMeta {
 }
 
 const CITIES_METADATA: Record<string, CityMeta> = {
+  "barueri": {
+    name: "Barueri",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "em um dos maiores polos corporativos, médicos e de alto padrão da Grande São Paulo (Alphaville)",
+    descriptionSnippet: "em Barueri, Alphaville e Zona Oeste da Grande SP",
+  },
+  "volta-redonda": {
+    name: "Volta Redonda",
+    state: "Rio de Janeiro",
+    uf: "RJ",
+    regiao: "no principal polo industrial, médico e comercial da região Sul Fluminense",
+    descriptionSnippet: "em Volta Redonda e no Sul Fluminense (RJ)",
+  },
+  "governador-valadares": {
+    name: "Governador Valadares",
+    state: "Minas Gerais",
+    uf: "MG",
+    regiao: "no maior polo médico, universitário e de serviços do Leste de Minas Gerais",
+    descriptionSnippet: "em Governador Valadares e Vale do Rio Doce (MG)",
+  },
+  "petrolina": {
+    name: "Petrolina",
+    state: "Pernambuco",
+    uf: "PE",
+    regiao: "no principal polo econômico, médico e do agronegócio irrigado do Vale do São Francisco",
+    descriptionSnippet: "em Petrolina (PE) e no Vale do São Francisco",
+  },
+  "caruaru": {
+    name: "Caruaru",
+    state: "Pernambuco",
+    uf: "PE",
+    regiao: "na capital do Agreste pernambucano e grande polo médico, educacional e comercial do interior",
+    descriptionSnippet: "em Caruaru e no Agreste de Pernambuco",
+  },
+  "rio-branco": {
+    name: "Rio Branco",
+    state: "Acre",
+    uf: "AC",
+    regiao: "na capital acreana e principal centro econômico e de serviços do Acre",
+    descriptionSnippet: "em Rio Branco e região do Baixo Acre",
+  },
+  "boa-vista": {
+    name: "Boa Vista",
+    state: "Roraima",
+    uf: "RR",
+    regiao: "na capital roraimense e maior polo médico, jurídico e comercial de Roraima",
+    descriptionSnippet: "em Boa Vista e em todo o estado de Roraima",
+  },
+  "macapa": {
+    name: "Macapá",
+    state: "Amapá",
+    uf: "AP",
+    regiao: "na capital amapaense e principal centro de serviços, comércio e saúde do Amapá",
+    descriptionSnippet: "em Macapá e região metropolitana do Amapá",
+  },
   "vitoria-da-conquista": {
     name: "Vitória da Conquista",
     state: "Bahia",

@@ -28216,6 +28216,38 @@
     {
       "slug": "impermeabilizacao",
       "nome": "Impermeabilização"
+    },
+    {
+      "slug": "hematologia",
+      "nome": "Hematologia"
+    },
+    {
+      "slug": "alergia-e-imunologia",
+      "nome": "Alergia e Imunologia"
+    },
+    {
+      "slug": "buco-maxilo-facial",
+      "nome": "Cirurgia Bucomaxilofacial"
+    },
+    {
+      "slug": "quiropraxia",
+      "nome": "Quiropraxia"
+    },
+    {
+      "slug": "direito-eleitoral",
+      "nome": "Direito Eleitoral"
+    },
+    {
+      "slug": "direito-desportivo",
+      "nome": "Direito Desportivo"
+    },
+    {
+      "slug": "geradores-de-energia",
+      "nome": "Geradores de Energia"
+    },
+    {
+      "slug": "isolamento-acustico",
+      "nome": "Isolamento Acústico"
     }
   ]
 }

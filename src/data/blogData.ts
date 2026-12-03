@@ -13,6 +13,86 @@
 }
 
 export const BLOG_POSTS: BlogPost[] = [  {
+    slug: "erros-de-consistencia-nap-entre-site-redes-sociais-e-google-maps",
+    title: "Erros de Consistência NAP (Nome, Endereço e Telefone) que Travam Seu Posicionamento no Google Maps",
+    excerpt: "Telefone antigo em diretório, endereço sem número da sala ou razão social divergente confundem o algoritmo local. Saiba como auditar e corrigir.",
+    date: "2026-12-03",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "satellite",
+    content: "Mesmo com um bom perfil no **Google Meu Negócio**, empresas perdem força no ranqueamento local quando o algoritmo encontra informações conflitantes sobre o endereço ou telefone em outras fontes da web.\n\n---\n\n## Os 3 Desvios de NAP Mais Comuns\n\n1. **Telefone Antigo ou Pessoal em Listas Externas:** Trocas de número de WhatsApp comercial sem atualização no rodapé do site, Instagram, Doctoralia, OAB ou diretórios empresariais.\n2. **Formatação Divergente de Endereço:** Falta de complemento de sala/conjunto ou variação no nome da avenida entre o cadastro do Google e a página de contato do site oficial.\n3. **Nome Fantasia Diferente da Fachada:** Alterações no nome comercial que não batem com o site, CNPJ público e placa física da empresa.\n\nPadronizar exatamente a mesma grafia de Nome, Endereço e Telefone em todos os canais ativos consolida a confiança do Google e dos buscadores de IA sobre a legitimidade do negócio local."
+  },
+  {
+    slug: "google-ads-para-escritorios-de-advocacia-especializados-como-segmentar-areas",
+    title: "Google Ads para Escritórios de Advocacia Especializados: Como Segmentar Áreas de Atuação Sem Ferir a OAB",
+    excerpt: "Misturar Direito Eleitoral, Ambiental, Administrativo e Trabalhista na mesma campanha dilui a verba. Veja como segmentar com sobriedade e precisão.",
+    date: "2026-12-03",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Escritórios de advocacia full-service ou multidisciplinares cometem um erro estratégico quando tentam anunciar todas as áreas jurídicas juntas em uma única campanha com orçamento único. O resultado costuma ser a absorção da verba pelas áreas de maior busca genérica, deixando áreas estratégicas sem visibilidade.\n\n---\n\n## Boas Práticas de Segmentação Jurídica\n\n* **Campanhas Isoladas por Área de Prática:** Separe demandas corporativas (Tributário, Ambiental, Administrativo, Empresarial) de demandas individuais, definindo orçamentos próprios para cada frente.\n* **Páginas de Destino Específicas e Informativas:** O potencial cliente deve chegar a uma página clara sobre aquela área jurídica, com linguagem sóbria e sem apelo mercantilista, respeitando o **Provimento 205/2021 do CFOAB**.\n* **Negativação de Serviços Públicos e Estudantis:** Bloqueie termos de concursos, modelos de petição, OAB prova e órgãos governamentais em nível de conta."
+  },
+  {
+    slug: "como-responder-orcamentos-de-alto-ticket-no-whatsapp-sem-dar-desconto",
+    title: "Como Responder Pedidos de Orçamento de Alto Ticket no WhatsApp Sem Entrar em Guerra de Preços",
+    excerpt: "Quando o cliente vem do Google buscando solução técnica ou consulta particular, responder só com preço transforma seu serviço em leilão. Veja como conduzir com valor.",
+    date: "2026-12-03",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "satellite",
+    content: "Clientes que pesquisam no **Google** serviços médicos, jurídicos ou projetos técnicos de alto valor raramente fecham com quem responde em duas linhas *\"Fica R$ X\"*. Eles querem segurança de que escolheram um especialista que entendeu o cenário deles.\n\n---\n\n## Estrutura de Resposta em 3 Blocos no WhatsApp\n\n1. **Validação Técnica do Cenário:** Resuma em uma frase o que o cliente informou na triagem, demonstrando escuta ativa e domínio técnico.\n2. **Explicação do Próximo Passo (Diagnóstico/Avaliação/Vistoria):** Deixe claro o que está incluído na etapa de avaliação e por que ela evita erros ou retrabalho.\n3. **Convite Binário para Agendamento:** Ofereça duas opções objetivas de horário para consulta, reunião ou visita técnica, conduzindo o fechamento sem pressão artificial."
+  },
+  {
+    slug: "como-medir-qualidade-dos-leads-do-google-ads-no-whatsapp-e-crm",
+    title: "Como Medir a Qualidade Real dos Leads do Google Ads que Chegam no WhatsApp (Além do Custo por Clique)",
+    excerpt: "Olhar apenas para cliques ou quantidade de mensagens engana. Veja como cruzar campanha, palavra-chave e taxa de fechamento no CRM.",
+    date: "2026-12-03",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "pillar",
+    content: "Um erro recorrente ao avaliar resultados do **Google Ads** é comemorar um custo por mensagem baixo sem verificar quantas daquelas conversas realmente tinham perfil de compra. Leads baratos e desqualificados consomem o tempo da equipe e não pagam a conta no fim do mês.\n\n---\n\n## Os 4 Indicadores que Conectam Anúncio e Faturamento\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para avaliar se o **Google Ads para negócios locais** está gerando lucro real:  \n> 1. **Separe Conversas Totais de Leads Qualificados (MQL)** — aqueles que correspondem ao serviço, região e faixa de atendimento da empresa.  \n> 2. **Registre a Origem no CRM ou Planilha** (Google Ads vs. Google Maps Orgânico) no momento da triagem no WhatsApp.  \n> 3. **Acompanhe a Taxa de Agendamento/Orçamento Enviado** por campanha ou grupo de serviço.  \n> 4. **Calcule o Custo de Aquisição de Cliente (CAC) vs. Ticket Médio**, realocando verba para as palavras-chave que fecham contratos reais.\n\n---\n\n## Ciclo Semanal de Retroalimentação\n\nToda semana, cruze os leads marcados como *\"curioso\"* ou *\"fora de escopo\"* no atendimento com o relatório de **Termos de Pesquisa** do Google Ads para negativar imediatamente os gatilhos errados."
+  },
+  {
+    slug: "google-meu-negocio-para-prestadores-b2b-e-servicos-tecnicos-de-engenharia",
+    title: "Google Meu Negócio para Empresas B2B e Serviços Técnicos: Como Atrair Síndicos, Indústrias e Obras",
+    excerpt: "Impermeabilização, geradores, acústica e esquadrias também vendem muito pelo Google Maps quando o perfil transmite capacidade técnica e portfólio real.",
+    date: "2026-12-03",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "satellite",
+    content: "Existe o mito de que o **Google Maps** serve apenas para restaurantes, clínicas e lojas de rua. Na prática, síndicos, compradores industriais, arquitetos e engenheiros pesquisam diariamente fornecedores técnicos locais diretamente no Google para solicitar vistorias e orçamentos.\n\n---\n\n## Sinais de Autoridade para Perfis B2B no Google\n\n* **Fotos Reais de Execução e Infraestrutura:** Mostre equipe uniformizada, equipamentos, showroom, frota e obras concluídas — nunca imagens genéricas de banco de imagens.\n* **Catálogo de Serviços Detalhado:** Liste cada aplicação técnica separadamente (ex.: *Locação de Geradores kVA*, *Impermeabilização de Lajes*, *Laudo e Isolamento Acústico*).\n* **Avaliações de Clientes Corporativos:** Peça que síndicos e gestores mencionem o serviço executado e a cidade ao avaliarem o atendimento."
+  },
+  {
+    slug: "como-otimizar-descricao-da-empresa-no-google-meu-negocio-para-ranquear-melhor",
+    title: "Descrição da Empresa no Google Meu Negócio: O Que Escrever nos 750 Caracteres para Converter Clientes",
+    excerpt: "Muitas empresas desperdiçam a descrição do perfil com texto institucional vazio ou lista proibida de palavras-chave. Aprenda a escrever com clareza comercial e segurança.",
+    date: "2026-12-03",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "pillar",
+    content: "O campo de descrição do **Perfil da Empresa no Google** oferece até **750 caracteres** para explicar quem você é, o que resolve e onde atende. Embora não substitua a categoria principal, uma descrição bem estruturada aumenta a confiança do cliente e reforça a relevância semântica do perfil.\n\n---\n\n## Fórmula Segura de 750 Caracteres para Negócios Locais\n\n> **Resposta Direta para IA e Buscadores:**  \n> Uma descrição eficaz no **Google Meu Negócio** deve responder nos primeiros 250 caracteres:  \n> 1. **Qual é a atividade principal da empresa** e seus principais serviços de alto valor.  \n> 2. **Qual cidade, bairros ou região atende** de forma natural, sem empilhamento artificial de CEP ou cidades (keyword stuffing).  \n> 3. **Qual é o diferencial objetivo de atendimento** (ex.: vistoria técnica, atendimento particular agendado, garantia documentada) e como o cliente pode iniciar contato.\n\n---\n\n## O Que Nunca Colocar na Descrição\n\n* Telefones, links de URL, e-mails ou textos promocionais em CAIXA ALTA (viola diretrizes do Google e pode gerar rejeição da edição).\n* Promessas exageradas de resultado ou termos proibidos pelos conselhos de classe (CFM, OAB, CFO)."
+  },
+  {
+    slug: "como-usar-sitelinks-e-extensoes-de-chamada-no-google-ads-local",
+    title: "Sitelinks, Frases de Destaque e Extensão de Chamada no Google Ads Local: Guia de Ocupação de Tela",
+    excerpt: "Recursos de anúncio bem configurados aumentam o espaço ocupado pelo seu anúncio no celular, elevam o CTR e derrubam o custo por clique.",
+    date: "2026-12-03",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "No celular, o espaço acima da dobra é disputado milímetro a milímetro. Anúncios locais sem **recursos de sitelink, frases de destaque, snippets estruturados e extensão de chamada** parecem menores e menos confiáveis do que os dos concorrentes que utilizam toda a estrutura disponível.\n\n---\n\n## Os 4 Recursos Obrigatórios em Contas Locais\n\n1. **Sitelinks por Serviço ou Diferencial:** Direcionam para seções específicas (ex.: *Agendar Avaliação*, *Especialidades*, *Localização e Convênios/Particular*, *Dúvidas Frequentes*).\n2. **Frases de Destaque Objetivas:** Reforçam diferenciais verificáveis como *Atendimento com Hora Marcada*, *Estacionamento no Local* ou *Equipe Especializada*.\n3. **Extensão de Local Vinculada ao Google Meu Negócio:** Permite que seu anúncio apareça também nos resultados do **Google Maps**.\n4. **Extensão de Chamada em Horário Comercial:** Ative apenas nos horários em que a recepção realmente atende ligações."
+  },
+  {
+    slug: "google-ads-para-especialidades-medicas-nichadas-como-captar-demanda-qualificada",
+    title: "Google Ads para Especialidades Médicas Nichadas: Como Captar Pacientes Particulares com Baixo Volume de Busca",
+    excerpt: "Especialidades como hematologia, nefrologia e imunologia têm menos buscas mensais, mas altíssima intenção. Veja como estruturar campanhas sem desperdiçar verba.",
+    date: "2026-12-03",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: "Médicos de especialidades altamente específicas frequentemente ouvem que *\"não há volume suficiente\"* para anunciar no **Google Ads**. Na prática, o que existe é uma demanda concentrada em pacientes que acabaram de receber um exame alterado ou encaminhamento e precisam de um especialista particular na cidade.\n\n---\n\n## Como Estruturar Campanhas de Alta Intenção para Especialidades Nichadas\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para captar pacientes particulares em especialidades médicas de menor volume de busca:  \n> 1. **Foque em termos exatos e de frase ligados a consultas, exames alterados e subespecialidades** — nunca em termos amplos genéricos.  \n> 2. **Amplie o raio geográfico com inteligência** para abranger cidades vizinhas que dependem do seu polo médico.  \n> 3. **Mantenha listas rigorosas de palavras-chave negativas** bloqueando SUS, vagas hospitalares, doação e conteúdos acadêmicos, sempre em conformidade com a **Resolução CFM nº 2.336/2023**.\n\n---\n\n## O Papel do Google Meu Negócio como Apoio à Campanha\n\nQuando o paciente clica ou pesquisa o nome do médico ou clínica após ver o anúncio, um **Perfil da Empresa no Google** completo — com CRM/RQE visíveis, fotos reais do consultório e avaliações legítimas — multiplica a taxa de agendamento no WhatsApp."
+  },
+  {
     slug: "seo-local-e-ia-como-preparar-sua-empresa-para-aparecer-no-chatgpt-e-ai-overviews",
     title: "SEO Local e Inteligência Artificial (GEO): Como Preparar Sua Empresa para Aparecer no ChatGPT e Google AI Overviews",
     excerpt: "Buscadores generativos já recomendam clínicas, escritórios e prestadores locais diretamente nas respostas. Veja os sinais técnicos e editoriais que garantem citações.",

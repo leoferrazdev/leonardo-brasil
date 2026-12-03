@@ -63,7 +63,15 @@
     "direito-ambiental",
     "direito-administrativo",
     "esquadrias-de-aluminio",
-    "impermeabilizacao"
+    "impermeabilizacao",
+    "hematologia",
+    "alergia-e-imunologia",
+    "buco-maxilo-facial",
+    "quiropraxia",
+    "direito-eleitoral",
+    "direito-desportivo",
+    "geradores-de-energia",
+    "isolamento-acustico"
   ],
   "publishedCityHubs": [
     "campinas",
@@ -129,7 +137,15 @@
     "limeira",
     "sao-jose-dos-pinhais",
     "campina-grande",
-    "vitoria-da-conquista"
+    "vitoria-da-conquista",
+    "macapa",
+    "boa-vista",
+    "rio-branco",
+    "caruaru",
+    "petrolina",
+    "governador-valadares",
+    "volta-redonda",
+    "barueri"
   ],
   "publishedBlogSlugs": [
     "como-funciona-o-leilao-do-google-ads-para-negocios-locais",
@@ -195,7 +211,15 @@
     "como-qualificar-leads-no-whatsapp-em-3-perguntas-antes-do-orcamento",
     "velocidade-da-landing-page-por-que-site-lento-faz-voce-pagar-mais-caro-no-google-ads",
     "como-definir-raio-de-atendimento-no-google-ads-para-negocios-locais",
-    "seo-local-e-ia-como-preparar-sua-empresa-para-aparecer-no-chatgpt-e-ai-overviews"
+    "seo-local-e-ia-como-preparar-sua-empresa-para-aparecer-no-chatgpt-e-ai-overviews",
+    "google-ads-para-especialidades-medicas-nichadas-como-captar-demanda-qualificada",
+    "como-usar-sitelinks-e-extensoes-de-chamada-no-google-ads-local",
+    "como-otimizar-descricao-da-empresa-no-google-meu-negocio-para-ranquear-melhor",
+    "google-meu-negocio-para-prestadores-b2b-e-servicos-tecnicos-de-engenharia",
+    "como-medir-qualidade-dos-leads-do-google-ads-no-whatsapp-e-crm",
+    "como-responder-orcamentos-de-alto-ticket-no-whatsapp-sem-dar-desconto",
+    "google-ads-para-escritorios-de-advocacia-especializados-como-segmentar-areas",
+    "erros-de-consistencia-nap-entre-site-redes-sociais-e-google-maps"
   ],
   "runs": [
     {
@@ -430,7 +454,7 @@
       ]
     },
     {
-      "timestamp": "2026-12-02T12:06:49.338Z",
+      "timestamp": "2026-12-02T12:04:37.034Z",
       "batchNiches": [
         "nefrologia",
         "geriatria",
@@ -460,6 +484,39 @@
         "velocidade-da-landing-page-por-que-site-lento-faz-voce-pagar-mais-caro-no-google-ads",
         "como-definir-raio-de-atendimento-no-google-ads-para-negocios-locais",
         "seo-local-e-ia-como-preparar-sua-empresa-para-aparecer-no-chatgpt-e-ai-overviews"
+      ]
+    },
+    {
+      "timestamp": "2026-12-03T13:44:02.726Z",
+      "batchNiches": [
+        "hematologia",
+        "alergia-e-imunologia",
+        "buco-maxilo-facial",
+        "quiropraxia",
+        "direito-eleitoral",
+        "direito-desportivo",
+        "geradores-de-energia",
+        "isolamento-acustico"
+      ],
+      "batchCities": [
+        "macapa",
+        "boa-vista",
+        "rio-branco",
+        "caruaru",
+        "petrolina",
+        "governador-valadares",
+        "volta-redonda",
+        "barueri"
+      ],
+      "batchBlog": [
+        "google-ads-para-especialidades-medicas-nichadas-como-captar-demanda-qualificada",
+        "como-usar-sitelinks-e-extensoes-de-chamada-no-google-ads-local",
+        "como-otimizar-descricao-da-empresa-no-google-meu-negocio-para-ranquear-melhor",
+        "google-meu-negocio-para-prestadores-b2b-e-servicos-tecnicos-de-engenharia",
+        "como-medir-qualidade-dos-leads-do-google-ads-no-whatsapp-e-crm",
+        "como-responder-orcamentos-de-alto-ticket-no-whatsapp-sem-dar-desconto",
+        "google-ads-para-escritorios-de-advocacia-especializados-como-segmentar-areas",
+        "erros-de-consistencia-nap-entre-site-redes-sociais-e-google-maps"
       ]
     }
   ]
