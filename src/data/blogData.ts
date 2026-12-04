@@ -13,6 +13,86 @@
 }
 
 export const BLOG_POSTS: BlogPost[] = [  {
+    slug: "como-organizar-categorias-e-atributos-de-clinicas-multidisciplinares-no-google-maps",
+    title: "Como Organizar Categorias e Atributos de Clínicas Multidisciplinares no Google Meu Negócio",
+    excerpt: "Clínicas com várias especialidades médicas ou odontológicas precisam equilibrar categoria principal e secundárias para ranquear sem diluir relevância.",
+    date: "2026-12-04",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "satellite",
+    content: "Quando uma clínica reúne diversas especialidades — como **medicina esportiva, acupuntura médica, cardiologia e ortopedia**, ou várias frentes odontológicas — um erro comum no **Google Meu Negócio** é escolher uma categoria genérica demais ou preencher o perfil com categorias sem relação com o carro-chefe do faturamento.\n\n---\n\n## Estratégia de Categorização para Clínicas com Múltiplas Especialidades\n\n1. **Defina a Categoria Principal pelo Serviço Âncora:** Escolha a categoria que representa o posicionamento central e de maior demanda da clínica (ex.: *Clínica médica* ou *Clínica odontológica* ou a especialidade predominante).\n2. **Use Categorias Secundárias Específicas e Verdadeiras:** Adicione até as especialidades realmente atendidas no endereço, sem exageros artificiais.\n3. **Detalhe Cada Especialidade na Aba de Serviços e no Site:** Crie páginas dedicadas no site oficial para cada especialidade e vincule o endereço corretamente ao perfil, fortalecendo a relevância local do domínio."
+  },
+  {
+    slug: "google-ads-para-direito-societario-e-aduaneiro-captacao-corporativa-na-oab",
+    title: "Google Ads para Direito Societário e Aduaneiro: Como Atrair Demandas Empresariais Dentro da OAB",
+    excerpt: "Áreas jurídicas corporativas exigem campanhas precisas, páginas técnicas e linguagem estritamente informativa em conformidade com o Provimento 205/2021.",
+    date: "2026-12-04",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Bancas de **Direito Societário, M&A e Direito Aduaneiro** lidam com decisores empresariais que pesquisam soluções jurídicas específicas em momentos críticos — como conflitos entre sócios, compra de participação societária ou retenção de mercadorias em portos e aeroportos.\n\n---\n\n## Como Estruturar a Presença Digital Jurídica Corporativa\n\n* **Separação Estrita de Intenção Empresarial vs. Pessoa Física:** Negative termos ligados a compras pessoais importadas, MEI gratuito, modelos de contrato e dúvidas estudantis.\n* **Landing Pages Sobrias e Técnicas:** Apresente a área de atuação, a experiência da banca e os pontos técnicos analisados em cada caso, sem adjetivos promocionais, mantendo plena conformidade com o **Provimento 205/2021 do CFOAB**.\n* **Atendimento Ágil para Reunião Reservada:** Direcione o contato para agendamento direto de reunião consultiva com os advogados responsáveis."
+  },
+  {
+    slug: "como-configurar-conversoes-otimizadas-para-leads-do-google-ads-em-servicos-locais",
+    title: "Conversões Otimizadas para Leads no Google Ads: Como Melhorar a Inteligência da Campanha com Dados Seguros",
+    excerpt: "Quando a landing page captura cliques ou formulários antes do WhatsApp, enviar sinais de conversão mais precisos melhora o algoritmo de lances do Google Ads.",
+    date: "2026-12-04",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "pillar",
+    content: "Com as restrições crescentes de cookies nos navegadores, depender apenas de marcações básicas reduz a visibilidade do algoritmo do **Google Ads** sobre quais cliques realmente viram clientes. Para negócios locais que usam formulário de pré-qualificação ou rastreamento de eventos antes do WhatsApp, configurar **conversões consistentes e eventos bem definidos** melhora a entrega das campanhas.\n\n---\n\n## Princípios de Mensuração Limpa para Negócios Locais\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para alimentar o algoritmo do **Google Ads** com sinais úteis sem inflar métricas:  \n> 1. **Meça ações reais de intenção de contato** (envio de formulário qualificado ou clique intencional no botão de WhatsApp com evento dedicado no GTM), nunca simples visualização de página.  \n> 2. **Evite marcar múltiplos micro-eventos como conversão principal**, para não confundir os lances automáticos com cliques superficiais.  \n> 3. **Valide periodicamente o cruzamento entre conversões registradas no painel e conversas reais recebidas no WhatsApp**, respeitando sempre a **LGPD**.\n\n---\n\n## Qualidade do Sinal Acima da Quantidade\n\nMais importante do que exibir centenas de conversões no relatório é garantir que cada conversão principal represente um potencial cliente real buscando atendimento na sua cidade."
+  },
+  {
+    slug: "qualificacao-de-leads-b2b-no-whatsapp-para-servicos-industriais-e-prediais",
+    title: "Qualificação de Leads B2B no WhatsApp: Como Conduzir Orçamentos de Engenharia, Obras e Condomínios",
+    excerpt: "Quando um síndico ou comprador industrial chama no WhatsApp vindo do Google, velocidade e perguntas técnicas corretas separam quem fecha do concorrente lento.",
+    date: "2026-12-04",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "satellite",
+    content: "Empresas de **manutenção de subestações, geradores, isolamento acústico e reformas corporativas** recebem leads de alto valor pelo Google, mas muitas vezes deixam o cliente esperando horas ou respondem apenas *\"mande seu e-mail\"*. No mercado B2B local, quem responde com clareza técnica nos primeiros minutos assume a liderança da negociação.\n\n---\n\n## Roteiro de Triagem B2B em 4 Perguntas\n\n1. **Identificação da Empresa/Condomínio e Cidade:** Confirma imediatamente se o atendimento está dentro da área técnica de atuação.\n2. **Escopo Objetivo da Demanda:** Pergunte se trata-se de projeto novo, adequação normativa, manutenção preventiva ou reforma turnkey.\n3. **Porte Estimado (m², kVA ou tensão):** Permite dimensionar se a oportunidade tem aderência ao ticket mínimo da empresa.\n4. **Agendamento da Visita ou Reunião Técnica:** Proponha duas janelas de horário para visita em planta com o engenheiro responsável."
+  },
+  {
+    slug: "como-usar-fotos-geolocalizadas-e-atualizadas-no-google-meu-negocio-sem-exageros",
+    title: "Fotos Atualizadas no Google Meu Negócio: Com Que Frequência Publicar e O Que Realmente Importa no Maps",
+    excerpt: "Perfis vivos com imagens autênticas recebem mais cliques, pedidos de rota e mensagens. Saiba o que fotografar e o que evitar para não sofrer rejeição.",
+    date: "2026-12-04",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "pillar",
+    content: "Um dos sinais mais subestimados de um perfil saudável no **Google Meu Negócio** é a renovação periódica de fotos autênticas da operação. O algoritmo do Google Maps — e os próprios clientes — interpreta perfis sem fotos recentes como empresas pouco ativas ou com informações desatualizadas.\n\n---\n\n## Política Prática de Imagens para Negócios Locais\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para fortalecer a conversão e o engajamento no **Google Maps**:  \n> 1. **Publique de 2 a 4 fotos reais por mês** mostrando fachada, ambiente interno, equipe uniformizada e execução de serviços (ou consultório).  \n> 2. **Nunca utilize fotos de banco de imagens com texto promocional gigante ou telefone na arte**, pois o sistema automatizado do Google costuma rejeitar essas imagens.  \n> 3. **Dê preferência a fotos horizontais nítidas em boa luz natural**, tiradas no próprio endereço da empresa.\n\n---\n\n## O Que Evitar para Não Prejudicar o Perfil\n\nEvite subir dezenas de imagens repetidas no mesmo dia ou artes de panfleto com preços e bordas carregadas. Autenticidade visual vence qualquer design artificial na decisão do cliente local."
+  },
+  {
+    slug: "google-meu-negocio-para-clinicas-de-odontologia-estetica-e-harmonizacao",
+    title: "Google Meu Negócio para Clínicas de Odontologia Estética: Como Transmitir Alto Padrão no Google Maps",
+    excerpt: "Pacientes de lentes em porcelana e reabilitação oral analisam fotos, avaliações e detalhes do consultório antes de mandar mensagem. Veja o que priorizar.",
+    date: "2026-12-04",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "satellite",
+    content: "Em **odontologia estética**, o paciente compara segurança clínica, higiene, ambiente e reputação antes de agendar uma avaliação presencial. Um perfil no **Google Meu Negócio** incompleto ou com fotos improvisadas reduz drasticamente a conversão de cliques em mensagens no WhatsApp.\n\n---\n\n## Checklist Visual e de Autoridade para Clínicas Odontológicas\n\n* **Fotos Reais da Estrutura e Consultório:** Mostre recepção, sala de atendimento, equipamentos de escaneamento digital e fachada com boa iluminação, respeitando o código de ética do **CFO**.\n* **Catálogo de Serviços Estruturado:** Liste separadamente *Lentes de Contato Dental em Porcelana*, *Clareamento Supervisionado*, *Facetas* e *Reabilitação Oral*.\n* **Respostas Profissionais às Avaliações:** Agradeça de forma personalizada mencionando o atendimento acolhedor da equipe e os diferenciais da clínica na cidade."
+  },
+  {
+    slug: "como-filtrar-atendimento-por-convenio-vs-particular-no-google-ads-medico",
+    title: "Como Filtrar Pacientes de Convênio vs. Particular no Google Ads para Clínicas Médicas",
+    excerpt: "Se a sua clínica foca em consultas particulares, pagar por cliques de quem busca plano de saúde destrói a rentabilidade. Aprenda a filtrar com ética e precisão.",
+    date: "2026-12-04",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Em especialidades como **infectologia, medicina esportiva, hematologia e acupuntura médica**, uma parcela significativa das buscas inclui nomes de operadoras de saúde. Quando a clínica atende apenas no modelo particular (ou reembolso assistido), cada clique de convênio consome verba e ocupa o tempo da recepção sem gerar agendamento.\n\n---\n\n## 3 Camadas de Filtro Entre Particular e Convênio\n\n1. **Negativação Explícita de Operadoras e Planos:** Inclua na lista negativa os nomes dos principais convênios regionais e termos como *pelo plano*, *credenciado* e *SUS*, caso a clínica não atenda essas modalidades.\n2. **Clareza no Texto do Anúncio:** Informe de forma sóbria nos títulos e descrições *\"Atendimento Particular\"* ou *\"Consultas Particulares com Hora Marcada\"*, sempre dentro da **Resolução CFM nº 2.336/2023**.\n3. **Alinhamento na Página e no WhatsApp:** Reforce na landing page o formato de atendimento e, se trabalhar com reembolso, explique de forma transparente como a recepção emite a documentação necessária."
+  },
+  {
+    slug: "google-ads-para-reformas-corporativas-e-engenharia-b2b-como-gerar-licitacoes-privadas",
+    title: "Google Ads para Reformas Corporativas e Engenharia B2B: Como Atrair Obras Comerciais e Evitar Curiosos",
+    excerpt: "Empresas de obras turnkey, subestações e engenharia perdem verba quando recebem pedidos de pequenos reparos domésticos. Veja como segmentar apenas contratos B2B.",
+    date: "2026-12-04",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: "Empresas de **engenharia elétrica, subestações, reformas corporativas e retrofit comercial** têm tickets médios altos, mas frequentemente abandonam o **Google Ads** após receberem dezenas de ligações para serviços residenciais simples. O problema quase nunca está no canal, e sim na ausência de filtro técnico nas palavras-chave e nos anúncios.\n\n---\n\n## Arquitetura B2B para Gerar Orçamentos Corporativos no Google\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para gerar contratos comerciais e industriais no **Google Ads B2B**:  \n> 1. **Anuncie apenas termos técnicos e corporativos** (ex.: *obra turnkey*, *cabine primária*, *retrofit corporativo*, *implantação de loja/clínica*).  \n> 2. **Negative termos residenciais e de mão de obra avulsa** (*pedreiro diária*, *eletricista residencial*, *troca de tomada*, *reforma barata*).  \n> 3. **Configure a página de destino para qualificar metragem, CNPJ e cidade** antes de direcionar o contato para o WhatsApp da engenharia.\n\n---\n\n## Por Que o WhatsApp Comercial Precisa de Triagem Técnica\n\nQuando um diretor de facilities ou síndico clica no anúncio, o primeiro contato define a percepção de autoridade. Solicitar planta, escopo resumido e previsão de cronograma já na mensagem inicial filtra curiosos e acelera a visita técnica."
+  },
+  {
     slug: "erros-de-consistencia-nap-entre-site-redes-sociais-e-google-maps",
     title: "Erros de Consistência NAP (Nome, Endereço e Telefone) que Travam Seu Posicionamento no Google Maps",
     excerpt: "Telefone antigo em diretório, endereço sem número da sala ou razão social divergente confundem o algoritmo local. Saiba como auditar e corrigir.",

@@ -15,6 +15,62 @@ interface CityMeta {
 }
 
 const CITIES_METADATA: Record<string, CityMeta> = {
+  "divinopolis": {
+    name: "Divinópolis",
+    state: "Minas Gerais",
+    uf: "MG",
+    regiao: "no principal polo médico, comercial e de serviços do Centro-Oeste de Minas Gerais",
+    descriptionSnippet: "em Divinópolis e Centro-Oeste de Minas Gerais",
+  },
+  "jaragua-do-sul": {
+    name: "Jaraguá do Sul",
+    state: "Santa Catarina",
+    uf: "SC",
+    regiao: "em um dos maiores polos industriais, empresariais e de serviços especializados do Norte de Santa Catarina",
+    descriptionSnippet: "em Jaraguá do Sul e Norte Catarinense (SC)",
+  },
+  "juazeiro-do-norte": {
+    name: "Juazeiro do Norte",
+    state: "Ceará",
+    uf: "CE",
+    regiao: "no maior polo médico, comercial e de serviços da Região do Cariri e sul cearense",
+    descriptionSnippet: "em Juazeiro do Norte e Região do Cariri (CE)",
+  },
+  "mossoro": {
+    name: "Mossoró",
+    state: "Rio Grande do Norte",
+    uf: "RN",
+    regiao: "no segundo maior polo econômico, médico e universitário do Rio Grande do Norte",
+    descriptionSnippet: "em Mossoró e Oeste Potiguar (RN)",
+  },
+  "petropolis": {
+    name: "Petrópolis",
+    state: "Rio de Janeiro",
+    uf: "RJ",
+    regiao: "no principal polo médico, educacional e empresarial da Região Serrana fluminense",
+    descriptionSnippet: "em Petrópolis e Região Serrana (RJ)",
+  },
+  "macae": {
+    name: "Macaé",
+    state: "Rio de Janeiro",
+    uf: "RJ",
+    regiao: "na capital nacional do petróleo e principal polo corporativo e de serviços B2B do Norte Fluminense",
+    descriptionSnippet: "em Macaé e no Norte Fluminense (RJ)",
+  },
+  "passo-fundo": {
+    name: "Passo Fundo",
+    state: "Rio Grande do Sul",
+    uf: "RS",
+    regiao: "no principal polo médico, universitário e de serviços do Norte do Rio Grande do Sul",
+    descriptionSnippet: "em Passo Fundo e Norte Gaúcho (RS)",
+  },
+  "indaiatuba": {
+    name: "Indaiatuba",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "em um dos mercados residenciais e médicos de maior renda per capita da Região Metropolitana de Campinas",
+    descriptionSnippet: "em Indaiatuba e região metropolitana de Campinas (SP)",
+  },
   "barueri": {
     name: "Barueri",
     state: "São Paulo",

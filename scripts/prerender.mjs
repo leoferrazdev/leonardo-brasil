@@ -105,6 +105,14 @@ function buildRoutes() {
   const blogRoutes = blogSlugs.map((slug) => `/blog/${slug}`);
 
   const priorityCities = [
+    "divinopolis",
+    "jaragua-do-sul",
+    "juazeiro-do-norte",
+    "mossoro",
+    "petropolis",
+    "macae",
+    "passo-fundo",
+    "indaiatuba",
     "barueri",
     "volta-redonda",
     "governador-valadares",

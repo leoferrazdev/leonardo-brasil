@@ -71,7 +71,15 @@
     "direito-eleitoral",
     "direito-desportivo",
     "geradores-de-energia",
-    "isolamento-acustico"
+    "isolamento-acustico",
+    "infectologia",
+    "medicina-esportiva",
+    "odontologia-estetica",
+    "acupuntura-medica",
+    "direito-aduaneiro",
+    "direito-societario",
+    "energia-e-subestacoes",
+    "reformas-corporativas"
   ],
   "publishedCityHubs": [
     "campinas",
@@ -145,7 +153,15 @@
     "petrolina",
     "governador-valadares",
     "volta-redonda",
-    "barueri"
+    "barueri",
+    "indaiatuba",
+    "passo-fundo",
+    "macae",
+    "petropolis",
+    "mossoro",
+    "juazeiro-do-norte",
+    "jaragua-do-sul",
+    "divinopolis"
   ],
   "publishedBlogSlugs": [
     "como-funciona-o-leilao-do-google-ads-para-negocios-locais",
@@ -219,7 +235,15 @@
     "como-medir-qualidade-dos-leads-do-google-ads-no-whatsapp-e-crm",
     "como-responder-orcamentos-de-alto-ticket-no-whatsapp-sem-dar-desconto",
     "google-ads-para-escritorios-de-advocacia-especializados-como-segmentar-areas",
-    "erros-de-consistencia-nap-entre-site-redes-sociais-e-google-maps"
+    "erros-de-consistencia-nap-entre-site-redes-sociais-e-google-maps",
+    "google-ads-para-reformas-corporativas-e-engenharia-b2b-como-gerar-licitacoes-privadas",
+    "como-filtrar-atendimento-por-convenio-vs-particular-no-google-ads-medico",
+    "google-meu-negocio-para-clinicas-de-odontologia-estetica-e-harmonizacao",
+    "como-usar-fotos-geolocalizadas-e-atualizadas-no-google-meu-negocio-sem-exageros",
+    "qualificacao-de-leads-b2b-no-whatsapp-para-servicos-industriais-e-prediais",
+    "como-configurar-conversoes-otimizadas-para-leads-do-google-ads-em-servicos-locais",
+    "google-ads-para-direito-societario-e-aduaneiro-captacao-corporativa-na-oab",
+    "como-organizar-categorias-e-atributos-de-clinicas-multidisciplinares-no-google-maps"
   ],
   "runs": [
     {
@@ -517,6 +541,39 @@
         "como-responder-orcamentos-de-alto-ticket-no-whatsapp-sem-dar-desconto",
         "google-ads-para-escritorios-de-advocacia-especializados-como-segmentar-areas",
         "erros-de-consistencia-nap-entre-site-redes-sociais-e-google-maps"
+      ]
+    },
+    {
+      "timestamp": "2026-12-04T12:03:57.979Z",
+      "batchNiches": [
+        "infectologia",
+        "medicina-esportiva",
+        "odontologia-estetica",
+        "acupuntura-medica",
+        "direito-aduaneiro",
+        "direito-societario",
+        "energia-e-subestacoes",
+        "reformas-corporativas"
+      ],
+      "batchCities": [
+        "indaiatuba",
+        "passo-fundo",
+        "macae",
+        "petropolis",
+        "mossoro",
+        "juazeiro-do-norte",
+        "jaragua-do-sul",
+        "divinopolis"
+      ],
+      "batchBlog": [
+        "google-ads-para-reformas-corporativas-e-engenharia-b2b-como-gerar-licitacoes-privadas",
+        "como-filtrar-atendimento-por-convenio-vs-particular-no-google-ads-medico",
+        "google-meu-negocio-para-clinicas-de-odontologia-estetica-e-harmonizacao",
+        "como-usar-fotos-geolocalizadas-e-atualizadas-no-google-meu-negocio-sem-exageros",
+        "qualificacao-de-leads-b2b-no-whatsapp-para-servicos-industriais-e-prediais",
+        "como-configurar-conversoes-otimizadas-para-leads-do-google-ads-em-servicos-locais",
+        "google-ads-para-direito-societario-e-aduaneiro-captacao-corporativa-na-oab",
+        "como-organizar-categorias-e-atributos-de-clinicas-multidisciplinares-no-google-maps"
       ]
     }
   ]

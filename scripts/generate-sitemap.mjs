@@ -154,6 +154,14 @@ function generateSitemap() {
 
   // City Hubs das Capitais e Polos Prioritários
   const priorityCities = [
+    "divinopolis",
+    "jaragua-do-sul",
+    "juazeiro-do-norte",
+    "mossoro",
+    "petropolis",
+    "macae",
+    "passo-fundo",
+    "indaiatuba",
     "barueri",
     "volta-redonda",
     "governador-valadares",

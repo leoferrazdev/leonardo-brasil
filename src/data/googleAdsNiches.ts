@@ -20,6 +20,303 @@ export interface GoogleAdsNicheConfig {
 }
 
 export const GOOGLE_ADS_NICHES: Record<string, GoogleAdsNicheConfig> = {
+  "reformas-corporativas": {
+    "slug": "reformas-corporativas",
+    "nome": "Construtoras de Reformas Corporativas e Turnkey",
+    "badge": "Google Ads · Reformas Corporativas",
+    "headline": "Google Ads e Google Maps para Reformas Corporativas, Escritórios e Lojas Turnkey",
+    "subheadline": "Capte projetos comerciais de médio e alto padrão para implantação de escritórios, clínicas, franquias e galpões corporativos com entrega chave na mão.",
+    "campaignFocus": "Obras corporativas turnkey + Implantação de escritórios e clínicas + Retrofit comercial",
+    "typicalIntent": "Diretores de operações, franqueados e gestores de facilities buscando construtora confiável e prazo garantido",
+    "bottomFunnelKeywords": [
+      "empresa de reforma corporativa perto de mim",
+      "construtora para reforma de escritório turnkey",
+      "implantação de clínicas e lojas obra comercial",
+      "retrofit de escritório empresa especializada",
+      "orçamento obra comercial alto padrão"
+    ],
+    "negativeKeywords": [
+      "pedreiro diária",
+      "reforma apartamento pequeno barato",
+      "casa minha vida",
+      "vaga servente",
+      "olx"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas para obras corporativas, clínicas médicas, varejo de shopping e escritórios",
+      "Negativação severa de pequenas reformas domésticas, mão de obra avulsa e diárias de pedreiro",
+      "Perfil no Google Maps fortalecido com portfólio de obras comerciais entregues e avaliações corporativas",
+      "Qualificação ágil no WhatsApp por metragem (m²), cidade e prazo de implantação"
+    ],
+    "faqs": [
+      {
+        "q": "Como filtrar pequenas reformas residenciais e atrair apenas projetos corporativos?",
+        "a": "Segmentamos por termos corporativos ('turnkey', 'obra comercial', 'implantação escritório', 'retrofit') e deixamos claro no anúncio o foco empresarial e comercial."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Tenho construtora focada em reformas corporativas e quero captar obras comerciais de maior porte pelo Google."
+  },
+  "energia-e-subestacoes": {
+    "slug": "energia-e-subestacoes",
+    "nome": "Empresas de Engenharia Elétrica e Subestações",
+    "badge": "Google Ads · Subestações de Energia",
+    "headline": "Google Ads e Maps para Engenharia Elétrica, Subestações e Média Tensão",
+    "subheadline": "Gere orçamentos B2B de alto valor para projetos, montagem, comissionamento e manutenção preventiva de cabines primárias e subestações industriais.",
+    "campaignFocus": "Cabines primárias e média tensão + Laudos NR-10/SPDA + Contratos de manutenção industrial",
+    "typicalIntent": "Engenheiros de planta, indústrias e grandes condomínios com exigência normativa e técnica imediata",
+    "bottomFunnelKeywords": [
+      "empresa de manutenção de subestação elétrica",
+      "projeto e montagem de cabine primária média tensão",
+      "comissionamento de subestação empresa engenharia",
+      "manutenção preventiva cabine primária orçamento",
+      "laudo spda e aterramento industrial nr10"
+    ],
+    "negativeKeywords": [
+      "eletricista residencial barato",
+      "trocar chuveiro",
+      "concurso cemig",
+      "cpfl telefone",
+      "vaga auxiliar"
+    ],
+    "deliverables": [
+      "Campanhas B2B separadas por escopo (cabine primária, subestação industrial, manutenção preventiva e laudos)",
+      "Negativação completa de serviços elétricos residenciais simples e contatos de concessionárias",
+      "Google Meu Negócio otimizado com foco em certificações, atendimento industrial e cobertura regional",
+      "Integração com WhatsApp técnico/comercial para recebimento de especificações e visita em planta"
+    ],
+    "faqs": [
+      {
+        "q": "Como evitar chamadas de reparos elétricos residenciais simples?",
+        "a": "Usamos palavras-chave exclusivamente técnicas ('cabine primária', 'média tensão', '13.8 kV', 'subestação', 'comissionamento') e negativamos termos residenciais."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Minha empresa atua com engenharia elétrica e subestações e queremos gerar mais contratos B2B no Google."
+  },
+  "direito-societario": {
+    "slug": "direito-societario",
+    "nome": "Advogados de Direito Societário e M&A",
+    "badge": "Google Ads · Direito Societário",
+    "headline": "Google Ads e Google Meu Negócio para Advogados de Direito Societário e Contratos",
+    "subheadline": "Posicione seu escritório para sócios e empresários buscando acordo de sócios, reestruturação societária, compra e venda de empresas (M&A) e governança.",
+    "campaignFocus": "Acordo de sócios e governança + Reestruturação e M&A + Dissolução societária",
+    "typicalIntent": "Empresários e executivos buscando banca jurídica estratégica para proteção patrimonial e societária",
+    "bottomFunnelKeywords": [
+      "advogado especialista em direito societário",
+      "escritório advocacia acordo de sócios e holding",
+      "assessoria jurídica compra e venda de empresas m&a",
+      "advogado dissolução societária e apuração de haveres",
+      "consultoria jurídica reestruturação societária"
+    ],
+    "negativeKeywords": [
+      "abrir mei grátis",
+      "modelo contrato social",
+      "junta comercial telefone",
+      "concurso",
+      "estágio direito"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas por demanda corporativa (acordo de sócios, M&A, saída de sócio e governança)",
+      "Bloqueio de buscas por abertura gratuita de MEI, modelos prontos de contrato e suporte da Junta Comercial",
+      "Posicionamento de autoridade no Google Maps e rede de pesquisa dentro do Provimento 205/2021",
+      "Fluxo reservado no WhatsApp para qualificação inicial e agendamento de reunião com os sócios"
+    ],
+    "regulatoryNote": "Em estrita observância ao Provimento 205/2021 do CFOAB: caráter informativo, discreto e técnico.",
+    "faqs": [
+      {
+        "q": "Empresários realmente procuram advogados societários no Google?",
+        "a": "Sim. Em momentos decisivos como entrada ou saída de sócios, conflitos societários ou negociação de empresas, a busca discreta por bancas especializadas no Google é imediata."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo em Direito Societário e quero atrair mais demandas empresariais qualificadas pelo Google."
+  },
+  "direito-aduaneiro": {
+    "slug": "direito-aduaneiro",
+    "nome": "Advogados de Direito Aduaneiro e Comércio Exterior",
+    "badge": "Google Ads · Direito Aduaneiro",
+    "headline": "Google Ads e SEO Local para Advogados de Direito Aduaneiro e Comércio Exterior",
+    "subheadline": "Conecte seu escritório a importadores, exportadores e tradings que precisam de liberação de mercadorias, defesa em autos de infração e assessoria aduaneira.",
+    "campaignFocus": "Liberação aduaneira e canal cinza + Defesas na Receita Federal + Contratos internacionais",
+    "typicalIntent": "Empresas de comércio exterior com urgência operacional ou passivo alfandegário relevante",
+    "bottomFunnelKeywords": [
+      "advogado especialista em direito aduaneiro",
+      "escritório advocacia comércio exterior e aduana",
+      "advogado liberação mercadoria retida receita federal",
+      "defesa auto de infração aduaneira advogado",
+      "assessoria jurídica importação e exportação"
+    ],
+    "negativeKeywords": [
+      "concurso receita federal",
+      "curso comex",
+      "vaga despachante",
+      "tabela siscomex",
+      "rastrear encomenda correios"
+    ],
+    "deliverables": [
+      "Campanhas orientadas para demandas B2B urgentes (apreensão de carga, canal cinza, valoração e multas)",
+      "Negativação severa de consumidores buscando encomendas dos Correios, concursos e vagas em comex",
+      "Presença institucional no Google Maps em polos portuários, aeroportuários e centros empresariais",
+      "Atendimento ágil via WhatsApp corporativo para agendamento de reunião técnica"
+    ],
+    "regulatoryNote": "Conforme o Provimento 205/2021 do CFOAB: comunicação exclusivamente informativa, sóbria e sem promessa de resultado.",
+    "faqs": [
+      {
+        "q": "Como evitar cliques de pessoas físicas procurando encomenda internacional barrada?",
+        "a": "Negativamos termos como 'correios', 'shein', 'aliexpress', 'shopee' e 'taxa importação celular', focando os anúncios em CNPJ, carga, container, Siscomex e contencioso aduaneiro."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo em Direito Aduaneiro e quero posicionar meu escritório para empresas de comércio exterior no Google."
+  },
+  "acupuntura-medica": {
+    "slug": "acupuntura-medica",
+    "nome": "Clínicas de Acupuntura Médica e Dor",
+    "badge": "Google Ads · Acupuntura Médica",
+    "headline": "Google Ads e Maps para Clínicas de Acupuntura Médica e Controle da Dor",
+    "subheadline": "Posicione seu consultório para pacientes particulares buscando alívio de dores crônicas, enxaqueca, fibromialgia, ansiedade e reabilitação integrada.",
+    "campaignFocus": "Tratamento de dor crônica e enxaqueca + Acupuntura médica + Top 3 no Google Maps",
+    "typicalIntent": "Pacientes buscando alternativa médica segura e reconhecida para dor persistente e bem-estar clínico",
+    "bottomFunnelKeywords": [
+      "médico acupunturista perto de mim",
+      "clínica de acupuntura médica particular",
+      "acupuntura para dor crônica e enxaqueca",
+      "consulta acupuntura médica avaliação",
+      "tratamento fibromialgia acupunturista médico"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "curso acupuntura",
+      "agulha comprar",
+      "gratuito",
+      "massagem",
+      "vaga"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas por indicação clínica (dor lombar, enxaqueca, cervicalgia, fibromialgia e estresse)",
+      "Negativação de cursos livres, compra de insumos e serviços sem vínculo clínico",
+      "Perfil no Google Maps otimizado destacando formação médica (CRM/RQE) e ambiente acolhedor",
+      "Botão direto de WhatsApp para tirar dúvidas iniciais e agendar a avaliação particular"
+    ],
+    "regulatoryNote": "Em conformidade com a Resolução CFM nº 2.336/2023 para divulgação médica informativa.",
+    "faqs": [
+      {
+        "q": "Pacientes pesquisam bastante por acupuntura médica no Google Maps?",
+        "a": "Sim. A proximidade do consultório é decisiva para pacientes em tratamento contínuo, tornando o Top 3 do Google Maps uma fonte constante de agendamentos."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo com Acupuntura Médica e quero estruturar o Google Ads e Maps para meu consultório."
+  },
+  "odontologia-estetica": {
+    "slug": "odontologia-estetica",
+    "nome": "Clínicas de Odontologia Estética",
+    "badge": "Google Ads · Odontologia Estética",
+    "headline": "Google Ads e Google Meu Negócio para Clínicas de Odontologia Estética de Alto Padrão",
+    "subheadline": "Atraia pacientes particulares qualificados para lentes de contato dental em porcelana, clareamento supervisionado e reabilitação estética do sorriso.",
+    "campaignFocus": "Lentes em porcelana e facetas + Reabilitação estética + Top 3 no Google Maps Local",
+    "typicalIntent": "Pacientes de alto poder aquisitivo comparando clínica, portfólio institucional e segurança técnica",
+    "bottomFunnelKeywords": [
+      "clínica de odontologia estética perto de mim",
+      "lentes de contato dental porcelana especialista",
+      "dentista especialista em facetas de porcelana",
+      "reabilitação estética do sorriso avaliação",
+      "clínica odontológica estética alto padrão"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "faculdade odontologia",
+      "clínica popular",
+      "barato",
+      "resina caseira",
+      "vaga asb"
+    ],
+    "deliverables": [
+      "Campanhas focadas em procedimentos de alto ticket (lentes em porcelana, facetas e reabilitação oral)",
+      "Negativação agressiva de clínicas populares, buscas por preço mínimo e produtos caseiros de clareamento",
+      "Google Meu Negócio estruturado com fotos reais da clínica, localização privilegiada e avaliações autênticas",
+      "Script de triagem no WhatsApp para agendamento de avaliação presencial e planejamento digital"
+    ],
+    "regulatoryNote": "Em conformidade com as normas do CFO para publicidade odontológica ética e responsável.",
+    "faqs": [
+      {
+        "q": "Como filtrar curiosos que só perguntam 'quanto custa a lente' e somem?",
+        "a": "Qualificamos já no anúncio destacando porcelana, planejamento individualizado e avaliação presencial, somado a um fluxo de triagem consultiva no WhatsApp."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Tenho clínica de Odontologia Estética e quero atrair pacientes particulares de maior valor pelo Google."
+  },
+  "medicina-esportiva": {
+    "slug": "medicina-esportiva",
+    "nome": "Médicos do Esporte e Clínicas de Performance",
+    "badge": "Google Ads · Medicina Esportiva",
+    "headline": "Google Ads e Maps para Médicos do Esporte e Clínicas de Medicina Esportiva",
+    "subheadline": "Capte atletas amadores, praticantes de corrida e musculação e pacientes ativos buscando prevenção de lesões, avaliação cardiometabólica e longevidade física.",
+    "campaignFocus": "Avaliação esportiva particular + Prevenção e reabilitação de lesões + Presença no Google Maps",
+    "typicalIntent": "Praticantes de esporte com poder aquisitivo buscando acompanhamento médico de performance e saúde",
+    "bottomFunnelKeywords": [
+      "médico do esporte particular perto de mim",
+      "clínica de medicina esportiva consulta",
+      "médico medicina esportiva avaliação atleta",
+      "teste ergoespirométrico médico do esporte",
+      "tratamento lesão esportiva médico especialista"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "atestado grátis academia",
+      "faculdade educação física",
+      "curso",
+      "vaga estágio"
+    ],
+    "deliverables": [
+      "Campanhas separadas por demanda (avaliação pré-participação, lesões esportivas, ergonomia e performance)",
+      "Negativação de pedidos de atestado barato, receitas de anabolizantes e conteúdos acadêmicos",
+      "Google Meu Negócio otimizado com infraestrutura da clínica, RQE e avaliações de pacientes",
+      "Integração com WhatsApp da recepção para agendamento de consultas e exames integrados"
+    ],
+    "regulatoryNote": "Divulgação médica ética conforme a Resolução CFM nº 2.336/2023, sem promessas de ganho estético ou performance garantida.",
+    "faqs": [
+      {
+        "q": "É possível atrair corredores e praticantes de esporte da minha cidade pelo Google?",
+        "a": "Sim. Combinamos campanhas de pesquisa para avaliações esportivas e dor no treino com presença forte no Google Maps na sua região."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo em Medicina Esportiva e quero atrair mais pacientes particulares pelo Google Ads e Maps."
+  },
+  "infectologia": {
+    "slug": "infectologia",
+    "nome": "Infectologistas e Clínicas de Infectologia",
+    "badge": "Google Ads · Infectologia",
+    "headline": "Google Ads e Google Meu Negócio para Infectologistas e Clínicas Especializadas",
+    "subheadline": "Atraia pacientes particulares buscando investigação de infecções recorrentes, prevenção, medicina do viajante e acompanhamento infectológico especializado em conformidade com o CFM.",
+    "campaignFocus": "Consultas infectológicas particulares + Medicina do viajante + Top 3 no Google Maps",
+    "typicalIntent": "Pacientes encaminhados ou buscando avaliação especializada discreta, rápida e particular",
+    "bottomFunnelKeywords": [
+      "médico infectologista particular perto de mim",
+      "consulta infectologista especialista avaliação",
+      "clínica de infectologia atendimento particular",
+      "infectologista infecções urinárias de repetição",
+      "infectologista medicina do viajante consulta"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "posto de saúde",
+      "exame gratuito",
+      "cta público",
+      "vaga enfermagem",
+      "estágio"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas para consultas particulares, prevenção, infecções recorrentes e medicina do viajante",
+      "Negativação rigorosa de buscas por rede pública, postos de saúde, exames gratuitos e dúvidas acadêmicas",
+      "Otimização do Perfil da Empresa no Google Maps com foco em discrição, credenciais (CRM/RQE) e localização",
+      "Canal direto no WhatsApp para agendamento particular com sigilo e agilidade"
+    ],
+    "regulatoryNote": "Em estrita observância à Resolução CFM nº 2.336/2023: publicidade médica ética, informativa e sem promessas sensacionalistas.",
+    "faqs": [
+      {
+        "q": "Como manter a discrição e evitar cliques de quem procura atendimento gratuito no SUS?",
+        "a": "Aplicamos listas rigorosas de palavras-chave negativas para postos públicos, SUS e campanhas gratuitas, e escrevemos anúncios sóbrios que destacam atendimento médico particular com hora marcada."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou médico infectologista e quero estruturar o Google Ads e Maps para ampliar meus atendimentos particulares."
+  },
   "isolamento-acustico": {
     "slug": "isolamento-acustico",
     "nome": "Empresas de Isolamento e Tratamento Acústico",

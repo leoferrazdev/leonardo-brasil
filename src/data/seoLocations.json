@@ -28248,6 +28248,38 @@
     {
       "slug": "isolamento-acustico",
       "nome": "Isolamento Acústico"
+    },
+    {
+      "slug": "infectologia",
+      "nome": "Infectologia"
+    },
+    {
+      "slug": "medicina-esportiva",
+      "nome": "Medicina Esportiva"
+    },
+    {
+      "slug": "odontologia-estetica",
+      "nome": "Odontologia Estética"
+    },
+    {
+      "slug": "acupuntura-medica",
+      "nome": "Acupuntura Médica"
+    },
+    {
+      "slug": "direito-aduaneiro",
+      "nome": "Direito Aduaneiro"
+    },
+    {
+      "slug": "direito-societario",
+      "nome": "Direito Societário"
+    },
+    {
+      "slug": "energia-e-subestacoes",
+      "nome": "Subestações de Energia"
+    },
+    {
+      "slug": "reformas-corporativas",
+      "nome": "Reformas Corporativas"
     }
   ]
 }
