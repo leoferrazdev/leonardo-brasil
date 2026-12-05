@@ -154,6 +154,14 @@ function generateSitemap() {
 
   // City Hubs das Capitais e Polos Prioritários
   const priorityCities = [
+    "bento-goncalves",
+    "rio-verde",
+    "rondonopolis",
+    "dourados",
+    "pocos-de-caldas",
+    "ipatinga",
+    "americana",
+    "sao-carlos",
     "divinopolis",
     "jaragua-do-sul",
     "juazeiro-do-norte",

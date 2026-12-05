@@ -20,6 +20,299 @@ export interface GoogleAdsNicheConfig {
 }
 
 export const GOOGLE_ADS_NICHES: Record<string, GoogleAdsNicheConfig> = {
+  "estruturas-metalicas": {
+    "slug": "estruturas-metalicas",
+    "nome": "Empresas de Estruturas Metálicas e Galpões Industriais",
+    "badge": "Google Ads · Estruturas Metálicas",
+    "headline": "Google Ads e Maps para Fabricantes e Montadoras de Estruturas Metálicas e Galpões",
+    "subheadline": "Capte orçamentos B2B de alto valor para construção de galpões industriais, mezaninos comerciais, coberturas de grande vão e reforços estruturais em aço.",
+    "campaignFocus": "Galpões industriais e logísticos + Mezaninos corporativos + Coberturas de grande vão",
+    "typicalIntent": "Empresários, engenheiros de obra e construtoras buscando orçamento técnico por m² ou tonelada",
+    "bottomFunnelKeywords": [
+      "empresa de estrutura metálica industrial perto de mim",
+      "construção de galpão metálico orçamento m2",
+      "fabricante de mezanino metálico comercial",
+      "cobertura metálica grande vão empresa engenharia",
+      "projeto e montagem estrutura metálica para indústria"
+    ],
+    "negativeKeywords": [
+      "portão residencial barato",
+      "serralheiro pequeno reparo",
+      "sucata ferro comprar",
+      "grade janela",
+      "vaga soldador"
+    ],
+    "deliverables": [
+      "Campanhas B2B focadas em galpões, mezaninos corporativos, centros logísticos e coberturas industriais",
+      "Negativação severa de pequenos serviços de serralheria doméstica (portões, grades, corrimãos simples)",
+      "Google Meu Negócio otimizado com fotos reais de montagens, capacidade fabril e cobertura estadual/regional",
+      "Qualificação direta no WhatsApp por metragem (m²), cidade da obra e existência de projeto estrutural"
+    ],
+    "faqs": [
+      {
+        "q": "Como evitar ligações pedindo portão ou grade residencial?",
+        "a": "Aplicamos listas extensas de negativação para serralheria doméstica e segmentamos apenas termos industriais e comerciais como 'galpão metálico', 'mezanino' e 'grande vão'."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuamos com estruturas metálicas e galpões e queremos gerar mais orçamentos B2B pelo Google."
+  },
+  "energia-a-gas-e-aquecimento": {
+    "slug": "energia-a-gas-e-aquecimento",
+    "nome": "Empresas de Aquecedores a Gás e Aquecimento Central",
+    "badge": "Google Ads · Aquecimento a Gás & Solar",
+    "headline": "Google Ads e Google Maps para Aquecedores a Gás, Caldeiras e Aquecimento Central",
+    "subheadline": "Receba pedidos diários de manutenção preventiva, instalação de aquecedores digitais, bombas de calor para piscinas e sistemas centrais em condomínios e hotéis.",
+    "campaignFocus": "Manutenção e instalação de aquecedores + Sistemas centrais para condomínios e hotéis + Maps",
+    "typicalIntent": "Urgência residencial de alto padrão ou contrato de manutenção predial/hoteleira",
+    "bottomFunnelKeywords": [
+      "assistência técnica aquecedor a gás perto de mim",
+      "instalação de aquecedor a gás digital orçamento",
+      "manutenção de aquecimento central condomínio",
+      "empresa de trocador de calor para piscina",
+      "conversão e manutenção aquecedor rinnai lorenzetti"
+    ],
+    "negativeKeywords": [
+      "comprar peça usada",
+      "resistência chuveiro elétrico",
+      "botijão gás entrega",
+      "vaga ajudante",
+      "olx"
+    ],
+    "deliverables": [
+      "Campanhas separadas entre atendimento residencial imediato e contratos B2B para condomínios e hotéis",
+      "Negativação de entrega de botijão de gás, chuveiros elétricos comuns e peças avulsas",
+      "Perfil no Google Maps destacando certificações, atendimento por bairro nobre e avaliações de confiança",
+      "WhatsApp preparado para identificar marca/modelo do equipamento e agendar visita técnica"
+    ],
+    "faqs": [
+      {
+        "q": "Como captar condomínios e hotéis além de residências?",
+        "a": "Criamos grupos de anúncios dedicados para 'caldeira condomínio', 'aquecimento central hotel' e 'trocador de calor grande porte', direcionando para orçamento técnico."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Tenho empresa de aquecimento a gás e sistemas centrais e quero gerar mais chamadas qualificadas no Google."
+  },
+  "direito-securitario": {
+    "slug": "direito-securitario",
+    "nome": "Advogados de Direito Securitário e Planos de Saúde",
+    "badge": "Google Ads · Direito Securitário",
+    "headline": "Google Ads e Google Maps para Advogados de Direito Securitário e Saúde",
+    "subheadline": "Conecte seu escritório a segurados e empresas enfrentando negativa de sinistro, cancelamento indevido de apólice, negativa de cirurgia ou home care.",
+    "campaignFocus": "Negativa de cobertura em plano de saúde + Sinistros securitários empresariais e de vida",
+    "typicalIntent": "Urgência médica ou prejuízo financeiro relevante exigindo orientação jurídica especializada rápida",
+    "bottomFunnelKeywords": [
+      "advogado especialista em direito securitário",
+      "advogado negativa de cobertura plano de saúde",
+      "advogado especialista em sinistro seguro empresarial",
+      "escritório advocacia liminar plano de saúde cirurgia",
+      "assessoria jurídica seguro de vida negado"
+    ],
+    "negativeKeywords": [
+      "telefone susep",
+      "cotar seguro barato",
+      "corretor seguro auto",
+      "ans 0800",
+      "modelo petição"
+    ],
+    "deliverables": [
+      "Campanhas estruturadas por urgência jurídica (negativa de cirurgia, medicamentos de alto custo, home care e sinistros)",
+      "Negativação rigorosa de cotações de seguro auto, telefones da ANS/SUSEP e buscas por corretores",
+      "Presença institucional no Google Maps e rede de pesquisa dentro do Provimento 205/2021 da OAB",
+      "Canal ágil de WhatsApp para recebimento inicial do caso e agendamento de consulta jurídica"
+    ],
+    "regulatoryNote": "Conforme o Provimento 205/2021 do CFOAB: comunicação exclusivamente informativa, sóbria e técnica.",
+    "faqs": [
+      {
+        "q": "Como evitar cliques de pessoas querendo cotar seguro novo?",
+        "a": "Negativamos 'cotação', 'simulador', 'corretora' e 'mais barato', segmentando apenas termos de negativa de sinistro, cobertura e assistência jurídica."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou advogado especialista em Direito Securitário e quero posicionar meu escritório no Google."
+  },
+  "direito-internacional": {
+    "slug": "direito-internacional",
+    "nome": "Advogados de Direito Internacional, Vistos e Cidadania",
+    "badge": "Google Ads · Direito Internacional",
+    "headline": "Google Ads e SEO Local para Advogados de Direito Internacional e Imigração",
+    "subheadline": "Posicione seu escritório para clientes buscando cidadania europeia, homologação de sentença estrangeira, contratos internacionais e assessoria migratória.",
+    "campaignFocus": "Homologação no STJ + Cidadania e vistos + Contratos e sucessão internacional",
+    "typicalIntent": "Famílias e empresas com patrimônio ou demandas transfronteiriças buscando segurança jurídica técnica",
+    "bottomFunnelKeywords": [
+      "advogado especialista em direito internacional",
+      "homologação de sentença estrangeira stj advogado",
+      "assessoria jurídica cidadania italiana judicial",
+      "advogado divórcio internacional e bens no exterior",
+      "consultoria jurídica contratos internacionais"
+    ],
+    "negativeKeywords": [
+      "agendamento consulado grátis",
+      "passaporte polícia federal",
+      "vaga emprego exterior",
+      "tradutor juramentado barato"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas por demanda jurídica de alto valor (homologação STJ, cidadania judicial, inventário no exterior)",
+      "Bloqueio de buscas por agendamento gratuito de passaporte, formulários consulares e vagas no exterior",
+      "Comunicação sóbria e informativa em total conformidade com o Provimento 205/2021 do CFOAB",
+      "Qualificação discreta via WhatsApp para agendamento de reunião online ou presencial"
+    ],
+    "regulatoryNote": "Em estrita observância ao Provimento 205/2021 do CFOAB: publicidade informativa, ética e sem promessas de resultado.",
+    "faqs": [
+      {
+        "q": "Como filtrar curiosos sobre passaporte e atrair casos jurídicos reais?",
+        "a": "Focamos em termos técnicos como 'homologação de sentença estrangeira', 'cidadania judicial' e 'contratos internacionais', negativando termos de turismo e emissão simples de passaporte."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo em Direito Internacional e quero atrair clientes qualificados pelo Google dentro das normas da OAB."
+  },
+  "podologia-clinica": {
+    "slug": "podologia-clinica",
+    "nome": "Clínicas de Podologia Especializada e Pé Diabético",
+    "badge": "Google Ads · Podologia Clínica",
+    "headline": "Google Ads e Google Meu Negócio para Clínicas de Podologia Especializada",
+    "subheadline": "Lote a agenda com pacientes particulares buscando tratamento seguro para unha encravada, micose a laser, órteses e cuidados especializados para pé diabético.",
+    "campaignFocus": "Podologia clínica resolutiva + Pé diabético + Laserterapia + Top 3 no Google Maps",
+    "typicalIntent": "Dor aguda ou desconforto persistente exigindo atendimento clínico esterilizado e imediato na cidade",
+    "bottomFunnelKeywords": [
+      "clínica de podologia perto de mim",
+      "podólogo especialista unha encravada atendimento hoje",
+      "tratamento para pé diabético podologia clínica",
+      "laserterapia para micose de unha podólogo",
+      "consulta podologia clínica particular"
+    ],
+    "negativeKeywords": [
+      "salão manicure barato",
+      "pedicure esmaltação",
+      "curso podologia grátis",
+      "alicate comprar",
+      "vaga"
+    ],
+    "deliverables": [
+      "Campanhas separadas por urgência (unha encravada inflamada, espícula, laserterapia e pé diabético)",
+      "Negativação completa de manicure estética, pedicure de salão e venda de insumos caseiros",
+      "Perfil no Google Maps reforçando biossegurança, autoclave, localização e avaliações reais de alívio",
+      "Agendamento ágil via WhatsApp para encaixes de urgência e protocolos de tratamento contínuo"
+    ],
+    "faqs": [
+      {
+        "q": "Como evitar contatos de quem procura apenas pedicure estética barata?",
+        "a": "Negativamos termos de salão de beleza e esmaltação e focamos os anúncios em podologia clínica, biossegurança e alívio de dor."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Tenho clínica de Podologia Especializada e quero gerar mais agendamentos particulares pelo Google."
+  },
+  "radiologia-odontologica": {
+    "slug": "radiologia-odontologica",
+    "nome": "Centros de Radiologia Odontológica e Diagnóstico",
+    "badge": "Google Ads · Radiologia Odontológica",
+    "headline": "Google Ads e Google Maps para Clínicas de Radiologia Odontológica e Tomografia",
+    "subheadline": "Aumente o fluxo diário de exames particulares como tomografia cone beam, radiografia panorâmica e documentação ortodôntica digital na sua região.",
+    "campaignFocus": "Tomografia Cone Beam + Documentação Ortodôntica Digital + Top 3 no Google Maps",
+    "typicalIntent": "Pacientes com pedido do dentista buscando centro de imagem próximo, rápido e com entrega digital",
+    "bottomFunnelKeywords": [
+      "clínica de radiologia odontológica perto de mim",
+      "tomografia computadorizada odontológica particular",
+      "radiografia panorâmica dental orçamento rápido",
+      "documentação ortodôntica completa clínica",
+      "escaneamento intraoral odontológico exame"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "exame gratuito",
+      "vaga técnico radiologia",
+      "curso",
+      "raio x médico hospital"
+    ],
+    "deliverables": [
+      "Campanhas geolocalizadas por bairro e cidade para exames de imagem odontológica com agendamento imediato",
+      "Negativação de exames médicos hospitalares e buscas por atendimento gratuito na rede pública",
+      "Google Meu Negócio otimizado com horários estendidos, facilidade de estacionamento e link direto para agendar",
+      "WhatsApp estruturado para receber a foto do pedido do dentista e confirmar o horário na hora"
+    ],
+    "regulatoryNote": "Em conformidade com as normas do CFO para divulgação informativa de serviços de diagnóstico odontológico.",
+    "faqs": [
+      {
+        "q": "Por que o Google Maps é tão decisivo para clínicas de radiologia odontológica?",
+        "a": "Pacientes com pedido de exame escolhem a clínica mais bem avaliada e próxima ao consultório do dentista ou de sua casa, com atendimento rápido e entrega online."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Tenho centro de Radiologia Odontológica e quero aumentar os agendamentos diários pelo Google."
+  },
+  "medicina-do-trabalho": {
+    "slug": "medicina-do-trabalho",
+    "nome": "Clínicas de Medicina e Segurança do Trabalho",
+    "badge": "Google Ads · Medicina do Trabalho",
+    "headline": "Google Ads e Maps para Clínicas de Medicina do Trabalho, ASO, PCMSO e PGR",
+    "subheadline": "Feche contratos recorrentes com empresas, indústrias e RHs que precisam de eSocial SST, PCMSO, PGR, exames admissionais e periódicos com agilidade.",
+    "campaignFocus": "Contratos corporativos B2B (PCMSO, PGR, eSocial) + Exames ocupacionais + Google Maps Local",
+    "typicalIntent": "Gestores de RH, contadores e empresários buscando clínica ocupacional ágil e próxima para compliance legal",
+    "bottomFunnelKeywords": [
+      "clínica de medicina do trabalho para empresas",
+      "elaboração de pcmso e pgr orçamento empresa",
+      "empresa de medicina ocupacional e esocial sst",
+      "exame admissional e periódico contrato empresarial",
+      "assessoria segurança do trabalho e laudo ltcat"
+    ],
+    "negativeKeywords": [
+      "vaga médico trabalho",
+      "curso técnico segurança",
+      "resultado exame grátis",
+      "inss perícia",
+      "sus"
+    ],
+    "deliverables": [
+      "Campanhas B2B separadas para pacotes anuais (PCMSO, PGR, LTCAT, eSocial) e exames ocupacionais empresariais",
+      "Negativação de candidatos buscando emprego em RH/SST e atendimentos isolados de baixíssimo valor",
+      "Perfil no Google Maps otimizado para facilitar rotas de colaboradores e destacar agilidade no atendimento",
+      "Fluxo direto no WhatsApp comercial para envio de quantidade de vidas/funcionários e proposta rápida"
+    ],
+    "regulatoryNote": "Em conformidade com as Normas Regulamentadoras do MTE (NR-1, NR-7) e diretrizes éticas aplicáveis à medicina ocupacional.",
+    "faqs": [
+      {
+        "q": "Como atrair contratos recorrentes de empresas em vez de apenas ASO avulso?",
+        "a": "Estruturamos campanhas específicas para 'PGR e PCMSO', 'gestão de SST eSocial' e 'convênio medicina do trabalho', qualificando o contato pelo número de colaboradores."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Administro uma clínica de Medicina do Trabalho e quero fechar mais contratos empresariais pelo Google."
+  },
+  "nutrologia": {
+    "slug": "nutrologia",
+    "nome": "Nutrólogos e Clínicas de Nutrologia Médica",
+    "badge": "Google Ads · Nutrologia Médica",
+    "headline": "Google Ads e Google Meu Negócio para Nutrólogos e Clínicas de Nutrologia",
+    "subheadline": "Atraia pacientes particulares buscando acompanhamento médico metabólico, controle de peso saudável, reposição nutricional e longevidade, em total conformidade com o CFM.",
+    "campaignFocus": "Consultas médicas particulares + Saúde metabólica e longevidade + Top 3 no Google Maps",
+    "typicalIntent": "Pacientes de médio e alto padrão buscando avaliação médica individualizada baseada em exames",
+    "bottomFunnelKeywords": [
+      "médico nutrólogo particular perto de mim",
+      "clínica de nutrologia médica consulta",
+      "nutrólogo especialista em metabolismo e longevidade",
+      "consulta nutrólogo particular avaliação exames",
+      "médico nutrólogo tratamento obesidade"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "nutricionista grátis",
+      "dieta pronta pdf",
+      "remédio emagrecer barato",
+      "curso",
+      "vaga"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas por demanda clínica (saúde metabólica, deficiências nutricionais, performance e longevidade)",
+      "Negativação rigorosa de termos ligados a fórmulas milagrosas, dietas gratuitas e busca por medicamentos sem consulta",
+      "Otimização do Perfil da Empresa no Google Maps destacando RQE/CRM, estrutura e avaliações autênticas",
+      "Triagem consultiva no WhatsApp para explicar o formato de consulta particular e agendar avaliação"
+    ],
+    "regulatoryNote": "Em estrita observância à Resolução CFM nº 2.336/2023: comunicação médica ética, informativa e sem promessas de resultado estético ou emagrecimento garantido.",
+    "faqs": [
+      {
+        "q": "Como diferenciar nutrólogo médico de buscas genéricas por dieta na internet?",
+        "a": "Segmentamos palavras-chave de consulta médica particular e avaliação metabólica, negativando receitas caseiras, PDFs gratuitos e termos de baixa intenção."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou médico nutrólogo e quero estruturar o Google Ads e Maps para atrair mais pacientes particulares."
+  },
   "reformas-corporativas": {
     "slug": "reformas-corporativas",
     "nome": "Construtoras de Reformas Corporativas e Turnkey",

@@ -28280,6 +28280,38 @@
     {
       "slug": "reformas-corporativas",
       "nome": "Reformas Corporativas"
+    },
+    {
+      "slug": "nutrologia",
+      "nome": "Nutrologia Médica"
+    },
+    {
+      "slug": "medicina-do-trabalho",
+      "nome": "Medicina do Trabalho"
+    },
+    {
+      "slug": "radiologia-odontologica",
+      "nome": "Radiologia Odontológica"
+    },
+    {
+      "slug": "podologia-clinica",
+      "nome": "Podologia Clínica"
+    },
+    {
+      "slug": "direito-internacional",
+      "nome": "Direito Internacional"
+    },
+    {
+      "slug": "direito-securitario",
+      "nome": "Direito Securitário"
+    },
+    {
+      "slug": "energia-a-gas-e-aquecimento",
+      "nome": "Aquecimento a Gás & Solar"
+    },
+    {
+      "slug": "estruturas-metalicas",
+      "nome": "Estruturas Metálicas"
     }
   ]
 }

@@ -105,6 +105,14 @@ function buildRoutes() {
   const blogRoutes = blogSlugs.map((slug) => `/blog/${slug}`);
 
   const priorityCities = [
+    "bento-goncalves",
+    "rio-verde",
+    "rondonopolis",
+    "dourados",
+    "pocos-de-caldas",
+    "ipatinga",
+    "americana",
+    "sao-carlos",
     "divinopolis",
     "jaragua-do-sul",
     "juazeiro-do-norte",

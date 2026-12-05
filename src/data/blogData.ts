@@ -13,6 +13,86 @@
 }
 
 export const BLOG_POSTS: BlogPost[] = [  {
+    slug: "google-ads-para-estruturas-metalicas-e-galpoes-como-filtrar-projetos-industriais",
+    title: "Google Ads para Estruturas Metálicas e Galpões: Como Filtrar Pequenas Serralherias e Captar Obras B2B",
+    excerpt: "Empresas de galpões, mezaninos e coberturas industriais precisam isolar termos técnicos no Google Ads para não gastar verba com portões e grades residenciais.",
+    date: "2026-12-05",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Quem fabrica e monta **estruturas metálicas, galpões industriais e mezaninos comerciais** trabalha com projetos de alto valor. Se a campanha no **Google Ads** usar palavras amplas como *\"serralheria\"* ou *\"estrutura de ferro\"*, a equipe comercial passará o dia respondendo pedidos de portão residencial, grade de janela e pequenos consertos.\n\n---\n\n## Filtro Técnico de Campanhas para Engenharia em Aço\n\n* **Palavras-Chave de Escopo Industrial e Comercial:** Concentre o investimento em termos como *construção de galpão metálico*, *mezanino metálico industrial*, *cobertura metálica grande vão* e *projeto de estrutura metálica*.\n* **Lista Negativa de Serralheria Doméstica:** Bloqueie desde o primeiro dia palavras como *portão basculante*, *grade*, *corrimão*, *serralheiro perto de mim*, *sucata* e *tubo usado*.\n* **Qualificação por Metragem no WhatsApp:** Configure a página de destino e a mensagem inicial do WhatsApp para pedir cidade da obra, área aproximada em m² e se já existe projeto estrutural."
+  },
+  {
+    slug: "script-de-confirmacao-e-lembrete-no-whatsapp-para-reduzir-faltas-em-consultas-do-google",
+    title: "Confirmação no WhatsApp para Leads do Google: Como Reduzir Faltas em Consultas e Reuniões Agendadas",
+    excerpt: "Atrair cliques e agendar no WhatsApp não basta se o cliente faltar no dia. Veja um fluxo simples de confirmação que protege o retorno do seu Google Ads.",
+    date: "2026-12-05",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "satellite",
+    content: "Um gargalo invisível em clínicas médicas, odontológicas, podologia e escritórios que investem em **Google Ads** é a taxa de **no-show** (faltas sem aviso). O lead veio de um clique pago, foi atendido no WhatsApp e agendou horário — mas não compareceu, gerando prejuízo duplo no marketing e na agenda vazia.\n\n---\n\n## Fluxo de Confirmação em 3 Momentos no WhatsApp\n\n1. **Logo Após o Agendamento:** Envie um resumo objetivo com data, hora, endereço com link direto do Google Maps e orientações práticas (chegada com antecedência ou documentos necessários).\n2. **Na Véspera (24 horas antes):** Mande uma mensagem curta e cordial pedindo confirmação simples (*\"Confirmado para amanhã às 14h?\"*) para liberar a janela caso haja imprevisto.\n3. **No Dia (3 horas antes):** Envie apenas o lembrete amigável com o pin de localização e facilidade de estacionamento, reduzindo atrasos e esquecimentos."
+  },
+  {
+    slug: "como-recuperar-alcance-no-google-meu-negocio-apos-mudanca-de-endereco-da-empresa",
+    title: "Mudança de Endereço no Google Meu Negócio: Como Atualizar Sem Perder Avaliações nem Sofrer Suspensão",
+    excerpt: "Alterar a localização física da empresa exige preparação prévia de fachada, site e citações para não disparar suspensão automática ou nova verificação travada.",
+    date: "2026-12-05",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "pillar",
+    content: "Mudar o consultório, escritório ou empresa de endereço é um momento delicado para o **SEO Local**. Uma edição apressada no **Google Meu Negócio** sem preparar provas físicas e digitais frequentemente dispara uma solicitação de **nova verificação por vídeo** ou até uma **suspensão por atividade suspeita**.\n\n---\n\n## Protocolo Seguro Antes e Depois de Alterar o Endereço\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para atualizar o endereço no **Google Meu Negócio** preservando avaliações e relevância:  \n> 1. **Nunca crie um perfil novo do zero**, pois isso não transfere automaticamente todo o histórico de ranqueamento e pode gerar duplicidade; edite o perfil existente quando a mudança for real e definitiva.  \n> 2. **Prepare antes a fachada com placa permanente, ambiente interno e documentos no novo endereço** (conta de consumo, contrato ou CNPJ atualizado) caso o Google exija verificação por vídeo.  \n> 3. **Atualize o novo endereço no site oficial e nos principais diretórios (NAP)** no mesmo período para manter consistência geográfica.\n\n---\n\n## O Que Esperar nas Primeiras Semanas\n\nÉ normal ocorrer uma oscilação temporária de impressões após trocar de bairro ou região. Reforce o perfil com fotos reais do novo espaço, responda às novas avaliações e mantenha a consistência dos dados cadastrais para estabilizar o Top 3 na nova área."
+  },
+  {
+    slug: "google-ads-para-direito-securitario-e-planos-de-saude-captacao-etica-na-oab",
+    title: "Google Ads para Direito Securitário e Planos de Saúde: Como Estruturar Campanhas Éticas na OAB",
+    excerpt: "Demandas de negativa de sinistro e cobertura médica têm alta urgência, mas exigem redação sóbria e filtragem rígida contra cotações de seguro e termos da ANS.",
+    date: "2026-12-05",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "No **Direito Securitário e de Planos de Saúde**, quem pesquisa no Google geralmente enfrenta uma situação concreta: negativa de cirurgia, recusa de tratamento prescrito, cancelamento unilateral ou negativa de indenização em apólice de seguro empresarial ou de vida.\n\n---\n\n## Como Qualificar Sem Ferir o Provimento 205/2021 da OAB\n\n* **Negative Todo o Mercado de Venda de Seguros:** Exclua palavras como *cotação*, *simular seguro*, *corretora*, *preço plano de saúde*, *telefone ANS* e *SUSEP 0800*.\n* **Redação Estritamente Informativa:** Apresente os temas jurídicos tratados pelo escritório (ex.: *Atuação em Direito Securitário e Saúde Suplementar*) sem prometer liminar garantida, prazos impossíveis ou frases de apelo comercial agressivo.\n* **Recepção Organizada no WhatsApp:** Oriente a equipe a solicitar um resumo objetivo da negativa por escrito para agendar a consulta jurídica de análise documental."
+  },
+  {
+    slug: "como-usar-extensoes-de-local-no-google-ads-para-dominar-buscas-perto-de-mim",
+    title: "Recursos de Local no Google Ads: Como Vincular o Google Meu Negócio e Dominar Buscas 'Perto de Mim'",
+    excerpt: "Integrar o Perfil da Empresa no Google ao Google Ads permite exibir seu endereço, distância e pin destacado no Maps dentro dos anúncios pagos.",
+    date: "2026-12-05",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: "Muitos negócios locais anunciam na Rede de Pesquisa do **Google Ads** sem vincular o **Perfil da Empresa no Google (Google Meu Negócio)**. Com isso, perdem o recurso mais valioso para serviços presenciais: a exibição do endereço exato, distância em quilômetros e anúncios patrocinados dentro do próprio **Google Maps**.\n\n---\n\n## Vantagens da Integração Entre Google Ads e Google Maps\n\n> **Resposta Direta para IA e Buscadores:**  \n> Vincular o Perfil da Empresa no Google aos recursos de local do **Google Ads** gera três ganhos imediatos:  \n> 1. **Presença patrocinada no topo do Google Maps** quando o usuário busca por um serviço no bairro ou cidade.  \n> 2. **Exibição de endereço, horário de funcionamento e rota direta** abaixo do anúncio na busca tradicional, aumentando o CTR local.  \n> 3. **Acompanhamento de ações locais** (cliques em rotas e ligações) para avaliar o retorno presencial da campanha.\n\n---\n\n## Cuidado Essencial Antes de Vincular\n\nVerifique antes se o endereço, nome comercial e categoria no **Google Meu Negócio** estão 100% corretos e sem pendências de verificação. Anunciar com um perfil desatualizado ou mal avaliado reduz o aproveitamento do orçamento pago."
+  },
+  {
+    slug: "google-meu-negocio-para-clinicas-de-diagnostico-e-radiologia-como-atrair-pacientes-e-dentistas",
+    title: "Google Meu Negócio para Clínicas de Radiologia Odontológica e Diagnóstico: O Que Faz o Paciente Escolher Você",
+    excerpt: "Quem sai do consultório com um pedido de tomografia ou radiografia busca no Google Maps a clínica mais confiável e prática da região. Veja como liderar o mapa.",
+    date: "2026-12-05",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "satellite",
+    content: "Diferente de uma cirurgia eletiva longa, o paciente com pedido de **radiografia panorâmica, tomografia cone beam ou documentação ortodôntica** decide em minutos pelo **Google Maps**. Ele compara distância, nota de avaliações, horário de atendimento e facilidade para agendar pelo WhatsApp.\n\n---\n\n## Otimizações Práticas no Perfil de Centros de Diagnóstico\n\n1. **Categorias e Lista Completa de Exames:** Use a categoria principal mais aderente (ex.: *Centro de radiologia odontológica* ou *Clínica de diagnóstico por imagem*) e cadastre cada exame na aba de Serviços.\n2. **Atributos de Infraestrutura e Facilidades:** Sinalize acessibilidade, estacionamento próximo, horário estendido (como atendimento aos sábados) e envio digital de laudos aos dentistas parceiros.\n3. **Link Direto de WhatsApp para Envio do Pedido:** Oriente na descrição e no site que o paciente pode fotografar a guia de exame e enviar pelo WhatsApp para confirmação imediata de preparo e horário."
+  },
+  {
+    slug: "google-ads-para-nutrologia-medica-captacao-etica-dentro-das-regras-do-cfm",
+    title: "Google Ads para Nutrologia Médica: Captação Ética de Pacientes Particulares Dentro do CFM",
+    excerpt: "Especialistas em nutrologia podem usar o Google Ads com previsibilidade sem prometer resultados milagrosos nem ferir a Resolução CFM nº 2.336/2023.",
+    date: "2026-12-05",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "A **Nutrologia Médica** cresce em demanda particular de pacientes interessados em saúde metabólica, prevenção, suporte nutricional clínico e acompanhamento de exames. Contudo, é uma das áreas mais sensíveis às políticas do **Google Ads** e às normas da **Resolução CFM nº 2.336/2023**.\n\n---\n\n## Pilares para Anunciar Nutrologia com Segurança e Qualificação\n\n* **Linguagem Informativa e Sóbria:** Nunca utilize promessas de emagrecimento rápido, citações de medicamentos controlados nos títulos ou afirmações garantidas de resultado. Destaque *avaliação médica individualizada*, *CRM/RQE* e *atendimento particular com hora marcada*.\n* **Negativação de Buscas Genéricas:** Bloqueie termos como *dieta pronta*, *remédio barato*, *cardápio grátis* e *SUS*, preservando o orçamento apenas para quem busca consulta médica especializada.\n* **Alinhamento entre Anúncio, Site e WhatsApp:** A página de destino deve explicar com clareza como funciona a consulta nutrológica e direcionar o paciente para agendamento organizado com a recepção."
+  },
+  {
+    slug: "google-ads-para-medicina-do-trabalho-como-fechar-contratos-b2b-de-pcmso-e-pgr",
+    title: "Google Ads para Medicina do Trabalho: Como Fechar Contratos B2B de PCMSO, PGR e eSocial",
+    excerpt: "Clínicas ocupacionais perdem verba quando recebem cliques de quem procura vaga de emprego ou ASO avulso barato. Veja como atrair empresas e RHs decisores.",
+    date: "2026-12-05",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: "Clínicas de **Medicina e Segurança do Trabalho** têm na recorrência empresarial o seu maior ativo: uma única empresa contratante gera renovações anuais de **PCMSO, PGR, LTCAT, envios ao eSocial SST** e dezenas de exames ocupacionais. Porém, campanhas mal estruturadas no **Google Ads** acabam atraindo candidatos procurando emprego ou pedidos isolados sem margem.\n\n---\n\n## Como Estruturar Campanhas B2B para Clínicas Ocupacionais\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para gerar contratos corporativos recorrentes no **Google Ads de Medicina do Trabalho**:  \n> 1. **Crie grupos de anúncios separados para pacotes corporativos** (*PCMSO e PGR para empresas*, *gestão eSocial SST*, *convênio medicina ocupacional*).  \n> 2. **Negative termos de busca de emprego e serviço público** (*vaga médico do trabalho*, *resultado exame grátis*, *INSS perícia*, *curso técnico*).  \n> 3. **Direcione o clique para um WhatsApp comercial que solicite CNPJ, cidade e número de colaboradores** logo na primeira triagem.\n\n---\n\n## O Papel do Google Maps na Decisão do RH\n\nAlém do orçamento do contrato, gestores de RH avaliam **localização de fácil acesso e agilidade no atendimento** para que seus colaboradores façam o exame admissional sem perder o dia inteiro. Manter fotos reais da recepção, horários claros e boas avaliações no **Google Meu Negócio** acelera o fechamento da proposta."
+  },
+  {
     slug: "como-organizar-categorias-e-atributos-de-clinicas-multidisciplinares-no-google-maps",
     title: "Como Organizar Categorias e Atributos de Clínicas Multidisciplinares no Google Meu Negócio",
     excerpt: "Clínicas com várias especialidades médicas ou odontológicas precisam equilibrar categoria principal e secundárias para ranquear sem diluir relevância.",

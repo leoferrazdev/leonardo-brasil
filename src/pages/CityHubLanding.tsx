@@ -15,6 +15,62 @@ interface CityMeta {
 }
 
 const CITIES_METADATA: Record<string, CityMeta> = {
+  "bento-goncalves": {
+    name: "Bento Gonçalves",
+    state: "Rio Grande do Sul",
+    uf: "RS",
+    regiao: "no principal polo moveleiro, vitivinícola, turístico e empresarial da Serra Gaúcha",
+    descriptionSnippet: "em Bento Gonçalves e na Serra Gaúcha (RS)",
+  },
+  "rio-verde": {
+    name: "Rio Verde",
+    state: "Goiás",
+    uf: "GO",
+    regiao: "na capital do agronegócio e maior polo médico e empresarial do Sudoeste Goiano",
+    descriptionSnippet: "em Rio Verde e no Sudoeste de Goiás",
+  },
+  "rondonopolis": {
+    name: "Rondonópolis",
+    state: "Mato Grosso",
+    uf: "MT",
+    regiao: "no principal polo logístico, ferroviário, comercial e de serviços do Sul de Mato Grosso",
+    descriptionSnippet: "em Rondonópolis e região Sul de Mato Grosso",
+  },
+  "dourados": {
+    name: "Dourados",
+    state: "Mato Grosso do Sul",
+    uf: "MS",
+    regiao: "no segundo maior polo econômico, médico, universitário e do agronegócio de Mato Grosso do Sul",
+    descriptionSnippet: "em Dourados e na Grande Dourados (MS)",
+  },
+  "pocos-de-caldas": {
+    name: "Poços de Caldas",
+    state: "Minas Gerais",
+    uf: "MG",
+    regiao: "no principal polo médico, turístico, comercial e de serviços do Sul de Minas Gerais",
+    descriptionSnippet: "em Poços de Caldas e no Sul de Minas Gerais",
+  },
+  "ipatinga": {
+    name: "Ipatinga",
+    state: "Minas Gerais",
+    uf: "MG",
+    regiao: "no maior polo siderúrgico, médico, industrial e empresarial da Região Metropolitana do Vale do Aço",
+    descriptionSnippet: "em Ipatinga e no Vale do Aço (MG)",
+  },
+  "americana": {
+    name: "Americana",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "em um dos principais polos têxteis, industriais, médicos e comerciais da Região Metropolitana de Campinas",
+    descriptionSnippet: "em Americana, Santa Bárbara d'Oeste e região de Campinas (SP)",
+  },
+  "sao-carlos": {
+    name: "São Carlos",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "na capital da tecnologia e principal polo universitário, médico e de engenharia do centro paulista",
+    descriptionSnippet: "em São Carlos e região central do interior de São Paulo",
+  },
   "divinopolis": {
     name: "Divinópolis",
     state: "Minas Gerais",

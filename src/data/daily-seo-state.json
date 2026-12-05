@@ -79,7 +79,15 @@
     "direito-aduaneiro",
     "direito-societario",
     "energia-e-subestacoes",
-    "reformas-corporativas"
+    "reformas-corporativas",
+    "nutrologia",
+    "medicina-do-trabalho",
+    "radiologia-odontologica",
+    "podologia-clinica",
+    "direito-internacional",
+    "direito-securitario",
+    "energia-a-gas-e-aquecimento",
+    "estruturas-metalicas"
   ],
   "publishedCityHubs": [
     "campinas",
@@ -161,7 +169,15 @@
     "mossoro",
     "juazeiro-do-norte",
     "jaragua-do-sul",
-    "divinopolis"
+    "divinopolis",
+    "sao-carlos",
+    "americana",
+    "ipatinga",
+    "pocos-de-caldas",
+    "dourados",
+    "rondonopolis",
+    "rio-verde",
+    "bento-goncalves"
   ],
   "publishedBlogSlugs": [
     "como-funciona-o-leilao-do-google-ads-para-negocios-locais",
@@ -243,7 +259,15 @@
     "qualificacao-de-leads-b2b-no-whatsapp-para-servicos-industriais-e-prediais",
     "como-configurar-conversoes-otimizadas-para-leads-do-google-ads-em-servicos-locais",
     "google-ads-para-direito-societario-e-aduaneiro-captacao-corporativa-na-oab",
-    "como-organizar-categorias-e-atributos-de-clinicas-multidisciplinares-no-google-maps"
+    "como-organizar-categorias-e-atributos-de-clinicas-multidisciplinares-no-google-maps",
+    "google-ads-para-medicina-do-trabalho-como-fechar-contratos-b2b-de-pcmso-e-pgr",
+    "google-ads-para-nutrologia-medica-captacao-etica-dentro-das-regras-do-cfm",
+    "google-meu-negocio-para-clinicas-de-diagnostico-e-radiologia-como-atrair-pacientes-e-dentistas",
+    "como-usar-extensoes-de-local-no-google-ads-para-dominar-buscas-perto-de-mim",
+    "google-ads-para-direito-securitario-e-planos-de-saude-captacao-etica-na-oab",
+    "como-recuperar-alcance-no-google-meu-negocio-apos-mudanca-de-endereco-da-empresa",
+    "script-de-confirmacao-e-lembrete-no-whatsapp-para-reduzir-faltas-em-consultas-do-google",
+    "google-ads-para-estruturas-metalicas-e-galpoes-como-filtrar-projetos-industriais"
   ],
   "runs": [
     {
@@ -574,6 +598,39 @@
         "como-configurar-conversoes-otimizadas-para-leads-do-google-ads-em-servicos-locais",
         "google-ads-para-direito-societario-e-aduaneiro-captacao-corporativa-na-oab",
         "como-organizar-categorias-e-atributos-de-clinicas-multidisciplinares-no-google-maps"
+      ]
+    },
+    {
+      "timestamp": "2026-12-05T12:35:56.704Z",
+      "batchNiches": [
+        "nutrologia",
+        "medicina-do-trabalho",
+        "radiologia-odontologica",
+        "podologia-clinica",
+        "direito-internacional",
+        "direito-securitario",
+        "energia-a-gas-e-aquecimento",
+        "estruturas-metalicas"
+      ],
+      "batchCities": [
+        "sao-carlos",
+        "americana",
+        "ipatinga",
+        "pocos-de-caldas",
+        "dourados",
+        "rondonopolis",
+        "rio-verde",
+        "bento-goncalves"
+      ],
+      "batchBlog": [
+        "google-ads-para-medicina-do-trabalho-como-fechar-contratos-b2b-de-pcmso-e-pgr",
+        "google-ads-para-nutrologia-medica-captacao-etica-dentro-das-regras-do-cfm",
+        "google-meu-negocio-para-clinicas-de-diagnostico-e-radiologia-como-atrair-pacientes-e-dentistas",
+        "como-usar-extensoes-de-local-no-google-ads-para-dominar-buscas-perto-de-mim",
+        "google-ads-para-direito-securitario-e-planos-de-saude-captacao-etica-na-oab",
+        "como-recuperar-alcance-no-google-meu-negocio-apos-mudanca-de-endereco-da-empresa",
+        "script-de-confirmacao-e-lembrete-no-whatsapp-para-reduzir-faltas-em-consultas-do-google",
+        "google-ads-para-estruturas-metalicas-e-galpoes-como-filtrar-projetos-industriais"
       ]
     }
   ]
