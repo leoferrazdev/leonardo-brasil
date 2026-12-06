@@ -20,6 +20,299 @@ export interface GoogleAdsNicheConfig {
 }
 
 export const GOOGLE_ADS_NICHES: Record<string, GoogleAdsNicheConfig> = {
+  "terraplenagem-e-fundacoes": {
+    "slug": "terraplenagem-e-fundacoes",
+    "nome": "Empresas de Terraplenagem, Escavação e Fundações",
+    "badge": "Google Ads · Terraplenagem & Obras",
+    "headline": "Google Ads e Maps para Empresas de Terraplenagem, Escavação e Infraestrutura de Obras",
+    "subheadline": "Receba pedidos de orçamento de construtoras, incorporadoras, loteamentos e obras industriais buscando movimentação de terra, drenagem e fundações.",
+    "campaignFocus": "Obras comerciais, industriais e loteamentos + Locação de linha amarela com operador",
+    "typicalIntent": "Engenheiros de obra, construtoras e proprietários de terrenos buscando orçamento por hora ou m³",
+    "bottomFunnelKeywords": [
+      "empresa de terraplenagem perto de mim",
+      "serviço de terraplenagem e escavação orçamento",
+      "limpeza e nivelamento de terreno obra industrial",
+      "locação de escavadeira com operador obra",
+      "execução de fundação e estaqueamento empresa"
+    ],
+    "negativeKeywords": [
+      "caminhão brinquedo",
+      "vaga operador máquina",
+      "curso retroescavadeira",
+      "peça trator usada",
+      "terra grátis doação"
+    ],
+    "deliverables": [
+      "Segmentação por raio operacional de logística da frota (reduzindo deslocamentos inviáveis)",
+      "Negativação de vagas de operador, cursos de máquinas e compra/venda de equipamentos usados",
+      "Google Meu Negócio com fotos reais de frota pesada em obra e área de cobertura regional",
+      "Qualificação rápida no WhatsApp pedindo localização do terreno, metragem e prazo da obra"
+    ],
+    "faqs": [
+      {
+        "q": "Como evitar pedidos de cidades muito distantes onde o frete da prancha inviabiliza a obra?",
+        "a": "Configuramos a segmentação geográfica do Google Ads exatamente para o raio ou microrregiões onde sua frota atua com margem saudável."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuamos com terraplenagem e fundações e queremos gerar mais orçamentos de obras pelo Google."
+  },
+  "manutencao-de-elevadores": {
+    "slug": "manutencao-de-elevadores",
+    "nome": "Empresas de Manutenção e Modernização de Elevadores",
+    "badge": "Google Ads · Elevadores & Manutenção",
+    "headline": "Google Ads e Google Meu Negócio para Empresas de Manutenção e Modernização de Elevadores",
+    "subheadline": "Feche contratos mensais recorrentes com condomínios residenciais, prédios comerciais, hospitais e hotéis que precisam de assistência técnica ágil e modernização.",
+    "campaignFocus": "Contratos mensais para condomínios + Modernização técnica e estética + Plantão emergencial",
+    "typicalIntent": "Síndicos, administradoras e gestores prediais avaliando troca de conservadora ou modernização de frota",
+    "bottomFunnelKeywords": [
+      "empresa de manutenção de elevadores para condomínio",
+      "modernização de elevadores orçamento síndico",
+      "assistência técnica elevadores perto de mim",
+      "empresa conservadora de elevadores contrato mensal",
+      "laudo técnico e adequação elevador comercial"
+    ],
+    "negativeKeywords": [
+      "elevador automotivo oficina",
+      "curso técnico elevador",
+      "vaga técnico elevador",
+      "elevador residencial barato usado"
+    ],
+    "deliverables": [
+      "Campanhas separadas para contratos de manutenção preventiva predial e projetos de modernização de comando/cabine",
+      "Negativação de elevadores automotivos de oficina mecânica, peças avulsas e vagas de emprego",
+      "Perfil no Google Maps reforçando tempo de atendimento, cobertura regional e avaliações de síndicos",
+      "WhatsApp comercial preparado para solicitar bairro, número de paradas e marca do equipamento"
+    ],
+    "faqs": [
+      {
+        "q": "Como não gastar verba com oficinas procurando elevador automotivo?",
+        "a": "Aplicamos uma lista negativa específica bloqueando 'automotivo', 'oficina', 'carro', '2 colunas' e 'pórtico mecânico' desde o lançamento."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Temos empresa de manutenção de elevadores e queremos fechar mais contratos com condomínios pelo Google."
+  },
+  "direito-recuperacao-judicial": {
+    "slug": "direito-recuperacao-judicial",
+    "nome": "Advogados de Recuperação Judicial e Reestruturação Empresarial",
+    "badge": "Google Ads · Recuperação Judicial",
+    "headline": "Google Ads e Maps para Advocacia de Recuperação Judicial e Passivo Empresarial",
+    "subheadline": "Posicione seu escritório para sócios, CFOs e empresários que buscam reestruturação de dívidas corporativas, mediação com credores e recuperação judicial.",
+    "campaignFocus": "Recuperação judicial e extrajudicial + Reestruturação de passivos B2B",
+    "typicalIntent": "Decisão jurídica estratégica e urgente de alta complexidade empresarial",
+    "bottomFunnelKeywords": [
+      "advogado recuperação judicial de empresas",
+      "escritório especialista em reestruturação de dívidas empresariais",
+      "advogado recuperação extrajudicial empresa",
+      "consultoria jurídica passivo bancário empresarial",
+      "advocacia empresarial crise financeira"
+    ],
+    "negativeKeywords": [
+      "limpar nome cpf",
+      "serasa grátis",
+      "empréstimo negativado",
+      "modelo ação",
+      "vaga advogado"
+    ],
+    "deliverables": [
+      "Segmentação restrita a termos corporativos (CNPJ, passivo bancário empresarial, recuperação judicial e extrajudicial)",
+      "Negativação massiva de dívidas de pessoa física, cartão de crédito pessoal e serviços de limpa-nome",
+      "Comunicação sóbria e técnica alinhada ao Provimento 205/2021 do CFOAB",
+      "Fluxo discreto no WhatsApp para agendamento de reunião confidencial com sócio especialista"
+    ],
+    "regulatoryNote": "Em estrita conformidade com o Provimento 205/2021 do CFOAB: publicidade informativa, discreta e sem promessa de resultado.",
+    "faqs": [
+      {
+        "q": "Como evitar contatos de pessoa física com dívidas pessoais?",
+        "a": "Utilizamos palavras-chave estritamente empresariais e negativamos termos como 'CPF', 'cartão de crédito', 'Serasa' e 'empréstimo pessoal'."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Nosso escritório atua com recuperação judicial e reestruturação empresarial e quer posicionar no Google."
+  },
+  "propriedade-intelectual": {
+    "slug": "propriedade-intelectual",
+    "nome": "Escritórios de Propriedade Intelectual, Marcas e Patentes",
+    "badge": "Google Ads · Marcas & Patentes",
+    "headline": "Google Ads e Google Meu Negócio para Advocacia e Consultoria em Marcas e Patentes",
+    "subheadline": "Capte empresários, indústrias e startups que precisam registrar marca no INPI, proteger patentes, softwares e agir contra concorrência desleal.",
+    "campaignFocus": "Registro de marca INPI + Patentes e Direito Autoral + Contencioso de Propriedade Intelectual",
+    "typicalIntent": "Empresários em fase de expansão, lançamento de marca ou notificação extrajudicial por uso indevido",
+    "bottomFunnelKeywords": [
+      "escritório registro de marca inpi especialista",
+      "advogado propriedade intelectual perto de mim",
+      "registro de patente empresa consultoria",
+      "defesa oposição registro de marca inpi",
+      "assessoria jurídica proteção de marca"
+    ],
+    "negativeKeywords": [
+      "consulta inpi grátis",
+      "site oficial inpi",
+      "telefone inpi",
+      "modelo petição inpi",
+      "curso propriedade intelectual"
+    ],
+    "deliverables": [
+      "Campanhas B2B focadas em registro empresarial, busca de anterioridade jurídica e defesas administrativas/judiciais",
+      "Negativação de pessoas buscando apenas o portal gratuito do INPI ou taxas avulsas sem assessoria",
+      "Posicionamento institucional no Google Maps com foco em credibilidade e atendimento empresarial",
+      "Triagem no WhatsApp solicitando ramo de atividade e nome da empresa para análise inicial"
+    ],
+    "regulatoryNote": "Quando prestado por sociedade de advogados, comunicação em estrita observância ao Provimento 205/2021 do CFOAB.",
+    "faqs": [
+      {
+        "q": "Como filtrar curiosos que só querem entrar no site do INPI?",
+        "a": "Excluímos termos de acesso ao portal ('login inpi', 'gru grátis', 'telefone inpi') e focamos em buscas por assessoria especializada e defesa de marca."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuamos com propriedade intelectual, marcas e patentes e queremos captar empresas qualificadas no Google."
+  },
+  "clinica-de-vacinas": {
+    "slug": "clinica-de-vacinas",
+    "nome": "Clínicas de Vacinação Particular e Imunização",
+    "badge": "Google Ads · Clínica de Vacinas",
+    "headline": "Google Ads e Maps para Clínicas de Vacinação Particular e Imunização Corporativa",
+    "subheadline": "Aumente os agendamentos de vacinas particulares (infantis, adultos, gestantes, viajantes e idosos) e campanhas de vacinação in company para empresas.",
+    "campaignFocus": "Imunização particular familiar + Vacinação domiciliar + Campanhas B2B para empresas",
+    "typicalIntent": "Busca imediata por disponibilidade de vacina específica, segurança da rede de frio e atendimento rápido",
+    "bottomFunnelKeywords": [
+      "clínica de vacinas particular perto de mim",
+      "vacina herpes zoster clínica particular",
+      "vacinação infantil particular agendamento",
+      "vacinação em domicílio clínica especializada",
+      "campanha vacinação gripe para empresas"
+    ],
+    "negativeKeywords": [
+      "posto de saúde sus",
+      "ubs horário",
+      "vacina gratuita prefeitura",
+      "carteira vacinação pdf",
+      "vaga enfermagem"
+    ],
+    "deliverables": [
+      "Campanhas por vacinas de maior demanda particular e atendimento domiciliar",
+      "Grupo de anúncios B2B dedicado a empresas e RHs contratando campanhas sazonais",
+      "Google Meu Negócio atualizado com estoque, horários estendidos e facilidade de estacionamento",
+      "Botão direto para WhatsApp com confirmação ágil de disponibilidade e agendamento da dose"
+    ],
+    "regulatoryNote": "Atuação alinhada às exigências da ANVISA, SBIm e normas sanitárias aplicáveis a serviços privados de imunização.",
+    "faqs": [
+      {
+        "q": "Como evitar pessoas procurando postos gratuitos da prefeitura?",
+        "a": "Negativamos termos como 'posto de saúde', 'UBS', 'SUS' e 'grátis', deixando explícito no título do anúncio que se trata de clínica particular com agendamento."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Tenho clínica de vacinas particular e quero aumentar agendamentos e contratos empresariais via Google."
+  },
+  "audiologia-e-aparelhos": {
+    "slug": "audiologia-e-aparelhos",
+    "nome": "Centros Auditivos e Clínicas de Aparelhos Auditivos",
+    "badge": "Google Ads · Centros Auditivos",
+    "headline": "Google Ads e Google Meu Negócio para Centros Auditivos e Aparelhos Auditivos",
+    "subheadline": "Capture buscas locais de pacientes e familiares procurando teste auditivo, adaptação de aparelhos auditivos digitais e acompanhamento fonoaudiológico especializado.",
+    "campaignFocus": "Avaliação auditiva + Adaptação de aparelhos digitais + Top 3 no Google Maps",
+    "typicalIntent": "Decisão familiar de médio/alto ticket com forte preferência por atendimento próximo e pós-venda confiável",
+    "bottomFunnelKeywords": [
+      "centro auditivo perto de mim",
+      "loja de aparelho auditivo avaliação",
+      "teste de aparelho auditivo fonoaudióloga",
+      "clínica de audiologia particular",
+      "manutenção e adaptação aparelho auditivo"
+    ],
+    "negativeKeywords": [
+      "sus gratuito",
+      "doação aparelho auditivo",
+      "amplificador barato shopee",
+      "pilha barata",
+      "vaga fonoaudióloga"
+    ],
+    "deliverables": [
+      "Campanhas locais voltadas para agendamento de avaliação e experiência auditiva assistida",
+      "Negativação de amplificadores genéricos de marketplace e buscas por fornecimento gratuito",
+      "Perfil no Google Maps otimizado para facilitar rotas presenciais de pacientes idosos e familiares",
+      "WhatsApp estruturado para atendimento acolhedor a filhos e acompanhantes que agendam a consulta"
+    ],
+    "faqs": [
+      {
+        "q": "Por que o Google Maps é decisivo para centros auditivos?",
+        "a": "Como a adaptação exige visitas de ajuste e acompanhamento recorrente, pacientes e familiares escolhem o centro auditivo mais bem avaliado e próximo no mapa."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Administro um centro auditivo e quero gerar mais agendamentos qualificados no Google."
+  },
+  "tricologia-medica": {
+    "slug": "tricologia-medica",
+    "nome": "Médicos Tricologistas e Clínicas de Transplante Capilar",
+    "badge": "Google Ads · Tricologia & Transplante Capilar",
+    "headline": "Google Ads e Maps para Tricologia Médica e Clínicas de Transplante Capilar",
+    "subheadline": "Atraia pacientes particulares qualificados para diagnóstico de alopecia, tratamentos clínicos capilares e avaliação presencial para transplante capilar FUE.",
+    "campaignFocus": "Avaliação médica capilar + Transplante FUE particular + Google Maps Local",
+    "typicalIntent": "Pacientes buscando médico especialista com RQE e estrutura cirúrgica segura em vez de soluções genéricas",
+    "bottomFunnelKeywords": [
+      "médico tricologista especialista perto de mim",
+      "clínica de transplante capilar médica avaliação",
+      "tratamento queda de cabelo dermatologista tricologista",
+      "transplante capilar fue consulta presencial",
+      "clínica capilar médica particular"
+    ],
+    "negativeKeywords": [
+      "shampoo antiqueda",
+      "tônico barato",
+      "peruca",
+      "prótese capilar barata",
+      "curso cabeleireiro",
+      "minoxidil preço"
+    ],
+    "deliverables": [
+      "Separação estratégica entre campanhas de tricologia clínica (alopecias) e avaliação cirúrgica de transplante capilar",
+      "Negativação pesada de cosméticos de farmácia, receitas caseiras e próteses não médicas",
+      "Otimização do Google Meu Negócio destacando consultório médico, CRM/RQE e localização privilegiada",
+      "Roteiro de pré-triagem no WhatsApp para agendamento de avaliação presencial médica"
+    ],
+    "regulatoryNote": "Conforme a Resolução CFM nº 2.336/2023: divulgação médica ética e informativa, sem garantias de resultado estético.",
+    "faqs": [
+      {
+        "q": "Como evitar leads que querem apenas comprar loções ou saber preço por mensagem?",
+        "a": "Segmentamos palavras-chave de consulta e avaliação médica presencial e bloqueamos nomes de produtos avulsos de farmácia desde o início."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Tenho clínica de tricologia médica e quero atrair pacientes qualificados pelo Google Ads e Maps."
+  },
+  "medicina-reprodutiva": {
+    "slug": "medicina-reprodutiva",
+    "nome": "Clínicas de Reprodução Humana e Medicina Reprodutiva",
+    "badge": "Google Ads · Medicina Reprodutiva",
+    "headline": "Google Ads e Google Meu Negócio para Clínicas de Reprodução Humana e Fertilidade",
+    "subheadline": "Posicione sua clínica para casais e pacientes que buscam avaliação em fertilidade, FIV, congelamento de óvulos e reprodução assistida com acolhimento e rigor ético do CFM.",
+    "campaignFocus": "Consultas de fertilidade + Reprodução assistida particular + Top 3 no Google Maps",
+    "typicalIntent": "Alta consideração, busca por credibilidade médica, equipe especializada e atendimento discreto",
+    "bottomFunnelKeywords": [
+      "clínica de reprodução humana perto de mim",
+      "médico especialista em fertilidade consulta particular",
+      "congelamento de óvulos clínica especializada",
+      "consulta fertilização in vitro avaliação médica",
+      "centro de medicina reprodutiva particular"
+    ],
+    "negativeKeywords": [
+      "sus gratuito",
+      "fila sus",
+      "remédio caseiro engravidar",
+      "chá fertilidade",
+      "vaga embriologista"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas por jornada clínica (investigação de fertilidade, preservação reprodutiva e alta complexidade)",
+      "Negativação rigorosa de receitas caseiras, buscas por atendimento gratuito no SUS e conteúdos informativos sem intenção de consulta",
+      "Otimização do Perfil da Empresa no Google Maps com foco em acolhimento, infraestrutura laboratorial e avaliações autênticas",
+      "Direcionamento para WhatsApp com protocolo de atendimento humanizado e sigiloso para agendamento"
+    ],
+    "regulatoryNote": "Em estrita observância à Resolução CFM nº 2.336/2023 e normas éticas de reprodução assistida: comunicação sóbria, informativa e sem promessa de êxito.",
+    "faqs": [
+      {
+        "q": "Como anunciar medicina reprodutiva no Google sem ferir as regras do CFM?",
+        "a": "Redigimos anúncios informativos focados na especialidade médica, corpo clínico e avaliação diagnóstica presencial, sem prometer taxas de sucesso ou resultados garantidos."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo em uma clínica de medicina reprodutiva e quero estruturar a captação de consultas particulares no Google."
+  },
   "estruturas-metalicas": {
     "slug": "estruturas-metalicas",
     "nome": "Empresas de Estruturas Metálicas e Galpões Industriais",

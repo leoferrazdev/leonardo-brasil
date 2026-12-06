@@ -13,6 +13,134 @@ export interface NicheData {
 
 export const NICHES: NicheData[] = [
   {
+    slug: "terraplenagem-e-fundacoes",
+    title: "Google Meu Negócio para Terraplenagem & Obras | Leonardo Brasil",
+    description: "Coloque seu negócio de Terraplenagem & Obras no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Terraplenagem & Obras",
+    h1: "Sua empresa de Terraplenagem & Obras fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Receba pedidos de orçamento de construtoras, incorporadoras, loteamentos e obras industriais buscando movimentação de terra, drenagem e fundações.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Terraplenagem & Obras",
+    waMessage: "Olá, Leonardo! Atuamos com terraplenagem e fundações e queremos gerar mais orçamentos de obras pelo Google."
+  },
+  {
+    slug: "manutencao-de-elevadores",
+    title: "Google Meu Negócio para Elevadores & Manutenção | Leonardo Brasil",
+    description: "Coloque seu negócio de Elevadores & Manutenção no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Elevadores & Manutenção",
+    h1: "Sua empresa de Elevadores & Manutenção fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Feche contratos mensais recorrentes com condomínios residenciais, prédios comerciais, hospitais e hotéis que precisam de assistência técnica ágil e modernização.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Elevadores & Manutenção",
+    waMessage: "Olá, Leonardo! Temos empresa de manutenção de elevadores e queremos fechar mais contratos com condomínios pelo Google."
+  },
+  {
+    slug: "direito-recuperacao-judicial",
+    title: "Google Meu Negócio para Recuperação Judicial | Leonardo Brasil",
+    description: "Coloque seu negócio de Recuperação Judicial no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Recuperação Judicial",
+    h1: "Sua empresa de Recuperação Judicial fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Posicione seu escritório para sócios, CFOs e empresários que buscam reestruturação de dívidas corporativas, mediação com credores e recuperação judicial.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Recuperação Judicial",
+    waMessage: "Olá, Leonardo! Nosso escritório atua com recuperação judicial e reestruturação empresarial e quer posicionar no Google."
+  },
+  {
+    slug: "propriedade-intelectual",
+    title: "Google Meu Negócio para Marcas & Patentes | Leonardo Brasil",
+    description: "Coloque seu negócio de Marcas & Patentes no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Marcas & Patentes",
+    h1: "Sua empresa de Marcas & Patentes fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Capte empresários, indústrias e startups que precisam registrar marca no INPI, proteger patentes, softwares e agir contra concorrência desleal.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Marcas & Patentes",
+    waMessage: "Olá, Leonardo! Atuamos com propriedade intelectual, marcas e patentes e queremos captar empresas qualificadas no Google."
+  },
+  {
+    slug: "clinica-de-vacinas",
+    title: "Google Meu Negócio para Clínica de Vacinas | Leonardo Brasil",
+    description: "Coloque seu negócio de Clínica de Vacinas no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Clínica de Vacinas",
+    h1: "Sua empresa de Clínica de Vacinas fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Aumente os agendamentos de vacinas particulares (infantis, adultos, gestantes, viajantes e idosos) e campanhas de vacinação in company para empresas.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Clínica de Vacinas",
+    waMessage: "Olá, Leonardo! Tenho clínica de vacinas particular e quero aumentar agendamentos e contratos empresariais via Google."
+  },
+  {
+    slug: "audiologia-e-aparelhos",
+    title: "Google Meu Negócio para Centros Auditivos | Leonardo Brasil",
+    description: "Coloque seu negócio de Centros Auditivos no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Centros Auditivos",
+    h1: "Sua empresa de Centros Auditivos fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Capture buscas locais de pacientes e familiares procurando teste auditivo, adaptação de aparelhos auditivos digitais e acompanhamento fonoaudiológico especializado.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Centros Auditivos",
+    waMessage: "Olá, Leonardo! Administro um centro auditivo e quero gerar mais agendamentos qualificados no Google."
+  },
+  {
+    slug: "tricologia-medica",
+    title: "Google Meu Negócio para Tricologia & Transplante Capilar | Leonardo Brasil",
+    description: "Coloque seu negócio de Tricologia & Transplante Capilar no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Tricologia & Transplante Capilar",
+    h1: "Sua empresa de Tricologia & Transplante Capilar fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Atraia pacientes particulares qualificados para diagnóstico de alopecia, tratamentos clínicos capilares e avaliação presencial para transplante capilar FUE.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Tricologia & Transplante Capilar",
+    waMessage: "Olá, Leonardo! Tenho clínica de tricologia médica e quero atrair pacientes qualificados pelo Google Ads e Maps."
+  },
+  {
+    slug: "medicina-reprodutiva",
+    title: "Google Meu Negócio para Medicina Reprodutiva | Leonardo Brasil",
+    description: "Coloque seu negócio de Medicina Reprodutiva no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Medicina Reprodutiva",
+    h1: "Sua empresa de Medicina Reprodutiva fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Posicione sua clínica para casais e pacientes que buscam avaliação em fertilidade, FIV, congelamento de óvulos e reprodução assistida com acolhimento e rigor ético do CFM.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Medicina Reprodutiva",
+    waMessage: "Olá, Leonardo! Atuo em uma clínica de medicina reprodutiva e quero estruturar a captação de consultas particulares no Google."
+  },
+  {
     slug: "estruturas-metalicas",
     title: "Google Meu Negócio para Estruturas Metálicas | Leonardo Brasil",
     description: "Coloque seu negócio de Estruturas Metálicas no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",

@@ -28312,6 +28312,38 @@
     {
       "slug": "estruturas-metalicas",
       "nome": "Estruturas Metálicas"
+    },
+    {
+      "slug": "medicina-reprodutiva",
+      "nome": "Medicina Reprodutiva"
+    },
+    {
+      "slug": "tricologia-medica",
+      "nome": "Tricologia & Transplante Capilar"
+    },
+    {
+      "slug": "audiologia-e-aparelhos",
+      "nome": "Centros Auditivos"
+    },
+    {
+      "slug": "clinica-de-vacinas",
+      "nome": "Clínica de Vacinas"
+    },
+    {
+      "slug": "propriedade-intelectual",
+      "nome": "Marcas & Patentes"
+    },
+    {
+      "slug": "direito-recuperacao-judicial",
+      "nome": "Recuperação Judicial"
+    },
+    {
+      "slug": "manutencao-de-elevadores",
+      "nome": "Elevadores & Manutenção"
+    },
+    {
+      "slug": "terraplenagem-e-fundacoes",
+      "nome": "Terraplenagem & Obras"
     }
   ]
 }

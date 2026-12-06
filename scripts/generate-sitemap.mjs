@@ -154,6 +154,14 @@ function generateSitemap() {
 
   // City Hubs das Capitais e Polos Prioritários
   const priorityCities = [
+    "santarem",
+    "sobral",
+    "itabuna",
+    "sao-leopoldo",
+    "sete-lagoas",
+    "araraquara",
+    "marilia",
+    "presidente-prudente",
     "bento-goncalves",
     "rio-verde",
     "rondonopolis",

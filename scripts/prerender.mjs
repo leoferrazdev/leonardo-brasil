@@ -105,6 +105,14 @@ function buildRoutes() {
   const blogRoutes = blogSlugs.map((slug) => `/blog/${slug}`);
 
   const priorityCities = [
+    "santarem",
+    "sobral",
+    "itabuna",
+    "sao-leopoldo",
+    "sete-lagoas",
+    "araraquara",
+    "marilia",
+    "presidente-prudente",
     "bento-goncalves",
     "rio-verde",
     "rondonopolis",

@@ -87,7 +87,15 @@
     "direito-internacional",
     "direito-securitario",
     "energia-a-gas-e-aquecimento",
-    "estruturas-metalicas"
+    "estruturas-metalicas",
+    "medicina-reprodutiva",
+    "tricologia-medica",
+    "audiologia-e-aparelhos",
+    "clinica-de-vacinas",
+    "propriedade-intelectual",
+    "direito-recuperacao-judicial",
+    "manutencao-de-elevadores",
+    "terraplenagem-e-fundacoes"
   ],
   "publishedCityHubs": [
     "campinas",
@@ -177,7 +185,15 @@
     "dourados",
     "rondonopolis",
     "rio-verde",
-    "bento-goncalves"
+    "bento-goncalves",
+    "presidente-prudente",
+    "marilia",
+    "araraquara",
+    "sete-lagoas",
+    "sao-leopoldo",
+    "itabuna",
+    "sobral",
+    "santarem"
   ],
   "publishedBlogSlugs": [
     "como-funciona-o-leilao-do-google-ads-para-negocios-locais",
@@ -267,7 +283,15 @@
     "google-ads-para-direito-securitario-e-planos-de-saude-captacao-etica-na-oab",
     "como-recuperar-alcance-no-google-meu-negocio-apos-mudanca-de-endereco-da-empresa",
     "script-de-confirmacao-e-lembrete-no-whatsapp-para-reduzir-faltas-em-consultas-do-google",
-    "google-ads-para-estruturas-metalicas-e-galpoes-como-filtrar-projetos-industriais"
+    "google-ads-para-estruturas-metalicas-e-galpoes-como-filtrar-projetos-industriais",
+    "google-ads-para-reproducao-humana-e-fertilidade-captacao-etica-no-cfm",
+    "google-ads-para-transplante-capilar-e-tricologia-como-qualificar-pacientes",
+    "google-meu-negocio-para-centros-auditivos-e-vacinacao-como-atrair-buscas-locais",
+    "google-ads-para-propriedade-intelectual-e-marcas-captacao-b2b-na-oab",
+    "google-ads-para-manutencao-de-elevadores-como-fechar-contratos-com-condominios",
+    "como-usar-utms-e-gclid-no-whatsapp-para-saber-quais-palavras-chave-geram-vendas",
+    "como-estruturar-perguntas-frequentes-e-schema-faq-para-aparecer-mais-no-google",
+    "checklist-de-migracao-de-site-sem-perder-posicionamento-no-google-meu-negocio"
   ],
   "runs": [
     {
@@ -631,6 +655,39 @@
         "como-recuperar-alcance-no-google-meu-negocio-apos-mudanca-de-endereco-da-empresa",
         "script-de-confirmacao-e-lembrete-no-whatsapp-para-reduzir-faltas-em-consultas-do-google",
         "google-ads-para-estruturas-metalicas-e-galpoes-como-filtrar-projetos-industriais"
+      ]
+    },
+    {
+      "timestamp": "2026-12-06T14:45:03.540Z",
+      "batchNiches": [
+        "medicina-reprodutiva",
+        "tricologia-medica",
+        "audiologia-e-aparelhos",
+        "clinica-de-vacinas",
+        "propriedade-intelectual",
+        "direito-recuperacao-judicial",
+        "manutencao-de-elevadores",
+        "terraplenagem-e-fundacoes"
+      ],
+      "batchCities": [
+        "presidente-prudente",
+        "marilia",
+        "araraquara",
+        "sete-lagoas",
+        "sao-leopoldo",
+        "itabuna",
+        "sobral",
+        "santarem"
+      ],
+      "batchBlog": [
+        "google-ads-para-reproducao-humana-e-fertilidade-captacao-etica-no-cfm",
+        "google-ads-para-transplante-capilar-e-tricologia-como-qualificar-pacientes",
+        "google-meu-negocio-para-centros-auditivos-e-vacinacao-como-atrair-buscas-locais",
+        "google-ads-para-propriedade-intelectual-e-marcas-captacao-b2b-na-oab",
+        "google-ads-para-manutencao-de-elevadores-como-fechar-contratos-com-condominios",
+        "como-usar-utms-e-gclid-no-whatsapp-para-saber-quais-palavras-chave-geram-vendas",
+        "como-estruturar-perguntas-frequentes-e-schema-faq-para-aparecer-mais-no-google",
+        "checklist-de-migracao-de-site-sem-perder-posicionamento-no-google-meu-negocio"
       ]
     }
   ]

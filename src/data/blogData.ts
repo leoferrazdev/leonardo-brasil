@@ -13,6 +13,86 @@
 }
 
 export const BLOG_POSTS: BlogPost[] = [  {
+    slug: "checklist-de-migracao-de-site-sem-perder-posicionamento-no-google-meu-negocio",
+    title: "Vai Trocar de Site ou Domínio? Checklist de Migração Sem Perder Posição no Google e no Maps",
+    excerpt: "Refazer o site sem redirecionamentos 301 e sem atualizar o Perfil da Empresa derruba o ranqueamento orgânico e quebra campanhas de Google Ads.",
+    date: "2026-12-06",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "pillar",
+    content: "Trocar o layout ou a plataforma do site é comum conforme a empresa cresce, mas uma **migração mal executada** pode apagar meses de autoridade construída no **SEO Local** e reprovar anúncios ativos no **Google Ads**.\n\n---\n\n## Checklist Obrigatório Antes de Publicar o Novo Site\n\n1. **Mapeie Todas as URLs Antigas e Crie Redirecionamentos 301:** Nenhuma página de serviço, cidade ou artigo que já recebia tráfego pode retornar erro 404.\n2. **Preserve Títulos, H1, Canônicas e Dados NAP:** Mantenha o nome da empresa, endereço e telefone idênticos aos cadastrados no **Google Meu Negócio**.\n3. **Atualize o Link no Google Maps e no Google Ads:** Se houver troca de domínio ou slug de landing page, atualize imediatamente a URL no Perfil da Empresa e revise os grupos de anúncios para evitar reprovação por destino não funcional.\n4. **Valide Sitemap e Velocidade Mobile:** Gere o novo `sitemap.xml`, reenvie no Google Search Console e teste a abertura da página no 4G antes de escalar a verba de mídia."
+  },
+  {
+    slug: "como-estruturar-perguntas-frequentes-e-schema-faq-para-aparecer-mais-no-google",
+    title: "FAQ Estratégica e Schema FAQPage: Como Usar Perguntas Reais para Aumentar Conversões e Presença na Busca",
+    excerpt: "Responder às principais objeções do cliente em formato estruturado ajuda o Google, o AI Overviews e o próprio usuário a decidirem pelo seu WhatsApp.",
+    date: "2026-12-06",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "pillar",
+    content: "Antes de clicar para chamar uma clínica, escritório ou empresa de engenharia no WhatsApp, o cliente tem dúvidas objetivas: região atendida, como funciona a primeira avaliação, prazos e diferenciais técnicos. Quando essas respostas não estão claras na página, ele volta para o Google e clica no concorrente.\n\n---\n\n## Boas Práticas de FAQ em Páginas de Serviço\n\n* **Use Perguntas Reais do Atendimento:** Pegue as 4 ou 5 dúvidas que sua recepção ou equipe comercial responde todos os dias no WhatsApp e transforme em perguntas diretas na página.\n* **Respostas Curtas e Claras:** Responda em 2 a 4 linhas objetivas, evitando jargão excessivo ou promessas vagas.\n* **Dados Estruturados (JSON-LD FAQPage):** Espelhe exatamente o conteúdo visível da página em marcação `FAQPage` válida para facilitar a leitura semântica por buscadores e assistentes de IA."
+  },
+  {
+    slug: "como-usar-utms-e-gclid-no-whatsapp-para-saber-quais-palavras-chave-geram-vendas",
+    title: "UTMs e GCLID no WhatsApp: Como Descobrir Quais Palavras-Chave do Google Ads Geram Contratos Reais",
+    excerpt: "Contar apenas cliques no botão do WhatsApp engana o algoritmo. Veja como rastrear a origem exata de cada conversa até o fechamento no comercial.",
+    date: "2026-12-06",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "pillar",
+    content: "Muitas empresas locais olham o painel do **Google Ads** e veem dezenas de \"conversões de clique no WhatsApp\", mas no fim do mês percebem que o faturamento não acompanhou. O motivo é simples: clicar no botão não é sinônimo de cliente fechado.\n\n---\n\n## Como Ligar o Anúncio à Venda no WhatsApp\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para saber quais campanhas e palavras-chave geram vendas reais pelo WhatsApp:  \n> 1. **Ative a codificação automática (GCLID) e parâmetros UTM padrão** em todos os anúncios do Google Ads.  \n> 2. **Capture a origem na landing page** ou utilize um identificador discreto na mensagem inicial / CRM para registrar qual campanha trouxe aquele contato.  \n> 3. **Marque no pipeline comercial quem agendou e quem fechou contrato**, enviando apenas as conversões qualificadas de volta ao Google Ads.\n\n---\n\n## Ganho Direto no Custo por Aquisição\n\nQuando você diferencia leads curiosos de vendas reais, consegue pausar palavras-chave que só geram orçamento sem fechamento e concentrar a verba nos termos que trazem clientes com poder de decisão."
+  },
+  {
+    slug: "google-ads-para-manutencao-de-elevadores-como-fechar-contratos-com-condominios",
+    title: "Google Ads para Manutenção de Elevadores: Como Falar com Síndicos e Evitar Buscas de Oficina Mecânica",
+    excerpt: "Saiba como estruturar campanhas B2B para conservadoras de elevadores prediais eliminando cliques de elevadores automotivos e captando contratos mensais.",
+    date: "2026-12-06",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Empresas de **manutenção e modernização de elevadores** disputam contratos mensais de longo prazo com condomínios residenciais, edifícios corporativos e clínicas. O maior gargalo no **Google Ads** para esse setor é a ambiguidade da palavra *\"elevador\"*.\n\n---\n\n## Blindagem Contra Tráfego Automotivo\n\n* **Negativação Imediata de Oficinas:** Bloqueie termos como *elevador automotivo*, *oficina mecânica*, *2 colunas*, *4 toneladas*, *carro* e *alinhamento*.\n* **Palavras-Chave de Gestão Predial:** Invista em *manutenção de elevadores condomínio*, *empresa conservadora de elevadores*, *modernização de elevador predial* e *assistência técnica elevador comercial*.\n* **Proposta Rápida via WhatsApp:** Peça já na primeira mensagem o bairro do edifício, quantidade de elevadores e número de andares para agilizar a vistoria técnica do engenheiro responsável."
+  },
+  {
+    slug: "google-ads-para-propriedade-intelectual-e-marcas-captacao-b2b-na-oab",
+    title: "Google Ads para Propriedade Intelectual, Marcas e Patentes: Como Captar Empresas Sem Desperdício",
+    excerpt: "Escritórios que atuam com registro de marcas no INPI e patentes precisam isolar buscas gratuitas pelo portal oficial para falar apenas com decisores empresariais.",
+    date: "2026-12-06",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Empresários buscando **registro de marca no INPI, proteção de patente ou defesa contra uso indevido** representam contratos B2B recorrentes e estratégicos. Porém, sem filtros técnicos no **Google Ads**, metade da verba pode escoar para pessoas tentando apenas acessar o login gratuito do órgão público.\n\n---\n\n## Como Qualificar o Tráfego em Propriedade Intelectual\n\n* **Bloqueie Termos de Navegação Pública:** Adicione na lista negativa expressões como *site inpi*, *login inpi*, *emitir gru*, *telefone inpi* e *consulta gratuita marca*.\n* **Foque em Assessoria e Contencioso:** Direcione os anúncios para termos de contratação técnica, como *advogado registro de marca*, *assessoria marcas e patentes*, *oposição registro de marca* e *proteção propriedade intelectual*.\n* **Sobriedade Ética:** Mantenha títulos informativos, sem promessas de deferimento garantido e em plena consonância com o Provimento 205/2021 da OAB quando operado por sociedade de advogados."
+  },
+  {
+    slug: "google-meu-negocio-para-centros-auditivos-e-vacinacao-como-atrair-buscas-locais",
+    title: "Google Meu Negócio para Centros Auditivos e Clínicas de Vacinas: Como Dominar o Mapa na Sua Cidade",
+    excerpt: "Negócios de saúde com forte dependência de proximidade geográfica convertem muito mais quando estruturam categorias, horários e rotas no Google Maps.",
+    date: "2026-12-06",
+    author: "Leonardo Brasil",
+    category: "Google Meu Negócio",
+    clusterType: "pillar",
+    content: "Para **centros auditivos** e **clínicas particulares de vacinação**, a proximidade física, a facilidade de acesso e a confiança imediata são decisivas. Muitas vezes quem pesquisa no Google não é apenas o paciente final, mas um filho buscando aparelho auditivo para os pais ou uma mãe conferindo vacinas disponíveis no bairro.\n\n---\n\n## Otimizações Essenciais no Perfil da Empresa\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para ranquear centros auditivos e clínicas de vacinas no Top 3 do Google Maps:  \n> 1. **Escolha a categoria primária exata** (*Loja de aparelhos auditivos* ou *Clínica de vacinação*) e adicione especialidades e serviços detalhados na aba de Serviços.  \n> 2. **Publique fotos reais da recepção, acessibilidade, estacionamento e equipe uniformizada**, transmitindo segurança sanitária e acolhimento.  \n> 3. **Mantenha horários, feriados e link direto para WhatsApp sempre atualizados**, evitando que o cliente dê viagem perdida ou ligue sem resposta.\n\n---\n\n## Avaliações que Convertem Famílias\n\nApós o atendimento, envie o link curto de avaliação pelo WhatsApp agradecendo a visita. Comentários espontâneos mencionando o cuidado da fonoaudióloga ou a rapidez na aplicação da vacina fortalecem a relevância semântica do perfil no Google Maps."
+  },
+  {
+    slug: "google-ads-para-transplante-capilar-e-tricologia-como-qualificar-pacientes",
+    title: "Google Ads para Tricologia Médica e Transplante Capilar: Como Filtrar Curiosos e Produtos de Farmácia",
+    excerpt: "Clínicas capilares perdem verba diariamente com buscas por shampoos e fórmulas caseiras. Veja como segmentar pacientes prontos para avaliação médica presencial.",
+    date: "2026-12-06",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "O mercado de **tricologia médica e transplante capilar FUE** possui excelente demanda no Google, mas sofre com alto volume de pesquisas informacionais de pessoas querendo apenas comprar loções, suplementos ou receitas caseiras.\n\n---\n\n## Como Bloquear Cliques Sem Intenção de Consulta\n\n* **Negativação Preventiva:** Exclua desde o primeiro dia palavras como *shampoo*, *tônico*, *minoxidil preço*, *receita caseira*, *prótese capilar barata* e *curso*.\n* **Segmentação Local e Médica:** Priorize termos que demonstrem busca por atendimento clínico e diagnóstico (*médico tricologista perto de mim*, *avaliação transplante capilar*, *consulta dermatologista queda de cabelo*).\n* **Página Foco em Credibilidade:** Destaque formação médica, segurança hospitalar/ambulatorial e fluxo direto para agendamento da consulta avaliativa pelo WhatsApp, respeitando as diretrizes do CFM."
+  },
+  {
+    slug: "google-ads-para-reproducao-humana-e-fertilidade-captacao-etica-no-cfm",
+    title: "Google Ads para Clínicas de Reprodução Humana e Fertilidade: Captação Ética Dentro do CFM",
+    excerpt: "Como posicionar clínicas de medicina reprodutiva, FIV e congelamento de óvulos para pacientes particulares mantendo sobriedade e conformidade com a Resolução CFM 2.336/2023.",
+    date: "2026-12-06",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Pacientes e casais que pesquisam por **reprodução humana, investigação de fertilidade ou congelamento de óvulos** passam por uma jornada de alta consideração emocional e técnica. No **Google Ads**, o erro mais comum das clínicas é disputar termos amplos demais ou utilizar chamadas promocionais incompatíveis com a ética médica.\n\n---\n\n## Estrutura Segura para Medicina Reprodutiva\n\n* **Campanhas por Intenção Clínica:** Separe grupos para *avaliação médica em fertilidade*, *congelamento de óvulos* e *reprodução assistida*, direcionando cada busca para uma página informativa com apresentação do corpo clínico e CRM/RQE.\n* **Conformidade com o CFM:** Evite qualquer promessa de taxa de gravidez, descontos ou linguagem sensacionalista. O anúncio deve informar serviços médicos disponíveis e convidar para avaliação presencial.\n* **Atendimento Discreto no WhatsApp:** Configure a recepção com resposta acolhedora e sigilosa, explicando o formato da primeira consulta sem pressionar o paciente."
+  },
+  {
     slug: "google-ads-para-estruturas-metalicas-e-galpoes-como-filtrar-projetos-industriais",
     title: "Google Ads para Estruturas Metálicas e Galpões: Como Filtrar Pequenas Serralherias e Captar Obras B2B",
     excerpt: "Empresas de galpões, mezaninos e coberturas industriais precisam isolar termos técnicos no Google Ads para não gastar verba com portões e grades residenciais.",

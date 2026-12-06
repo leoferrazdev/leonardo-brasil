@@ -15,6 +15,62 @@ interface CityMeta {
 }
 
 const CITIES_METADATA: Record<string, CityMeta> = {
+  "santarem": {
+    name: "Santarém",
+    state: "Pará",
+    uf: "PA",
+    regiao: "no principal polo comercial, médico e logístico do Oeste do Pará",
+    descriptionSnippet: "em Santarém e região do Baixo Amazonas (PA)",
+  },
+  "sobral": {
+    name: "Sobral",
+    state: "Ceará",
+    uf: "CE",
+    regiao: "no maior polo médico, universitário e empresarial da Região Norte do Ceará",
+    descriptionSnippet: "em Sobral e Região Norte do Ceará",
+  },
+  "itabuna": {
+    name: "Itabuna",
+    state: "Bahia",
+    uf: "BA",
+    regiao: "no principal polo médico, educacional e comercial do Sul da Bahia",
+    descriptionSnippet: "em Itabuna, Ilhéus e Sul da Bahia",
+  },
+  "sao-leopoldo": {
+    name: "São Leopoldo",
+    state: "Rio Grande do Sul",
+    uf: "RS",
+    regiao: "no polo tecnológico, universitário e empresarial do Vale do Rio dos Sinos",
+    descriptionSnippet: "em São Leopoldo e no Vale do Rio dos Sinos (RS)",
+  },
+  "sete-lagoas": {
+    name: "Sete Lagoas",
+    state: "Minas Gerais",
+    uf: "MG",
+    regiao: "no polo industrial, médico e comercial estratégico do centro de Minas Gerais",
+    descriptionSnippet: "em Sete Lagoas e região central de Minas Gerais",
+  },
+  "araraquara": {
+    name: "Araraquara",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no polo econômico, médico, universitário e de serviços da região central paulista",
+    descriptionSnippet: "em Araraquara e região central do interior de São Paulo",
+  },
+  "marilia": {
+    name: "Marília",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no polo médico, universitário, alimentício e empresarial do centro-oeste paulista",
+    descriptionSnippet: "em Marília e região centro-oeste de São Paulo",
+  },
+  "presidente-prudente": {
+    name: "Presidente Prudente",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no principal polo médico, universitário, comercial e de serviços do Oeste Paulista",
+    descriptionSnippet: "em Presidente Prudente e no Oeste Paulista (SP)",
+  },
   "bento-goncalves": {
     name: "Bento Gonçalves",
     state: "Rio Grande do Sul",
