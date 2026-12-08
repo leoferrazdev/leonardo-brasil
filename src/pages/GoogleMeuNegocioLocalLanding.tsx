@@ -2,6 +2,7 @@ import React, { useEffect } from "react";
 import { Link, useParams, useLocation } from "../lib/local-router";
 import { SeoHead } from "../components/SeoHead";
 import { Footer } from "../components/Footer";
+import { CopyPhoneButton } from "../components/CopyPhoneButton";
 import locationsData from "../data/seoLocations.json";
 import { seoNicheData, getDefaultNicheData } from "../data/seoNicheData";
 
@@ -129,6 +130,17 @@ export default function GoogleMeuNegocioLocalLanding() {
   const schema = [
     {
       "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      "url": canonicalUrl,
+      "name": title,
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": ["#aeo-direct-answer", "h1"]
+      }
+    },
+    {
+      "@context": "https://schema.org",
       "@type": "ProfessionalService",
       "name": `Leonardo Brasil — ${h1Text}`,
       "description": description,
@@ -227,7 +239,7 @@ export default function GoogleMeuNegocioLocalLanding() {
               Coloque seu negócio no <strong>Top 3 do Google Maps</strong>. Quando alguém na sua região procura por {formattedNicho}, seu perfil precisa transmitir autoridade imediata, gerar ligações e receber mensagens diretas no WhatsApp.
             </p>
 
-            <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <div className="mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
               <a
                 href={whatsappLink}
                 target="_blank"
@@ -239,6 +251,7 @@ export default function GoogleMeuNegocioLocalLanding() {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                 </svg>
               </a>
+              <CopyPhoneButton className="w-full sm:w-auto py-4" />
               <Link
                 to="/auditoria-perfil-google"
                 className="w-full sm:w-auto inline-flex items-center justify-center font-bold text-sm text-accent hover:text-accent-300 px-6 py-4 rounded-full border border-accent/30 hover:border-accent transition-all"
@@ -395,13 +408,88 @@ export default function GoogleMeuNegocioLocalLanding() {
 
         {/* GEO DIRECT ANSWER BLOCK */}
         <section className="py-16 bg-panel-2 border-b border-line">
-          <div className="mx-auto max-w-4xl px-5">
+          <div id="aeo-direct-answer" className="mx-auto max-w-4xl px-5">
+            <span className="inline-block text-xs font-bold uppercase tracking-widest text-gold mb-2">
+              Resposta Direta · Presença Local em {formattedCidade} - {formattedEstado}
+            </span>
             <h2 className="text-xl sm:text-2xl font-bold text-text mb-4">
               Como funciona o trabalho de consultoria para {formattedNicho} em {formattedCidade}?
             </h2>
             <p className="text-sm sm:text-base text-muted leading-relaxed">
-              O trabalho conduzido por <strong>Leonardo Brasil</strong> organiza e potencializa o Perfil da Empresa no Google (antigo Google Meu Negócio) para {formattedNicho} em {formattedCidade} ({formattedEstado}). A consultoria inclui diagnóstico dos concorrentes locais que estão no Top 3 do Maps, correção de atributos e horários, inserção de fotos geolocalizadas e alinhamento com a estrutura de atendimento no WhatsApp, garantindo previsibilidade de novos contatos para o seu negócio.
+              O trabalho conduzido por <strong className="text-text">Leonardo Brasil</strong> (WhatsApp <strong className="text-text">(51) 99673-7359</strong>, atendimento remoto para todo o Brasil) organiza e potencializa o Perfil da Empresa no Google (antigo Google Meu Negócio) para {formattedNicho} em {formattedCidade} ({formattedEstado}). A consultoria inclui diagnóstico dos concorrentes locais que estão no Top 3 do Maps, correção de atributos, categorias e horários, inserção de fotos geolocalizadas e alinhamento com site rápido e campanhas de Google Ads para gerar contatos diretos no WhatsApp.
             </p>
+          </div>
+        </section>
+
+        {/* ESTRUTURA COMPLETA: GMN + SITE + GOOGLE ADS */}
+        <section className="py-16 bg-ink border-b border-line">
+          <div className="mx-auto max-w-5xl px-5">
+            <div className="max-w-2xl mb-8">
+              <span className="text-xs font-bold uppercase tracking-widest text-accent">
+                Ecossistema de Aquisição Local
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-black text-text mt-2">
+                Estrutura Completa de Aquisição Local em {formattedCidade}
+              </h2>
+              <p className="text-sm text-muted mt-2">
+                Para {formattedNicho} em mercados competitivos, unir Google Meu Negócio, Site rápido e Google Ads multiplica a geração de leads qualificados.
+              </p>
+            </div>
+            <div className="grid md:grid-cols-3 gap-5">
+              <div className="rounded-2xl border border-line bg-panel p-6 flex flex-col justify-between">
+                <div>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-accent">Pilar 1 · Orgânico no Mapa</span>
+                  <h3 className="text-lg font-bold text-text mt-1">Google Meu Negócio</h3>
+                  <p className="text-xs sm:text-sm text-muted mt-2 leading-relaxed">
+                    Categorias estratégicas, revisão de ficha e método de avaliações para disputar o Top 3 em {formattedCidade}.
+                  </p>
+                </div>
+                <div className="mt-4 pt-3 border-t border-line flex flex-col gap-2 text-xs font-bold">
+                  <Link to="/quanto-custa-otimizacao-google-meu-negocio" className="text-accent hover:underline">
+                    Quanto custa otimizar o GMN →
+                  </Link>
+                  <Link to="/auditoria-perfil-google" className="text-muted hover:text-text">
+                    Fazer Raio-X do perfil →
+                  </Link>
+                </div>
+              </div>
+
+              <div className="rounded-2xl border border-line bg-panel p-6 flex flex-col justify-between">
+                <div>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Pilar 2 · Autoridade & Conversão</span>
+                  <h3 className="text-lg font-bold text-text mt-1">Site e Landing Page</h3>
+                  <p className="text-xs sm:text-sm text-muted mt-2 leading-relaxed">
+                    Site rápido com SEO regional para {formattedNicho}, reforçando consistência NAP e conversão no WhatsApp.
+                  </p>
+                </div>
+                <div className="mt-4 pt-3 border-t border-line flex flex-col gap-2 text-xs font-bold">
+                  <Link to="/site-para-negocios-locais" className="text-emerald-400 hover:underline">
+                    Site para negócios locais →
+                  </Link>
+                  <Link to="/criacao-de-sites" className="text-muted hover:text-text">
+                    Ver criação de sites →
+                  </Link>
+                </div>
+              </div>
+
+              <div className="rounded-2xl border border-gold/30 bg-panel p-6 flex flex-col justify-between">
+                <div>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-gold">Pilar 3 · Demanda Imediata</span>
+                  <h3 className="text-lg font-bold text-text mt-1">Gestão de Google Ads</h3>
+                  <p className="text-xs sm:text-sm text-muted mt-2 leading-relaxed">
+                    Anúncios segmentados por bairro e raio em {formattedCidade} com extensão de local e palavras negativas.
+                  </p>
+                </div>
+                <div className="mt-4 pt-3 border-t border-line flex flex-col gap-2 text-xs font-bold">
+                  <Link to="/criacao-de-site-e-google-ads" className="text-gold hover:underline">
+                    Site + Google Ads integrado →
+                  </Link>
+                  <Link to="/gestor-google-ads" className="text-muted hover:text-text">
+                    Conhecer gestor Google Ads →
+                  </Link>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -414,7 +502,7 @@ export default function GoogleMeuNegocioLocalLanding() {
             <p className="mt-4 text-base text-muted">
               Envie uma mensagem agora e receba uma análise preliminar gratuita do seu perfil em {formattedCidade}.
             </p>
-            <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <div className="mt-8 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
               <a
                 href={whatsappLink}
                 target="_blank"
@@ -423,6 +511,7 @@ export default function GoogleMeuNegocioLocalLanding() {
               >
                 Falar com Leonardo Brasil no WhatsApp
               </a>
+              <CopyPhoneButton className="w-full sm:w-auto py-4" />
               <Link
                 to="/auditoria-perfil-google"
                 className="w-full sm:w-auto inline-flex items-center justify-center font-bold text-sm text-muted hover:text-text px-6 py-4 rounded-full border border-line hover:border-line-strong transition-all"

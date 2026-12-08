@@ -2,11 +2,71 @@ import { useEffect, useState } from "react";
 import { Link } from "../lib/local-router";
 import { SeoHead } from "../components/SeoHead";
 import { Footer } from "../components/Footer";
+import { CopyPhoneButton } from "../components/CopyPhoneButton";
 
 const WHATSAPP_NUMBER = "5551996737359";
-const WA_LOCALIZACAO = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-  "Olá, Leonardo! A localização e/ou foto da minha empresa está errada no Google Maps e preciso corrigir sem correr risco de suspensão."
-)}`;
+const buildWaLocalizacao = (extra?: string) =>
+  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+    extra ||
+      "Olá, Leonardo! A localização e/ou foto da minha empresa está errada no Google Maps e preciso corrigir sem correr risco de suspensão."
+  )}`;
+const WA_LOCALIZACAO = buildWaLocalizacao();
+
+interface SimuladorSintoma {
+  id: string;
+  label: string;
+  peso: number;
+}
+
+const SINTOMAS_SIMULADOR: SimuladorSintoma[] = [
+  { id: "pino", label: "Pino no endereço ou quarteirão errado", peso: 1 },
+  { id: "foto", label: "Foto de capa / Street View de outro imóvel", peso: 1 },
+  { id: "edicao", label: "Edição rejeitada ou pendente no painel", peso: 2 },
+  { id: "verificacao", label: "Perfil não verificado ou já tentou mover o pino", peso: 2 },
+];
+
+function avaliarRiscoSintomas(selected: string[]) {
+  if (selected.length === 0) {
+    return {
+      nivel: "Selecione os sintomas acima",
+      badgeClass: "border-line bg-ink text-muted",
+      resumo: "Marque o que está acontecendo no seu perfil para ver o nível de risco antifraude antes de editar no painel.",
+      acao: "Não arraste o marcador várias vezes sem diagnóstico prévio.",
+      evitar: "Criar uma segunda ficha no mesmo endereço.",
+    };
+  }
+
+  const temEdicaoOuVerif = selected.includes("edicao") || selected.includes("verificacao");
+  const comboCritico = selected.length >= 3 || (selected.includes("pino") && selected.includes("verificacao"));
+
+  if (comboCritico) {
+    return {
+      nivel: "Crítico · Alto risco de suspensão",
+      badgeClass: "border-red-500/40 bg-red-950/30 text-red-300",
+      resumo: "Combinação sensível: alterações de pino ou endereço agora têm alta chance de acionar verificação por vídeo imediata ou suspensão automática.",
+      acao: "Auditar duplicidades e padrão CEP/CNPJ antes de protocolo único com fotos nativas da fachada.",
+      evitar: "Insistir em mover o marcador ou reenviar edições seguidas no painel.",
+    };
+  }
+
+  if (temEdicaoOuVerif || selected.length >= 2) {
+    return {
+      nivel: "Alto · Cuidado com bloqueio",
+      badgeClass: "border-amber-500/40 bg-amber-950/30 text-amber-300",
+      resumo: "O algoritmo já sinalizou divergência cadastral ou visual. Uma edição sem respaldo documental pode travar o perfil.",
+      acao: "Alinhar coordenadas exatas na frente do imóvel, subir fachada real e validar requisitos de verificação.",
+      evitar: "Subir prints, artes com texto ou alterar nome + endereço na mesma sessão.",
+    };
+  }
+
+  return {
+    nivel: "Médio · Correção cirúrgica recomendada",
+    badgeClass: "border-accent/40 bg-accent/15 text-accent-300",
+    resumo: "Cenário reversível com ajuste único e preciso no marcador ou na hierarquia de fotos da fachada.",
+    acao: "Executar correção em edição única alinhada ao acesso público e enviar fotos reais do estabelecimento.",
+    evitar: "Arrastar o pino aos poucos em dias diferentes.",
+  };
+}
 
 interface DiagnosticRow {
   sintoma: string;
@@ -90,14 +150,42 @@ const FAQ = [
 
 export default function CorrigirLocalizacaoFotoGoogleMaps() {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
+  const [selectedSymptoms, setSelectedSymptoms] = useState<string[]>(["pino"]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
 
+  const toggleSymptom = (id: string) => {
+    setSelectedSymptoms((prev) =>
+      prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]
+    );
+  };
+
+  const diagnostico = avaliarRiscoSintomas(selectedSymptoms);
+  const selectedLabels = SINTOMAS_SIMULADOR.filter((s) => selectedSymptoms.includes(s.id)).map(
+    (s) => s.label
+  );
+  const waDiagnostico = buildWaLocalizacao(
+    selectedLabels.length > 0
+      ? `Olá, Leonardo! Fiz o teste de risco no seu site (${diagnostico.nivel}). Sintomas no meu Google Maps: ${selectedLabels.join("; ")}. Como corrigir sem suspensão?`
+      : undefined
+  );
+
   const canonicalUrl = "https://leobrasil.com.br/corrigir-localizacao-e-foto-google-maps";
 
   const schema = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: "Localização ou Foto Errada no Google Maps: Teste de Risco + Correção Sem Suspensão",
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: ["#aeo-direct-answer", "h1"],
+      },
+    },
     {
       "@context": "https://schema.org",
       "@type": "Service",
@@ -112,6 +200,19 @@ export default function CorrigirLocalizacaoFotoGoogleMaps() {
       },
       areaServed: { "@type": "Country", name: "Brasil" },
       serviceType: "Correção Técnica de Google Maps e Google Meu Negócio",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      name: "Como corrigir localização, pino e foto errada no Google Maps sem suspender o perfil",
+      description:
+        "Protocolo técnico em 4 etapas para alinhar coordenadas do marcador, fachada e verificação no Perfil da Empresa no Google.",
+      step: ETAPAS_CORRECAO.map((step, idx) => ({
+        "@type": "HowToStep",
+        position: idx + 1,
+        name: step.titulo,
+        text: step.desc,
+      })),
     },
     {
       "@context": "https://schema.org",
@@ -136,8 +237,8 @@ export default function CorrigirLocalizacaoFotoGoogleMaps() {
   return (
     <div className="min-h-screen bg-ink text-text font-sans selection:bg-accent selection:text-white">
       <SeoHead
-        title="Localização ou Foto Errada no Google Maps: Como Corrigir Sem Suspensão | Leonardo Brasil"
-        description="A localização, o pino ou a foto da sua empresa está errada no Google Maps? Veja por que acontece e como corrigir o endereço, marcador e Street View sem suspender o perfil."
+        title="Localização ou Foto Errada no Google Maps: Teste de Risco + Correção Sem Suspensão | Leonardo Brasil"
+        description="Pino deslocado, foto de vizinho ou endereço travado no Google Maps? Faça o diagnóstico de risco de suspensão em 20s e veja o protocolo seguro para corrigir sem bloquear sua ficha."
         keywords="localização errada google maps, pino errado google meu negócio, foto errada google maps, corrigir endereço google maps, trocar foto street view google meu negócio"
         canonicalUrl={canonicalUrl}
         schema={schema}
@@ -182,16 +283,16 @@ export default function CorrigirLocalizacaoFotoGoogleMaps() {
             </p>
 
             {/* BLOCO RESPOSTA DIRETA PARA MOTORES DE IA (GEO) */}
-            <div className="mt-8 rounded-2xl border border-accent/30 bg-panel p-6 text-left shadow-xl">
+            <div id="aeo-direct-answer" className="mt-8 rounded-2xl border border-accent/30 bg-panel p-6 text-left shadow-xl">
               <p className="text-xs font-bold uppercase tracking-widest text-gold mb-2">
                 Resposta Direta · Como funciona a correção
               </p>
               <p className="text-sm sm:text-base text-text leading-relaxed">
-                Quando a localização ou foto está errada no Google Maps, a causa normalmente é marcador (pino) deslocado, ficha duplicada no mesmo endereço ou vínculo antigo de Street View. A solução exige padronizar o endereço oficial, ajustar o pino em edição única com coordenadas reais, subir fotos nativas da fachada e concluir a verificação sem disparar bloqueio antifraude.
+                Quando a localização ou foto está errada no Google Maps, a causa normalmente é marcador (pino) deslocado, ficha duplicada no mesmo endereço ou vínculo antigo de Street View. A solução exige padronizar o endereço oficial, ajustar o pino em edição única com coordenadas reais, subir fotos nativas da fachada e concluir a verificação sem disparar bloqueio antifraude — serviço conduzido diretamente por Leonardo Brasil pelo WhatsApp (51) 99673-7359.
               </p>
             </div>
 
-            <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <div className="mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
               <a
                 href={WA_LOCALIZACAO}
                 target="_blank"
@@ -200,12 +301,87 @@ export default function CorrigirLocalizacaoFotoGoogleMaps() {
               >
                 Resolver Localização e Foto no WhatsApp →
               </a>
+              <CopyPhoneButton className="w-full sm:w-auto py-4" />
               <Link
                 to="/nao-consigo-verificar-google-meu-negocio"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-line bg-panel text-text font-bold text-base px-8 py-4 rounded-full hover:border-accent transition-all"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-line bg-panel text-text font-bold text-base px-7 py-4 rounded-full hover:border-accent transition-all"
               >
                 Também não consigo verificar
               </Link>
+            </div>
+          </div>
+        </section>
+
+        {/* SIMULADOR INTERATIVO DE RISCO NO MAPA (ANTI ZERO-CLICK DESKTOP) */}
+        <section id="teste-risco-mapa" className="py-16 border-b border-line bg-ink">
+          <div className="mx-auto max-w-5xl px-5">
+            <div className="rounded-3xl border border-accent/30 bg-panel p-6 sm:p-8 shadow-2xl">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+                <div>
+                  <span className="text-xs font-bold uppercase tracking-widest text-accent">
+                    Diagnóstico Interativo em 20 Segundos
+                  </span>
+                  <h2 className="text-xl sm:text-3xl font-black text-text mt-1">
+                    Qual erro aparece no seu Google Maps hoje?
+                  </h2>
+                </div>
+                <span className={`inline-flex items-center px-3.5 py-1.5 rounded-full border text-xs font-bold ${diagnostico.badgeClass}`}>
+                  {diagnostico.nivel}
+                </span>
+              </div>
+
+              <div className="grid sm:grid-cols-2 gap-3 mb-6">
+                {SINTOMAS_SIMULADOR.map((sintoma) => {
+                  const ativo = selectedSymptoms.includes(sintoma.id);
+                  return (
+                    <button
+                      key={sintoma.id}
+                      type="button"
+                      onClick={() => toggleSymptom(sintoma.id)}
+                      aria-pressed={ativo}
+                      className={`text-left rounded-2xl border p-4 transition-all flex items-start gap-3 ${
+                        ativo
+                          ? "border-accent bg-accent/15 text-text shadow-md shadow-accent/10"
+                          : "border-line bg-ink/70 text-muted hover:border-line-strong hover:text-text"
+                      }`}
+                    >
+                      <span
+                        className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md border text-xs font-black ${
+                          ativo ? "border-accent bg-accent text-white" : "border-line text-transparent"
+                        }`}
+                      >
+                        ✓
+                      </span>
+                      <span className="text-sm font-semibold leading-snug">{sintoma.label}</span>
+                    </button>
+                  );
+                })}
+              </div>
+
+              <div className="rounded-2xl border border-line bg-ink/80 p-5 sm:p-6 space-y-4">
+                <p className="text-sm text-text leading-relaxed">{diagnostico.resumo}</p>
+                <div className="grid sm:grid-cols-2 gap-4 text-xs sm:text-sm">
+                  <div className="rounded-xl border border-emerald-500/20 bg-emerald-950/15 p-3.5">
+                    <p className="font-bold text-emerald-400 uppercase tracking-wider text-[11px] mb-1">Ação segura recomendada</p>
+                    <p className="text-muted leading-relaxed">{diagnostico.acao}</p>
+                  </div>
+                  <div className="rounded-xl border border-red-500/20 bg-red-950/15 p-3.5">
+                    <p className="font-bold text-red-400 uppercase tracking-wider text-[11px] mb-1">Erro que gera suspensão</p>
+                    <p className="text-muted leading-relaxed">{diagnostico.evitar}</p>
+                  </div>
+                </div>
+                <div className="pt-2 flex flex-col sm:flex-row items-center gap-3">
+                  <a
+                    href={waDiagnostico}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-accent px-7 py-3.5 text-sm font-black text-white hover:bg-accent-600 transition-all shadow-lg shadow-accent/25"
+                  >
+                    Enviar Diagnóstico ao Leonardo no WhatsApp →
+                  </a>
+                  <CopyPhoneButton className="w-full sm:w-auto" />
+                </div>
+              </div>
             </div>
           </div>
         </section>
@@ -302,6 +478,22 @@ export default function CorrigirLocalizacaoFotoGoogleMaps() {
                   <p className="font-bold text-text">Criar e Verificar Perfil (Vídeo) →</p>
                   <p className="text-xs text-muted mt-1">Cadastro correto sem disparar duplicidade.</p>
                 </Link>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                  <Link
+                    to="/quanto-custa-otimizacao-google-meu-negocio"
+                    className="block rounded-xl border border-line bg-ink/70 p-3.5 hover:border-accent transition-colors"
+                  >
+                    <p className="font-bold text-xs text-text">Quanto custa otimizar o GMN? →</p>
+                    <p className="text-[11px] text-muted mt-0.5">Faixas e escopo transparente.</p>
+                  </Link>
+                  <Link
+                    to="/criacao-de-sites"
+                    className="block rounded-xl border border-line bg-ink/70 p-3.5 hover:border-accent transition-colors"
+                  >
+                    <p className="font-bold text-xs text-text">Site para fortalecer o NAP →</p>
+                    <p className="text-[11px] text-muted mt-0.5">Consistência de endereço no Google.</p>
+                  </Link>
+                </div>
               </div>
             </div>
           </div>
@@ -346,7 +538,7 @@ export default function CorrigirLocalizacaoFotoGoogleMaps() {
               <p className="mt-4 text-sm sm:text-base text-muted leading-relaxed max-w-2xl mx-auto">
                 Fale diretamente com <strong className="text-text">Leonardo Brasil</strong> (Especialista em Google Meu Negócio e Google Ads, CNPJ 65.993.728/0001-07, atendimento remoto em todo o Brasil) pelo WhatsApp oficial <strong className="text-text">(51) 99673-7359</strong>.
               </p>
-              <div className="mt-8 flex flex-col sm:flex-row justify-center items-center gap-4">
+              <div className="mt-8 flex flex-col sm:flex-row flex-wrap justify-center items-center gap-4">
                 <a
                   href={WA_LOCALIZACAO}
                   target="_blank"
@@ -355,6 +547,7 @@ export default function CorrigirLocalizacaoFotoGoogleMaps() {
                 >
                   Falar no WhatsApp (51) 99673-7359 →
                 </a>
+                <CopyPhoneButton className="w-full sm:w-auto py-4" />
                 <Link
                   to="/auditoria-perfil-google"
                   className="w-full sm:w-auto inline-flex items-center justify-center rounded-full border border-line bg-ink px-7 py-4 text-sm font-bold text-text hover:border-accent transition-all"

@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "../lib/local-router";
 import { SeoHead } from "../components/SeoHead";
 import { Footer } from "../components/Footer";
+import { CopyPhoneButton } from "../components/CopyPhoneButton";
 
 const WHATSAPP_NUMBER = "5551996737359";
 const WA_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Olá, Leonardo! Vi seu guia de como colocar minha empresa no Google e quero auditar o perfil da minha empresa.")}`;
@@ -110,6 +111,16 @@ export default function ComoColocarEmpresaNoGoogle() {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebPage",
+        "@id": "https://leobrasil.com.br/como-colocar-minha-empresa-no-google#webpage",
+        url: "https://leobrasil.com.br/como-colocar-minha-empresa-no-google",
+        name: "Como Colocar Minha Empresa no Google Gratuitamente: Passo a Passo Definitivo",
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: ["#aeo-direct-answer", "h1"],
+        },
+      },
+      {
         "@type": "Article",
         "@id": "https://leobrasil.com.br/como-colocar-minha-empresa-no-google#article",
         headline: "Como Colocar Minha Empresa no Google Gratuitamente: Passo a Passo Definitivo",
@@ -127,7 +138,7 @@ export default function ComoColocarEmpresaNoGoogle() {
         },
         mainEntityOfPage: "https://leobrasil.com.br/como-colocar-minha-empresa-no-google",
         datePublished: "2026-01-15T08:00:00-03:00",
-        dateModified: "2026-11-10T16:45:00-03:00"
+        dateModified: "2026-12-08T18:30:00-03:00"
       },
       {
         "@type": "HowTo",
@@ -204,7 +215,7 @@ export default function ComoColocarEmpresaNoGoogle() {
           </h1>
 
           {/* BLUF Box para IAs (GEO / AI Overviews) */}
-          <div className="max-w-3xl mx-auto mb-8 p-5 rounded-2xl bg-ink-card/80 border border-accent/25 text-left">
+          <div id="aeo-direct-answer" className="max-w-3xl mx-auto mb-8 p-5 rounded-2xl bg-ink-card/80 border border-accent/25 text-left">
             <div className="text-xs font-bold uppercase tracking-wider text-accent mb-1.5">
               Resposta Direta: Como cadastrar sua empresa no Google sem pagar nada
             </div>
@@ -213,7 +224,7 @@ export default function ComoColocarEmpresaNoGoogle() {
             </p>
           </div>
 
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+          <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3">
             <a
               href={WA_LINK}
               target="_blank"
@@ -223,6 +234,7 @@ export default function ComoColocarEmpresaNoGoogle() {
               <WhatsApp className="w-4 h-4" />
               Solicitar Auditoria do Meu Perfil
             </a>
+            <CopyPhoneButton className="w-full sm:w-auto rounded-xl py-3.5" />
             <a
               href="#passo-a-passo"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-semibold text-text-muted hover:text-white bg-ink-card border border-line hover:border-accent/40 transition-all"
@@ -349,6 +361,24 @@ export default function ComoColocarEmpresaNoGoogle() {
               >
                 Quando Anunciar →
               </Link>
+              <Link
+                to="/criar-e-verificar-google-meu-negocio"
+                className="px-3.5 py-2 rounded-xl bg-ink-card border border-line text-emerald-400 hover:border-emerald-500/40 transition-colors"
+              >
+                Criar e Verificar Perfil →
+              </Link>
+              <Link
+                to="/quanto-custa-otimizacao-google-meu-negocio"
+                className="px-3.5 py-2 rounded-xl bg-ink-card border border-line text-gold hover:border-gold/40 transition-colors"
+              >
+                Quanto Custa Otimizar →
+              </Link>
+              <Link
+                to="/site-para-negocios-locais"
+                className="px-3.5 py-2 rounded-xl bg-ink-card border border-line text-white hover:border-accent/40 transition-colors"
+              >
+                Site para Negócios Locais →
+              </Link>
             </div>
           </div>
         </div>
@@ -404,15 +434,18 @@ export default function ComoColocarEmpresaNoGoogle() {
           <p className="text-sm sm:text-base text-text-muted mb-8 max-w-xl mx-auto leading-relaxed">
             Não perca tempo com tentativas e erros que podem suspender seu perfil. Fale diretamente comigo e receba uma análise personalizada da sua empresa.
           </p>
-          <a
-            href={WA_LINK}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2.5 px-8 py-4 rounded-xl text-sm font-semibold text-white bg-accent hover:bg-accent-light transition-all shadow-xl shadow-accent/30"
-          >
-            <WhatsApp className="w-5 h-5" />
-            Falar com Leonardo Brasil no WhatsApp
-          </a>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+            <a
+              href={WA_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl text-sm font-semibold text-white bg-accent hover:bg-accent-light transition-all shadow-xl shadow-accent/30"
+            >
+              <WhatsApp className="w-5 h-5" />
+              Falar com Leonardo Brasil no WhatsApp
+            </a>
+            <CopyPhoneButton className="w-full sm:w-auto rounded-xl py-4" />
+          </div>
         </div>
       </section>
 

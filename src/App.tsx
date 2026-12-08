@@ -3,6 +3,7 @@ import { ClipboardCheck, Info, MapPin, Phone, Search, Star } from "lucide-react"
 import { Link } from "./lib/local-router";
 import { SeoHead } from "./components/SeoHead";
 import { Footer } from "./components/Footer";
+import { CopyPhoneButton } from "./components/CopyPhoneButton";
 import locationsData from "./data/seoLocations.json";
 import { LOCATIONS } from "./data/locations";
 
@@ -69,6 +70,18 @@ export default function App() {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
 
+  const webPageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://leobrasil.com.br/#webpage",
+    url: "https://leobrasil.com.br",
+    name: "Leonardo Brasil — Google Meu Negócio, Criação de Sites e Gestão de Google Ads",
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["#aeo-direct-answer", "h1"],
+    },
+  };
+
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -90,11 +103,11 @@ export default function App() {
   return (
     <div className="min-h-screen bg-ink text-text overflow-x-hidden selection:bg-accent selection:text-white">
       <SeoHead
-        title="Leonardo Brasil — Especialista em Google Meu Negócio e Google Ads"
-        description="Leonardo Brasil: consultoria e gestão de Google Meu Negócio e Google Ads para empresas e negócios locais. Posicionamento no Google Maps e anúncios de alta conversão no WhatsApp."
-        keywords="Leonardo Brasil, Google Meu Negócio, Google Ads, especialista Google Meu Negócio, gestor Google Ads, consultor Google Ads, anúncios no Google Maps, SEO Local"
+        title="Leonardo Brasil — Google Meu Negócio, Criação de Sites e Google Ads"
+        description="Leonardo Brasil: especialista em estrutura de vendas local no Brasil. Otimização de Google Meu Negócio (Maps), criação de sites e landing pages de alta conversão e gestão de Google Ads focada em WhatsApp."
+        keywords="Leonardo Brasil, Google Meu Negócio, Google Ads, criação de sites, criação de landing page, site para negócios locais, especialista Google Meu Negócio, gestor Google Ads, consultor Google Ads, anúncios no Google Maps, SEO Local"
         canonicalUrl="https://leobrasil.com.br"
-        schema={faqSchema}
+        schema={[webPageSchema, faqSchema]}
       />
 
       {/* HEADER */}
@@ -175,7 +188,7 @@ export default function App() {
               <p className="mt-6 text-lg text-muted leading-relaxed max-w-xl">
                 Sou <strong className="text-text">Leonardo Brasil</strong>, especialista em <strong className="text-text">SEO Local</strong> e <strong className="text-text">Google Meu Negócio</strong>. Otimizo seu Perfil da Empresa no Google para transformar buscas locais em <strong className="text-text">ligações</strong>, <strong className="text-text">pedidos de rota</strong> e <strong className="text-text">mensagens no WhatsApp</strong>, sem você precisar torrar dinheiro com anúncios pagos todos os dias.
               </p>
-              <div className="mt-8 flex flex-col sm:flex-row gap-4">
+              <div className="mt-8 flex flex-col sm:flex-row flex-wrap gap-3">
                 <a href={WA_DIAG} target="_blank" rel="noreferrer" className="inline-flex justify-center items-center gap-2 rounded-full bg-accent px-7 py-4 text-base font-bold text-white hover:bg-accent-600 transition-all active:scale-95 shadow-[0_0_40px_rgba(59,130,246,0.35)]">
                   <WhatsApp className="w-5 h-5" /> Diagnóstico no WhatsApp
                 </a>
@@ -183,7 +196,10 @@ export default function App() {
                   Fazer Raio-X Online (Grátis) →
                 </Link>
               </div>
-              <p className="mt-6 text-xs text-muted">Consultoria técnica individualizada · Atendimento direto comigo.</p>
+              <div className="mt-4 flex flex-wrap items-center gap-3">
+                <CopyPhoneButton />
+                <span className="text-xs text-muted">Consultoria técnica individualizada · Atendimento direto comigo.</span>
+              </div>
             </div>
 
             {/* Foto e Card de Autoridade */}
@@ -244,6 +260,33 @@ export default function App() {
             <div>
               <p className="text-3xl font-black text-accent-300">5 Estrelas</p>
               <p className="text-xs text-muted mt-1">Método ativo de coleta de avaliações</p>
+            </div>
+          </div>
+        </section>
+
+        {/* RESPOSTA DIRETA AEO · 3 SERVIÇOS INTEGRADOS */}
+        <section className="border-b border-line bg-ink py-8">
+          <div className="mx-auto max-w-6xl px-5">
+            <div id="aeo-direct-answer" className="rounded-2xl border border-accent/30 bg-panel p-6 sm:p-7 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+              <div className="max-w-3xl">
+                <p className="text-xs font-bold uppercase tracking-widest text-gold mb-1.5">
+                  Resposta Direta · Estrutura de Vendas para Negócios Locais
+                </p>
+                <p className="text-sm sm:text-base text-text leading-relaxed">
+                  <strong>Leonardo Brasil</strong> atua remotamente em todo o Brasil implementando os três pilares de aquisição para empresas locais, médicos, dentistas, psicólogos e advogados: <strong>otimização e recuperação de Google Meu Negócio (Maps)</strong>, <strong>criação de sites e landing pages de alta conversão</strong> e <strong>gestão de Google Ads local</strong> focada em WhatsApp pelo número direto <strong>(51) 99673-7359</strong>.
+                </p>
+              </div>
+              <div className="flex flex-wrap lg:flex-col gap-2 shrink-0 text-xs font-bold">
+                <Link to="/google-meu-negocio" className="rounded-full border border-accent/40 bg-accent/10 px-4 py-2 text-accent-300 hover:bg-accent/20 transition-colors text-center">
+                  Google Meu Negócio →
+                </Link>
+                <Link to="/criacao-de-sites" className="rounded-full border border-emerald-500/40 bg-emerald-500/10 px-4 py-2 text-emerald-400 hover:bg-emerald-500/20 transition-colors text-center">
+                  Criação de Sites →
+                </Link>
+                <Link to="/google-ads" className="rounded-full border border-gold/40 bg-gold/10 px-4 py-2 text-gold hover:bg-gold/20 transition-colors text-center">
+                  Gestão de Google Ads →
+                </Link>
+              </div>
             </div>
           </div>
         </section>

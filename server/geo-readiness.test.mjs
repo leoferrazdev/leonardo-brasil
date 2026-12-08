@@ -121,3 +121,37 @@ test('P2 AEO pricing guides and GMN troubleshooting cluster are wired with HowTo
   assert.ok(troubleshootingPage.includes('SpeakableSpecification'), 'GmnTroubleshootingLanding must include SpeakableSpecification');
   assert.ok(troubleshootingPage.includes('Resposta Direta'), 'GmnTroubleshootingLanding must include Resposta Direta');
 });
+
+test('P3 AI Overview CTR & conversion upgrades are present on top AI-cited templates', () => {
+  const copyButton = readRepoFile('src/components/CopyPhoneButton.tsx');
+  const corrigirMaps = readRepoFile('src/pages/CorrigirLocalizacaoFotoGoogleMaps.tsx');
+  const criarVerificar = readRepoFile('src/pages/CriarVerificarGoogleMeuNegocio.tsx');
+  const comoColocar = readRepoFile('src/pages/ComoColocarEmpresaNoGoogle.tsx');
+  const blogPost = readRepoFile('src/pages/BlogPost.tsx');
+  const localLanding = readRepoFile('src/pages/GoogleMeuNegocioLocalLanding.tsx');
+  const home = readRepoFile('src/App.tsx');
+
+  assert.ok(copyButton.includes('(51) 99673-7359'), 'CopyPhoneButton must show (51) 99673-7359');
+
+  for (const [label, content] of [
+    ['CorrigirLocalizacaoFotoGoogleMaps.tsx', corrigirMaps],
+    ['CriarVerificarGoogleMeuNegocio.tsx', criarVerificar],
+    ['ComoColocarEmpresaNoGoogle.tsx', comoColocar],
+    ['BlogPost.tsx', blogPost],
+    ['GoogleMeuNegocioLocalLanding.tsx', localLanding],
+    ['App.tsx', home],
+  ]) {
+    assert.ok(content.includes('SpeakableSpecification'), `${label} must include SpeakableSpecification`);
+    assert.ok(content.includes('aeo-direct-answer'), `${label} must include #aeo-direct-answer`);
+  }
+
+  assert.ok(corrigirMaps.includes('"@type": "HowTo"'), 'CorrigirLocalizacaoFotoGoogleMaps must include HowTo schema');
+  assert.ok(corrigirMaps.includes('CopyPhoneButton'), 'CorrigirLocalizacaoFotoGoogleMaps must use CopyPhoneButton');
+  assert.ok(criarVerificar.includes('"@type": "HowTo"'), 'CriarVerificarGoogleMeuNegocio must include HowTo schema');
+  assert.ok(blogPost.includes('BreadcrumbList'), 'BlogPost must include BreadcrumbList schema');
+  assert.ok(blogPost.includes('/criacao-de-landing-page'), 'BlogPost must route LP posts to /criacao-de-landing-page');
+  assert.ok(blogPost.includes('/auditoria-google-ads'), 'BlogPost must route Ads posts to /auditoria-google-ads');
+  assert.ok(blogPost.includes('/auditoria-perfil-google'), 'BlogPost must route GMN posts to /auditoria-perfil-google');
+  assert.ok(localLanding.includes('/site-para-negocios-locais'), 'GoogleMeuNegocioLocalLanding must cross-sell /site-para-negocios-locais');
+  assert.ok(localLanding.includes('/gestor-google-ads'), 'GoogleMeuNegocioLocalLanding must cross-sell /gestor-google-ads');
+});

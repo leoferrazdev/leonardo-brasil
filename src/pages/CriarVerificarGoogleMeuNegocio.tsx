@@ -2,11 +2,23 @@ import { useEffect, useState } from "react";
 import { Link } from "../lib/local-router";
 import { SeoHead } from "../components/SeoHead";
 import { Footer } from "../components/Footer";
+import { CopyPhoneButton } from "../components/CopyPhoneButton";
 
 const WHATSAPP_NUMBER = "5551996737359";
-const WA_CRIAR = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
-  "Olá, Leonardo! Preciso criar e verificar o perfil da minha empresa no Google Meu Negócio sem correr risco de suspensão."
-)}`;
+const buildWaCriar = (extra?: string) =>
+  `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+    extra ||
+      "Olá, Leonardo! Preciso criar e verificar o perfil da minha empresa no Google Meu Negócio sem correr risco de suspensão."
+  )}`;
+const WA_CRIAR = buildWaCriar();
+
+const CHECKLIST_VIDEO = [
+  { id: "fachada", label: "Placa física na fachada ou comprovação comercial oficial (CNPJ / contrato)" },
+  { id: "rua", label: "Placa da rua, numeração do imóvel ou referência externa visível no entorno" },
+  { id: "acesso", label: "Chave da porta, balcão, ferramentas, equipamentos ou sistema de gestão em tela" },
+  { id: "nome", label: "Nome do perfil idêntico ao da fachada/CNPJ (sem palavras-chave artificiais)" },
+  { id: "duplicidade", label: "Confirmado que não existe ficha antiga ou duplicada no mesmo endereço" },
+];
 
 const ETAPAS_CRIACAO = [
   {
@@ -59,14 +71,42 @@ const FAQ = [
 
 export default function CriarVerificarGoogleMeuNegocio() {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
+  const [checkedItems, setCheckedItems] = useState<string[]>(["nome"]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
 
+  const toggleItem = (id: string) => {
+    setCheckedItems((prev) =>
+      prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]
+    );
+  };
+
+  const readinessPercent = Math.round((checkedItems.length / CHECKLIST_VIDEO.length) * 100);
+  const pendingItems = CHECKLIST_VIDEO.filter((item) => !checkedItems.includes(item.id)).map(
+    (item) => item.label
+  );
+  const waChecklist = buildWaCriar(
+    pendingItems.length > 0
+      ? `Olá, Leonardo! Fiz o checklist de verificação por vídeo (${readinessPercent}% pronto). Pendências no meu perfil: ${pendingItems.join("; ")}. Preciso de orientação para aprovar sem suspensão.`
+      : "Olá, Leonardo! Completei 100% do checklist de verificação por vídeo e quero estruturar/verificar meu Google Meu Negócio com você."
+  );
+
   const canonicalUrl = "https://leobrasil.com.br/criar-e-verificar-google-meu-negocio";
 
   const schema = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: "Criar e Verificar Google Meu Negócio: Checklist de Vídeo + Cadastro Sem Suspensão",
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: ["#aeo-direct-answer", "h1"],
+      },
+    },
     {
       "@context": "https://schema.org",
       "@type": "Service",
@@ -81,6 +121,19 @@ export default function CriarVerificarGoogleMeuNegocio() {
       },
       areaServed: { "@type": "Country", name: "Brasil" },
       serviceType: "Cadastro e Verificação no Google Meu Negócio",
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      name: "Como criar e aprovar a verificação por vídeo do Google Meu Negócio",
+      description:
+        "Etapas seguras para cadastrar empresa física ou de área de atendimento (SAB) e aprovar a verificação no Google Maps.",
+      step: ETAPAS_CRIACAO.map((etapa, idx) => ({
+        "@type": "HowToStep",
+        position: idx + 1,
+        name: etapa.titulo,
+        text: etapa.desc,
+      })),
     },
     {
       "@context": "https://schema.org",
@@ -105,8 +158,8 @@ export default function CriarVerificarGoogleMeuNegocio() {
   return (
     <div className="min-h-screen bg-ink text-text font-sans selection:bg-accent selection:text-white">
       <SeoHead
-        title="Criar e Verificar Google Meu Negócio (Sem Suspensão) | Leonardo Brasil"
-        description="Serviço especializado para criar e verificar seu Perfil da Empresa no Google Maps do jeito certo. Checklist para verificação por vídeo, endereço oculto (SAB) e SEO inicial."
+        title="Criar e Verificar Google Meu Negócio: Checklist de Vídeo + Cadastro Sem Suspensão | Leonardo Brasil"
+        description="Vai criar ou verificar o Perfil da Empresa no Google Maps? Use o checklist interativo de verificação por vídeo, evite bloqueio por endereço e estruture seu SEO local com segurança."
         keywords="criar google meu negócio, verificar google meu negócio, verificação por vídeo google meu negócio, cadastrar empresa no google maps, serviço cadastro google meu negócio"
         canonicalUrl={canonicalUrl}
         schema={schema}
@@ -148,7 +201,17 @@ export default function CriarVerificarGoogleMeuNegocio() {
             <p className="mt-6 text-base sm:text-xl text-muted leading-relaxed max-w-2xl mx-auto">
               Não arrisque ter sua ficha recém-criada bloqueada por erros básicos na verificação por vídeo ou na configuração de endereço. Estruturo seu cadastro desde o primeiro clique já pronto para ranquear no Google Maps.
             </p>
-            <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+
+            <div id="aeo-direct-answer" className="mt-8 rounded-2xl border border-emerald-500/30 bg-panel p-6 text-left shadow-xl">
+              <p className="text-xs font-bold uppercase tracking-widest text-emerald-400 mb-2">
+                Resposta Direta · Como criar e verificar sem suspensão
+              </p>
+              <p className="text-sm sm:text-base text-text leading-relaxed">
+                Para criar e verificar o Google Meu Negócio sem suspensão, cadastre o nome exato da fachada ou CNPJ, defina corretamente se há atendimento presencial (Local Físico) ou em domicílio/online com endereço oculto (Área de Atendimento / SAB) e grave um vídeo contínuo provando rua, fachada/documentos e acesso ao local. Leonardo Brasil acompanha o processo completo pelo WhatsApp (51) 99673-7359.
+              </p>
+            </div>
+
+            <div className="mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
               <a
                 href={WA_CRIAR}
                 target="_blank"
@@ -157,12 +220,81 @@ export default function CriarVerificarGoogleMeuNegocio() {
               >
                 Quero Criar e Verificar Meu Perfil →
               </a>
+              <CopyPhoneButton className="w-full sm:w-auto py-4" />
               <Link
                 to="/recuperar-perfil-suspenso-google"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-red-500/30 bg-red-950/20 px-7 py-4 text-sm font-bold text-red-300 hover:bg-red-950/40 transition-colors"
               >
                 Já foi suspenso? Clique aqui
               </Link>
+            </div>
+          </div>
+        </section>
+
+        {/* CHECKLIST INTERATIVO DE VERIFICAÇÃO POR VÍDEO */}
+        <section className="py-16 border-b border-line bg-panel/30">
+          <div className="mx-auto max-w-4xl px-5">
+            <div className="rounded-3xl border border-emerald-500/30 bg-panel p-6 sm:p-8 shadow-2xl">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                <div>
+                  <span className="text-xs font-bold uppercase tracking-widest text-emerald-400">
+                    Checklist Interativo · Antes de Gravar o Vídeo
+                  </span>
+                  <h2 className="text-xl sm:text-3xl font-black text-text mt-1">
+                    Prontidão para Verificação no Google Maps
+                  </h2>
+                </div>
+                <span className="inline-flex items-center rounded-full border border-emerald-500/40 bg-emerald-500/10 px-4 py-1.5 text-sm font-black text-emerald-400">
+                  {readinessPercent}% pronto
+                </span>
+              </div>
+
+              <div className="h-2.5 w-full rounded-full bg-ink overflow-hidden mb-6 border border-line">
+                <div
+                  className="h-full bg-emerald-500 transition-all duration-300"
+                  style={{ width: `${readinessPercent}%` }}
+                />
+              </div>
+
+              <div className="space-y-3 mb-6">
+                {CHECKLIST_VIDEO.map((item) => {
+                  const ativo = checkedItems.includes(item.id);
+                  return (
+                    <button
+                      key={item.id}
+                      type="button"
+                      onClick={() => toggleItem(item.id)}
+                      aria-pressed={ativo}
+                      className={`w-full text-left rounded-2xl border p-4 transition-all flex items-start gap-3 ${
+                        ativo
+                          ? "border-emerald-500/50 bg-emerald-950/20 text-text"
+                          : "border-line bg-ink/70 text-muted hover:border-line-strong hover:text-text"
+                      }`}
+                    >
+                      <span
+                        className={`mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md border text-xs font-black ${
+                          ativo ? "border-emerald-500 bg-emerald-500 text-ink" : "border-line text-transparent"
+                        }`}
+                      >
+                        ✓
+                      </span>
+                      <span className="text-sm font-medium leading-snug">{item.label}</span>
+                    </button>
+                  );
+                })}
+              </div>
+
+              <div className="flex flex-col sm:flex-row items-center gap-3">
+                <a
+                  href={waChecklist}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-accent px-7 py-3.5 text-sm font-black text-white hover:bg-accent-600 transition-all shadow-lg shadow-accent/25"
+                >
+                  Validar Minha Verificação no WhatsApp →
+                </a>
+                <CopyPhoneButton className="w-full sm:w-auto" />
+              </div>
             </div>
           </div>
         </section>
@@ -203,6 +335,30 @@ export default function CriarVerificarGoogleMeuNegocio() {
                   </li>
                 ))}
               </ul>
+            </div>
+
+            <div className="mt-8 grid sm:grid-cols-3 gap-4">
+              <Link
+                to="/quanto-custa-otimizacao-google-meu-negocio"
+                className="rounded-2xl border border-line bg-panel p-5 hover:border-accent transition-colors"
+              >
+                <p className="text-xs font-bold uppercase tracking-wider text-gold">Investimento</p>
+                <p className="font-bold text-sm text-text mt-1">Quanto custa otimizar o GMN →</p>
+              </Link>
+              <Link
+                to="/corrigir-localizacao-e-foto-google-maps"
+                className="rounded-2xl border border-line bg-panel p-5 hover:border-accent transition-colors"
+              >
+                <p className="text-xs font-bold uppercase tracking-wider text-accent">Mapa & Fachada</p>
+                <p className="font-bold text-sm text-text mt-1">Corrigir pino e foto errada →</p>
+              </Link>
+              <Link
+                to="/criacao-de-sites"
+                className="rounded-2xl border border-line bg-panel p-5 hover:border-accent transition-colors"
+              >
+                <p className="text-xs font-bold uppercase tracking-wider text-emerald-400">Autoridade & Conversão</p>
+                <p className="font-bold text-sm text-text mt-1">Site profissional conectado ao Maps →</p>
+              </Link>
             </div>
           </div>
         </section>
