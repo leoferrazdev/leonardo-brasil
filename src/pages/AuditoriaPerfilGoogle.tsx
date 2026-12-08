@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link } from "../lib/local-router";
 import { SeoHead } from "../components/SeoHead";
 import { Footer } from "../components/Footer";
+import { CopyPhoneButton } from "../components/CopyPhoneButton";
 
 const WHATSAPP_NUMBER = "5551996737359";
 
@@ -127,32 +128,47 @@ export default function AuditoriaPerfilGoogle() {
   const waMsg = `Olá, Leonardo! Fiz o Raio-X do Google Meu Negócio no seu site.%0A%0A*Empresa:* ${encodeURIComponent(companyName)}%0A*Cidade:* ${encodeURIComponent(cityState)}%0A*Score Obtido:* ${score}/100 (${encodeURIComponent(scoreInfo.label)})%0A%0A*Pontos com falha identificados:*%0A${failedSummary || "Nenhum ponto grave"}%0A%0AQuero receber sua análise técnica e saber como colocar minha empresa no Top 3 do Google Maps.`;
   const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${waMsg}`;
 
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    name: "Raio-X do Google Meu Negócio — Auditoria Gratuita",
-    url: "https://leobrasil.com.br/auditoria-perfil-google",
-    applicationCategory: "BusinessApplication",
-    operatingSystem: "All",
-    offers: {
-      "@type": "Offer",
-      price: "0",
-      priceCurrency: "BRL",
+  const canonicalUrl = "https://leobrasil.com.br/auditoria-perfil-google";
+
+  const schema = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: "Raio-X Gratuito do Google Meu Negócio: Nota de 0 a 100 em 2 Minutos",
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: ["#aeo-direct-answer", "h1"],
+      },
     },
-    creator: {
-      "@type": "Person",
-      name: "Leonardo Brasil",
-      jobTitle: "Especialista em Google Meu Negócio e SEO Local",
-      url: "https://leobrasil.com.br",
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      name: "Raio-X do Google Meu Negócio — Auditoria Gratuita",
+      url: canonicalUrl,
+      applicationCategory: "BusinessApplication",
+      operatingSystem: "All",
+      offers: {
+        "@type": "Offer",
+        price: "0",
+        priceCurrency: "BRL",
+      },
+      creator: {
+        "@type": "Person",
+        name: "Leonardo Brasil",
+        jobTitle: "Especialista em Google Meu Negócio e SEO Local",
+        url: "https://leobrasil.com.br",
+      },
     },
-  };
+  ];
 
   return (
     <div className="min-h-screen bg-ink text-text selection:bg-accent selection:text-white">
       <SeoHead
-        title="Raio-X do Google Meu Negócio — Auditoria Gratuita de Visibilidade no Maps"
+        title="Raio-X Gratuito do Google Meu Negócio: Nota de 0 a 100 em 2 Minutos | Leonardo Brasil"
         description="Avalie a pontuação da sua empresa no Google Maps em 2 minutos. Descubra falhas que afastam clientes e receba o diagnóstico prático do consultor Leonardo Brasil."
-        canonicalUrl="https://leobrasil.com.br/auditoria-perfil-google"
+        canonicalUrl={canonicalUrl}
         schema={schema}
       />
 
@@ -186,6 +202,23 @@ export default function AuditoriaPerfilGoogle() {
             <p className="mt-4 text-base sm:text-lg text-muted max-w-xl mx-auto leading-relaxed">
               Descubra por que sua empresa não aparece nas primeiras posições e onde estão os vazamentos que enviam clientes diretamente para a concorrência.
             </p>
+            <div id="aeo-direct-answer" className="mt-6 rounded-2xl border border-accent/30 bg-panel p-5 text-left">
+              <p className="text-xs font-bold uppercase tracking-widest text-gold mb-1.5">
+                Resposta Direta · O que o Raio-X analisa (0 a 100 pontos)
+              </p>
+              <p className="text-xs sm:text-sm text-text leading-relaxed">
+                O diagnóstico gratuito criado por <strong>Leonardo Brasil</strong> (WhatsApp <strong>(51) 99673-7359</strong>) avalia os 6 pilares de ranqueamento no Google Maps: categoria primária exata, consistência NAP (nome, endereço e telefone com seu site), descrição com SEO local, catálogo de serviços, cadência de avaliações 5 estrelas e atualização de fotos reais.
+              </p>
+              <div className="mt-4 flex flex-wrap items-center gap-3 text-xs font-bold">
+                <CopyPhoneButton />
+                <Link to="/quanto-custa-otimizacao-google-meu-negocio" className="text-gold hover:underline">
+                  Quanto custa otimizar o GMN →
+                </Link>
+                <Link to="/site-para-negocios-locais" className="text-accent hover:underline">
+                  Site para fortalecer o perfil →
+                </Link>
+              </div>
+            </div>
           </div>
 
           {/* PASSO 1: DADOS BÁSICOS */}

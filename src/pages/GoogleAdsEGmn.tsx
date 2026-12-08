@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "../lib/local-router";
 import { SeoHead } from "../components/SeoHead";
 import { Footer } from "../components/Footer";
+import { CopyPhoneButton } from "../components/CopyPhoneButton";
 
 const WHATSAPP_NUMBER = "5551996737359";
 const WA_HIBRIDO = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
@@ -78,6 +79,17 @@ export default function GoogleAdsEGmn() {
   const canonicalUrl = "https://leobrasil.com.br/google-ads-e-google-meu-negocio";
 
   const schema = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: "Google Ads + Google Meu Negócio: Domine o Topo Pago e o Google Maps",
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: ["#aeo-direct-answer", "h1"],
+      },
+    },
     {
       "@context": "https://schema.org",
       "@type": "Service",
@@ -159,7 +171,15 @@ export default function GoogleAdsEGmn() {
             <p className="mt-6 text-base sm:text-xl text-muted leading-relaxed max-w-2xl mx-auto">
               Não escolha entre resultado imediato e crescimento orgânico. Integrando campanhas de Google Ads com Extensão de Local ao seu Perfil da Empresa otimizado, você captura leads hoje enquanto derruba seu Custo por Lead mês após mês.
             </p>
-            <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <div id="aeo-direct-answer" className="mt-8 rounded-2xl border border-gold/30 bg-panel p-5 sm:p-6 text-left shadow-xl">
+              <p className="text-xs font-bold uppercase tracking-widest text-gold mb-1.5">
+                Resposta Direta · Estratégia Integrada Google Ads + Maps + Site
+              </p>
+              <p className="text-sm sm:text-base text-text leading-relaxed">
+                Unir <strong>Google Ads com Extensão de Local</strong>, <strong>Google Meu Negócio otimizado</strong> e uma <strong>Landing Page rápida</strong> permite ocupar dois espaços na primeira tela do Google (anúncio patrocinado + Top 3 do mapa), reduzindo o Custo por Lead no WhatsApp. Atendimento nacional conduzido por <strong>Leonardo Brasil</strong> pelo telefone <strong>(51) 99673-7359</strong>.
+              </p>
+            </div>
+            <div className="mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
               <a
                 href={WA_HIBRIDO}
                 target="_blank"
@@ -168,11 +188,18 @@ export default function GoogleAdsEGmn() {
               >
                 Montar Minha Estratégia Híbrida →
               </a>
+              <CopyPhoneButton className="w-full sm:w-auto py-4" />
               <Link
-                to="/anunciar-no-google"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-line-strong bg-panel px-7 py-4 text-sm font-bold text-text hover:border-accent transition-colors"
+                to="/criacao-de-site-e-google-ads"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-emerald-500/40 bg-emerald-500/10 px-6 py-4 text-sm font-bold text-emerald-400 hover:bg-emerald-500/20 transition-colors"
               >
-                Ler Guia Técnico de Custos
+                Incluir Site / Landing Page →
+              </Link>
+              <Link
+                to="/quanto-custa-gestao-google-ads-local"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-line-strong bg-panel px-6 py-4 text-sm font-bold text-text hover:border-accent transition-colors"
+              >
+                Quanto custa a gestão?
               </Link>
             </div>
           </div>

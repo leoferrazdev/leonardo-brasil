@@ -155,3 +155,34 @@ test('P3 AI Overview CTR & conversion upgrades are present on top AI-cited templ
   assert.ok(localLanding.includes('/site-para-negocios-locais'), 'GoogleMeuNegocioLocalLanding must cross-sell /site-para-negocios-locais');
   assert.ok(localLanding.includes('/gestor-google-ads'), 'GoogleMeuNegocioLocalLanding must cross-sell /gestor-google-ads');
 });
+
+test('P4 Google Ads silo, interactive audits, niche hubs and global Organization entity include AEO Speakable and Desktop conversion', () => {
+  const seoHead = readRepoFile('src/components/SeoHead.tsx');
+  assert.ok(seoHead.includes('Criação de Sites'), 'SeoHead must include Criação de Sites in defaultTitle/Organization');
+
+  const p4Files = [
+    'src/pages/GoogleAdsLanding.tsx',
+    'src/pages/GoogleAdsNicheHub.tsx',
+    'src/pages/GoogleAdsEGmn.tsx',
+    'src/pages/AuditoriaGoogleAds.tsx',
+    'src/pages/AuditoriaPerfilGoogle.tsx',
+    'src/pages/GoogleMeuNegocioNicheHub.tsx',
+    'src/pages/SegmentosLocaisGoogleMaps.tsx',
+  ];
+
+  for (const file of p4Files) {
+    const content = readRepoFile(file);
+    assert.ok(content.includes('SpeakableSpecification'), `${file} must include SpeakableSpecification`);
+    assert.ok(content.includes('aeo-direct-answer'), `${file} must include #aeo-direct-answer`);
+    assert.ok(content.includes('CopyPhoneButton'), `${file} must use CopyPhoneButton`);
+  }
+
+  for (const adsFile of ['src/pages/GoogleAdsLanding.tsx', 'src/pages/GoogleAdsNicheHub.tsx']) {
+    const content = readRepoFile(adsFile);
+    assert.ok(content.includes('/quanto-custa-gestao-google-ads-local'), `${adsFile} must link to /quanto-custa-gestao-google-ads-local`);
+    assert.ok(content.includes('/criacao-de-landing-page'), `${adsFile} must link to /criacao-de-landing-page`);
+  }
+
+  const gmnNicheHub = readRepoFile('src/pages/GoogleMeuNegocioNicheHub.tsx');
+  assert.ok(gmnNicheHub.includes('/criacao-de-sites'), 'GoogleMeuNegocioNicheHub must link to /criacao-de-sites');
+});

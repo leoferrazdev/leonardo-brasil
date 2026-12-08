@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "../lib/local-router";
 import { SeoHead } from "../components/SeoHead";
 import { Footer } from "../components/Footer";
+import { CopyPhoneButton } from "../components/CopyPhoneButton";
 import locationsData from "../data/seoLocations.json";
 import { getGoogleAdsNiche } from "../data/googleAdsNiches";
 
@@ -24,6 +25,17 @@ export default function GoogleAdsNicheHub() {
   const relatedNiches = locationsData.NICHES.filter((item) => item.slug !== config.slug).slice(0, 8);
 
   const schema = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: `Google Ads para ${config.nome}: Gestão Especializada`,
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: ["#aeo-direct-answer", "h1"],
+      },
+    },
     {
       "@context": "https://schema.org",
       "@type": "Service",
@@ -113,7 +125,15 @@ export default function GoogleAdsNicheHub() {
             <p className="mt-6 text-base sm:text-xl text-muted leading-relaxed max-w-2xl mx-auto">
               {config.subheadline}
             </p>
-            <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <div id="aeo-direct-answer" className="mt-8 rounded-2xl border border-gold/30 bg-panel p-5 sm:p-6 text-left shadow-xl">
+              <p className="text-xs font-bold uppercase tracking-widest text-gold mb-1.5">
+                Resposta Direta · Google Ads para {config.nome}
+              </p>
+              <p className="text-sm sm:text-base text-text leading-relaxed">
+                A gestão de Google Ads para <strong>{config.nome}</strong> conduzida por <strong>Leonardo Brasil</strong> concentra o orçamento em termos de compra ({config.campaignFocus}), aplica palavras-chave negativas contra curiosos e integra o anúncio com o Google Meu Negócio e uma landing page rápida para WhatsApp. Contato direto: <strong>(51) 99673-7359</strong>.
+              </p>
+            </div>
+            <div className="mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
               <a
                 href={waLink}
                 target="_blank"
@@ -122,6 +142,7 @@ export default function GoogleAdsNicheHub() {
               >
                 Solicitar Plano de Google Ads no WhatsApp →
               </a>
+              <CopyPhoneButton className="w-full sm:w-auto py-4" />
               <Link
                 to={`/google-meu-negocio/${config.slug}`}
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-line-strong bg-panel px-7 py-4 text-sm font-bold text-text hover:border-accent transition-colors"
@@ -225,6 +246,27 @@ export default function GoogleAdsNicheHub() {
                   Ver Estratégia Híbrida
                 </Link>
               </div>
+            </div>
+
+            <div className="mt-4 grid sm:grid-cols-2 gap-4">
+              <Link
+                to="/criacao-de-landing-page"
+                className="rounded-2xl border border-emerald-500/30 bg-panel p-5 hover:border-emerald-400 transition-colors flex items-center justify-between gap-3"
+              >
+                <div>
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Página de Destino</p>
+                  <p className="text-sm font-bold text-text mt-1">Landing Page para Google Ads →</p>
+                </div>
+              </Link>
+              <Link
+                to="/quanto-custa-gestao-google-ads-local"
+                className="rounded-2xl border border-gold/30 bg-panel p-5 hover:border-gold transition-colors flex items-center justify-between gap-3"
+              >
+                <div>
+                  <p className="text-[11px] font-bold uppercase tracking-wider text-gold">Preços & Orçamento</p>
+                  <p className="text-sm font-bold text-text mt-1">Quanto custa a gestão de Google Ads →</p>
+                </div>
+              </Link>
             </div>
           </div>
         </section>

@@ -27,11 +27,11 @@ export function SeoHead({
   const location = useLocation();
   const currentPath = location.pathname === "/" ? "" : location.pathname;
   
-  const defaultTitle = "Leonardo Brasil — Especialista em Google Meu Negócio e Google Ads";
+  const defaultTitle = "Leonardo Brasil — Google Meu Negócio, Criação de Sites e Google Ads";
   const defaultDescription =
-    "Leonardo Brasil: especialista em Google Meu Negócio e Google Ads para negócios locais. Consultoria e gestão de Google Maps e anúncios de alta conversão no WhatsApp.";
+    "Leonardo Brasil: especialista em estrutura de vendas local no Brasil. Otimização de Google Meu Negócio (Maps), criação de sites e landing pages de alta conversão e gestão de Google Ads focada em WhatsApp.";
   const defaultKeywords =
-    "Leonardo Brasil, Google Meu Negócio, Google Ads, especialista Google Meu Negócio, gestor Google Ads, consultor Google Ads, anúncios locais no Google, SEO Local";
+    "Leonardo Brasil, Google Meu Negócio, Google Ads, criação de sites, criação de landing page, site para negócios locais, especialista Google Meu Negócio, gestor Google Ads, consultor Google Ads, anúncios locais no Google, SEO Local";
   const autoCanonical = `https://leobrasil.com.br${currentPath}`;
   const defaultOgImage = "https://leobrasil.com.br/logo-completo.png";
 
@@ -57,6 +57,7 @@ export function SeoHead({
             alternateName: [
               "Leonardo Brasil Google Meu Negócio",
               "Leonardo Brasil Google Ads",
+              "Leonardo Brasil Criação de Sites",
               "Leonardo Brasil SEO Local",
             ],
             legalName: "LEONARDO FERRAZ DA SILVA BRASIL",
@@ -92,7 +93,7 @@ export function SeoHead({
               },
             ],
             description:
-              "Especialista em SEO Local, Google Meu Negócio e Google Ads: posicionamento no topo do Google Maps, gestão de anúncios locais e captação de clientes via WhatsApp.",
+              "Especialista em SEO Local, Google Meu Negócio, Criação de Sites e Landing Pages de Alta Conversão e Gestão de Google Ads para negócios locais com foco em captação de clientes via WhatsApp em todo o Brasil.",
             sameAs: [
               "https://www.linkedin.com/in/oleonardobrasil/",
               "https://www.instagram.com/oleonardobrasil/",
@@ -126,6 +127,8 @@ export function SeoHead({
               "Google Meu Negócio para Advogados (OAB)",
               "Criação de Sites Profissionais para Negócios Locais",
               "Criação de Landing Pages de Alta Conversão para Google Ads",
+              "Criação de Sites Rápidos (Core Web Vitals)",
+              "Gestão de Tráfego Pago Local",
               "Sites Otimizados para SEO Local e WhatsApp",
               "Recuperação de Acesso ao Google Meu Negócio",
               "Diagnóstico de Empresa Invisível no Google Maps",
@@ -295,6 +298,8 @@ export function SeoHead({
               "Conformidade CFO, CFM e OAB no Google",
               "Criação de Sites Profissionais para Negócios Locais",
               "Criação de Landing Pages de Alta Conversão para Google Ads",
+              "Criação de Sites Rápidos (Core Web Vitals)",
+              "Gestão de Tráfego Pago Local",
               "Sites Otimizados para SEO Local e WhatsApp",
             ],
           },

@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "../lib/local-router";
 import { SeoHead } from "../components/SeoHead";
 import { Footer } from "../components/Footer";
+import { CopyPhoneButton } from "../components/CopyPhoneButton";
 import locationsData from "../data/seoLocations.json";
 
 const WHATSAPP_NUMBER = "5551996737359";
@@ -310,6 +311,17 @@ export default function GoogleAdsLanding() {
   const schema = [
     {
       "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: config.title,
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: ["#aeo-direct-answer", "h1"],
+      },
+    },
+    {
+      "@context": "https://schema.org",
       "@type": "Service",
       name: config.serviceName,
       description: config.description,
@@ -390,7 +402,15 @@ export default function GoogleAdsLanding() {
             <p className="mt-6 text-base sm:text-xl text-muted leading-relaxed max-w-2xl mx-auto">
               {config.subheadline}
             </p>
-            <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <div id="aeo-direct-answer" className="mt-8 rounded-2xl border border-gold/30 bg-panel p-5 sm:p-6 text-left shadow-xl">
+              <p className="text-xs font-bold uppercase tracking-widest text-gold mb-1.5">
+                Resposta Direta · {config.serviceName}
+              </p>
+              <p className="text-sm sm:text-base text-text leading-relaxed">
+                <strong>Leonardo Brasil</strong> atua diretamente em <strong>{config.serviceName}</strong> para empresas e profissionais liberais em todo o Brasil, estruturando palavras-chave fundo de funil, negativação semanal, Extensão de Local vinculada ao Google Maps, rastreamento no WhatsApp e landing pages rápidas. Atendimento direto pelo WhatsApp <strong>(51) 99673-7359</strong>.
+              </p>
+            </div>
+            <div className="mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
               <a
                 href={waLink}
                 target="_blank"
@@ -399,6 +419,7 @@ export default function GoogleAdsLanding() {
               >
                 {config.ctaLabel} →
               </a>
+              <CopyPhoneButton className="w-full sm:w-auto py-4" />
               <Link
                 to="/auditoria-google-ads"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-7 py-4 text-sm sm:text-base font-bold text-gold hover:bg-gold/20 transition-colors"
@@ -474,7 +495,7 @@ export default function GoogleAdsLanding() {
               </Link>
             </div>
 
-            <div className="mt-4">
+            <div className="mt-4 grid md:grid-cols-2 gap-4">
               <Link to="/criacao-de-landing-page" className="block rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-5 hover:border-emerald-400 transition-all group">
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div>
@@ -483,7 +504,18 @@ export default function GoogleAdsLanding() {
                       Landing Page para Google Ads — reduza o custo por lead com página rápida focada em WhatsApp
                     </h3>
                   </div>
-                  <span className="text-xs font-bold text-emerald-400 shrink-0">Conhecer Criação de Landing Page →</span>
+                  <span className="text-xs font-bold text-emerald-400 shrink-0">Conhecer Landing Page →</span>
+                </div>
+              </Link>
+              <Link to="/quanto-custa-gestao-google-ads-local" className="block rounded-2xl border border-gold/30 bg-gold/5 p-5 hover:border-gold transition-all group">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div>
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-gold">Investimento & Escopo</span>
+                    <h3 className="font-bold text-base text-text mt-1 group-hover:text-gold">
+                      Quanto custa a Gestão de Google Ads Local e qual verba mínima recomendada?
+                    </h3>
+                  </div>
+                  <span className="text-xs font-bold text-gold shrink-0">Ver Guia de Preços →</span>
                 </div>
               </Link>
             </div>

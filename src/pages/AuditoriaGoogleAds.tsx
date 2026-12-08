@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "../lib/local-router";
 import { SeoHead } from "../components/SeoHead";
 import { Footer } from "../components/Footer";
+import { CopyPhoneButton } from "../components/CopyPhoneButton";
 
 const WHATSAPP_NUMBER = "5551996737359";
 
@@ -110,6 +111,17 @@ export default function AuditoriaGoogleAds() {
   const schema = [
     {
       "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: "Auditoria Gratuita de Google Ads: Teste de Desperdício em 30s + Plano Técnico",
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: ["#aeo-direct-answer", "h1"],
+      },
+    },
+    {
+      "@context": "https://schema.org",
       "@type": "Service",
       name: "Auditoria Técnica de Conta Google Ads para Negócios Locais",
       description:
@@ -146,8 +158,8 @@ export default function AuditoriaGoogleAds() {
   return (
     <div className="min-h-screen bg-ink text-text font-sans">
       <SeoHead
-        title="Auditoria de Google Ads e Tráfego Pago: Elimine Desperdício e Reduza seu CPL | Leonardo Brasil"
-        description="Auditoria técnica de Google Ads e tráfego pago para negócios locais. Identifique ralos de orçamento, termos de pesquisa negativos, segmentação geográfica e rastreamento no WhatsApp."
+        title="Auditoria Gratuita de Google Ads: Teste de Desperdício em 30s + Plano Técnico | Leonardo Brasil"
+        description="Faça o teste interativo de vazamento de verba em 30s e solicite uma auditoria técnica de Google Ads. Identifique palavras negativas, erro geográfico, display oculto e rastreamento no WhatsApp."
         keywords="auditoria google ads, auditoria de tráfego pago, auditoria de conta google ads, consultoria google ads, otimização de campanhas google ads, reduzir cpc google ads, gestor de tráfego pago local"
         canonicalUrl={canonicalUrl}
         schema={schema}
@@ -179,7 +191,7 @@ export default function AuditoriaGoogleAds() {
       <main>
         <section className="border-b border-line py-20 md:py-24 bg-gradient-to-b from-amber-500/10 via-ink to-ink">
           <div className="mx-auto max-w-4xl px-5 text-center">
-            <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#8A6400] bg-amber-100 px-4 py-1.5 rounded-full border border-amber-200 mb-6">
+            <span className="inline-block text-xs font-bold uppercase tracking-widest text-gold bg-gold/15 px-4 py-1.5 rounded-full border border-gold/30 mb-6">
               Auditoria Técnica Independente · Google Ads
             </span>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight leading-[1.08] text-text text-balance">
@@ -188,13 +200,32 @@ export default function AuditoriaGoogleAds() {
             <p className="mt-6 text-base sm:text-xl text-muted leading-relaxed max-w-2xl mx-auto">
               Antes de aumentar seu orçamento de mídia, descubra exatamente onde o dinheiro está escapando. Na Auditoria de Google Ads, identifico cada ralo de verba e entrego o plano cirúrgico para derrubar seu Custo por Lead.
             </p>
+            <div id="aeo-direct-answer" className="mt-8 rounded-2xl border border-gold/30 bg-panel p-5 sm:p-6 text-left shadow-xl">
+              <p className="text-xs font-bold uppercase tracking-widest text-gold mb-1.5">
+                Resposta Direta · O que é auditado na sua conta Google Ads
+              </p>
+              <p className="text-sm sm:text-base text-text leading-relaxed">
+                A auditoria técnica de <strong>Leonardo Brasil</strong> (WhatsApp <strong>(51) 99673-7359</strong>) inspeciona os 6 maiores ralos de verba em contas locais: termos de pesquisa sem negativação, segmentação por interesse fora da cidade, rede de display ativada na pesquisa, ausência de conversão real no WhatsApp, falta de vínculo com o Google Maps e lentidão da landing page de destino.
+              </p>
+            </div>
+            <div className="mt-7 flex flex-col sm:flex-row items-center justify-center gap-3">
+              <a
+                href={waLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full sm:w-auto inline-flex items-center justify-center rounded-full bg-accent px-7 py-3.5 text-sm font-black text-white hover:bg-accent-600 transition-all shadow-lg shadow-accent/25"
+              >
+                Solicitar Auditoria no WhatsApp →
+              </a>
+              <CopyPhoneButton className="w-full sm:w-auto" />
+            </div>
           </div>
         </section>
 
         <section className="py-16 border-b border-line bg-panel-2">
           <div className="mx-auto max-w-4xl px-5">
             <div className="ui-card p-6 sm:p-10">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#8A6400]">Autoavaliação Rápida (30 segundos)</span>
+              <span className="text-xs font-bold uppercase tracking-widest text-gold">Autoavaliação Rápida (30 segundos)</span>
               <h2 className="text-2xl sm:text-3xl font-black mt-2 text-text">
                 Marque os sinais que acontecem na sua conta hoje:
               </h2>
@@ -234,20 +265,33 @@ export default function AuditoriaGoogleAds() {
                 })}
               </div>
 
-              <div className="mt-8 rounded-2xl border border-accent/30 bg-accent/10 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
-                <div>
-                  <p className="text-xs uppercase tracking-wider font-bold text-muted">Índice de Vazamento de Verba</p>
-                  <p className="text-3xl font-black text-accent mt-1">{riskScore} / 100</p>
-                  <p className="text-sm font-semibold text-text mt-1">{riskLabel}</p>
+              <div className="mt-8 rounded-2xl border border-accent/30 bg-accent/10 p-6 flex flex-col gap-5">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+                  <div>
+                    <p className="text-xs uppercase tracking-wider font-bold text-muted">Índice de Vazamento de Verba</p>
+                    <p className="text-3xl font-black text-accent mt-1">{riskScore} / 100</p>
+                    <p className="text-sm font-semibold text-text mt-1">{riskLabel}</p>
+                  </div>
+                  <div className="flex flex-col sm:flex-row items-center gap-3">
+                    <a
+                      href={waLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full sm:w-auto shrink-0 inline-flex items-center justify-center rounded-full bg-accent px-7 py-3.5 text-sm font-bold text-white hover:bg-accent-600 transition-all shadow-md"
+                    >
+                      Solicitar Auditoria no WhatsApp →
+                    </a>
+                    <CopyPhoneButton className="w-full sm:w-auto" />
+                  </div>
                 </div>
-                <a
-                  href={waLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="shrink-0 inline-flex items-center justify-center rounded-full bg-accent px-7 py-3.5 text-sm font-bold text-white hover:bg-accent-600 transition-all shadow-md"
-                >
-                  Solicitar Auditoria no WhatsApp →
-                </a>
+                <div className="pt-4 border-t border-accent/20 flex flex-wrap gap-4 text-xs font-bold">
+                  <Link to="/criacao-de-landing-page" className="text-emerald-400 hover:underline">
+                    Precisa de uma Landing Page rápida para o Google Ads? →
+                  </Link>
+                  <Link to="/quanto-custa-gestao-google-ads-local" className="text-gold hover:underline">
+                    Quanto custa a gestão de Google Ads? →
+                  </Link>
+                </div>
               </div>
             </div>
           </div>

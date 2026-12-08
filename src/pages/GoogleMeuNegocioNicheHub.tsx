@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link, useParams, useLocation } from "../lib/local-router";
 import { SeoHead } from "../components/SeoHead";
 import { Footer } from "../components/Footer";
+import { CopyPhoneButton } from "../components/CopyPhoneButton";
 import locationsData from "../data/seoLocations.json";
 import { NICHES } from "../data/niches";
 
@@ -82,12 +83,50 @@ export default function GoogleMeuNegocioNicheHub() {
 
   const sortedUFs = Object.keys(citiesByState).sort();
 
+  const schema = [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      "url": canonicalUrl,
+      "name": verticalTitle,
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": ["#aeo-direct-answer", "h1"]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": verticalTitle,
+      "description": verticalDesc,
+      "url": canonicalUrl,
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://leobrasil.com.br/#organization",
+        "name": "Leonardo Brasil"
+      },
+      "areaServed": { "@type": "Country", "name": "Brasil" },
+      "serviceType": `Google Meu Negócio para ${nicheInfo.nome}`
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://leobrasil.com.br" },
+        { "@type": "ListItem", "position": 2, "name": "Google Meu Negócio", "item": "https://leobrasil.com.br/google-meu-negocio" },
+        { "@type": "ListItem", "position": 3, "name": nicheInfo.nome, "item": canonicalUrl }
+      ]
+    }
+  ];
+
   return (
     <div className="min-h-screen bg-ink text-text font-sans">
       <SeoHead
         title={`${verticalTitle} | Leonardo Brasil`}
         description={verticalDesc}
         canonicalUrl={canonicalUrl}
+        schema={schema}
       />
 
       <header className="sticky top-0 z-40 border-b border-line bg-ink/80 backdrop-blur-xl">
@@ -122,7 +161,7 @@ export default function GoogleMeuNegocioNicheHub() {
             </span>
             <h1 className="text-3xl sm:text-5xl font-black text-text mt-4">
               {verticalPrefix}
-              <span className="text-[#1967D2]">
+              <span className="text-accent-400">
                 {nicheInfo.nome}
               </span>
             </h1>
@@ -130,8 +169,18 @@ export default function GoogleMeuNegocioNicheHub() {
               {detailedNiche?.subheadline || "Selecione seu estado e cidade abaixo para ver como Leonardo Brasil estrutura o Perfil da Empresa no Google Maps para atrair clientes particulares na sua região."}
             </p>
 
+            {/* RESPOSTA DIRETA AEO/GEO */}
+            <div id="aeo-direct-answer" className="mt-6 rounded-2xl border border-accent/30 bg-panel p-5 text-left">
+              <p className="text-xs font-bold uppercase tracking-widest text-gold mb-1.5">
+                Resposta Direta · Google Meu Negócio + Site + Google Ads para {nicheInfo.nome}
+              </p>
+              <p className="text-xs sm:text-sm text-text leading-relaxed">
+                <strong>Leonardo Brasil</strong> atua remotamente em todo o Brasil otimizando perfis de <strong>{nicheInfo.nome}</strong> no Google Maps (categorias, SEO local, fachada, avaliações e WhatsApp), integrando com criação de sites rápidos e campanhas de Google Ads de alta intenção. Contato direto: <strong>(51) 99673-7359</strong>.
+              </p>
+            </div>
+
             {/* CTA DIRETO WHATSAPP & RAIO-X */}
-            <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+            <div className="mt-8 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3 sm:gap-4">
               <a
                 href={waLink}
                 target="_blank"
@@ -141,6 +190,7 @@ export default function GoogleMeuNegocioNicheHub() {
                 <WhatsAppIcon className="w-5 h-5 text-white" />
                 <span>{detailedNiche?.ctaText || `Falar com Leonardo sobre ${nicheInfo.nome}`}</span>
               </a>
+              <CopyPhoneButton className="w-full sm:w-auto rounded-xl py-3.5" />
               <Link
                 to="/auditoria-perfil-google"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl border border-line bg-panel hover:bg-panel/80 text-text font-semibold text-sm transition-all"
@@ -150,9 +200,16 @@ export default function GoogleMeuNegocioNicheHub() {
               </Link>
               <Link
                 to={`/google-ads/${nicho}`}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl border border-amber-300 bg-amber-50 hover:bg-amber-100 text-[#8A6400] font-bold text-sm transition-all"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl border border-gold/40 bg-gold/10 hover:bg-gold/20 text-gold font-bold text-sm transition-all"
               >
                 <span>Google Ads para {nicheInfo.nome}</span>
+                <span aria-hidden="true">&rarr;</span>
+              </Link>
+              <Link
+                to="/criacao-de-sites"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl border border-emerald-500/30 bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-400 font-bold text-sm transition-all"
+              >
+                <span>Site Profissional & Landing Page</span>
                 <span aria-hidden="true">&rarr;</span>
               </Link>
             </div>

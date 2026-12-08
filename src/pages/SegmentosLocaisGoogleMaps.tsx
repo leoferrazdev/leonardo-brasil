@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "../lib/local-router";
 import { SeoHead } from "../components/SeoHead";
 import { Footer } from "../components/Footer";
+import { CopyPhoneButton } from "../components/CopyPhoneButton";
 
 const WHATSAPP_NUMBER = "5551996737359";
 const WA_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Olá, Leonardo! Vi seu guia sobre os 6 Segmentos Locais no Google Maps e quero avaliar o potencial do meu setor na minha cidade.")}`;
@@ -195,6 +196,16 @@ export default function SegmentosLocaisGoogleMaps() {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebPage",
+        "@id": "https://leobrasil.com.br/segmentos-locais-google-maps#webpage",
+        url: "https://leobrasil.com.br/segmentos-locais-google-maps",
+        name: "Os 6 Segmentos de Negócios Mais Lucrativos no Google Maps",
+        speakable: {
+          "@type": "SpeakableSpecification",
+          cssSelector: ["#aeo-direct-answer", "h1"]
+        }
+      },
+      {
         "@type": "Article",
         "@id": "https://leobrasil.com.br/segmentos-locais-google-maps#article",
         headline: "Os 6 Pilares de Negócios Locais Mais Lucrativos no Google Maps e SEO Local",
@@ -212,7 +223,7 @@ export default function SegmentosLocaisGoogleMaps() {
         },
         mainEntityOfPage: "https://leobrasil.com.br/segmentos-locais-google-maps",
         datePublished: "2026-02-09T08:00:00-03:00",
-        dateModified: "2026-11-09T18:00:00-03:00"
+        dateModified: "2026-12-08T18:35:00-03:00"
       },
       {
         "@type": "ItemList",
@@ -290,7 +301,16 @@ export default function SegmentosLocaisGoogleMaps() {
             Entenda como a psicologia de busca do consumidor, o Momento Zero da Verdade (ZMOT) e as novas IAs de busca transformaram o Perfil da Empresa no maior motor de faturamento para negócios locais.
           </p>
 
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+          <div id="aeo-direct-answer" className="max-w-3xl mx-auto mb-8 p-5 rounded-2xl bg-ink-card/80 border border-accent/25 text-left">
+            <p className="text-xs font-bold uppercase tracking-wider text-gold mb-1.5">
+              Resposta Direta · Quais negócios mais convertem no Google Maps
+            </p>
+            <p className="text-sm sm:text-base text-text-muted leading-relaxed">
+              Os 6 setores com maior retorno no Google Maps são <strong className="text-white">urgência 24h, alimentação, saúde e estética, serviços domiciliares, varejo de nicho e profissionais liberais/B2B</strong>. Combinar Google Meu Negócio otimizado, site rápido e Google Ads gera previsibilidade de contatos no WhatsApp — consultoria com <strong className="text-white">Leonardo Brasil</strong> pelo número <strong className="text-white">(51) 99673-7359</strong>.
+            </p>
+          </div>
+
+          <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3">
             <a
               href={WA_LINK}
               target="_blank"
@@ -300,6 +320,7 @@ export default function SegmentosLocaisGoogleMaps() {
               <WhatsApp className="w-4 h-4" />
               Auditoria de Concorrência do Meu Setor
             </a>
+            <CopyPhoneButton className="w-full sm:w-auto rounded-xl py-3.5" />
             <a
               href="#pilares"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm font-semibold text-text-muted hover:text-white bg-ink-card border border-line hover:border-accent/40 transition-all"
@@ -322,6 +343,18 @@ export default function SegmentosLocaisGoogleMaps() {
               <div className="text-emerald-400 font-bold text-lg mb-0.5">Alimentação de IAs</div>
               <div className="text-xs text-text-muted">Resumos e recomendações via GEO</div>
             </div>
+          </div>
+
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-3 text-xs font-semibold">
+            <Link to="/auditoria-perfil-google" className="px-3.5 py-2 rounded-xl bg-ink-card border border-line text-accent hover:border-accent/40 transition-colors">
+              Raio-X do Perfil →
+            </Link>
+            <Link to="/criacao-de-sites" className="px-3.5 py-2 rounded-xl bg-ink-card border border-line text-emerald-400 hover:border-emerald-500/40 transition-colors">
+              Criação de Sites →
+            </Link>
+            <Link to="/google-ads" className="px-3.5 py-2 rounded-xl bg-ink-card border border-line text-gold hover:border-gold/40 transition-colors">
+              Gestão de Google Ads →
+            </Link>
           </div>
         </div>
       </section>
