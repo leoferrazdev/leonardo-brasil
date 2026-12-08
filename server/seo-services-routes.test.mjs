@@ -28,6 +28,13 @@ const COMMERCIAL_ROUTES = [
   '/criacao-de-landing-page',
   '/site-para-negocios-locais',
   '/criacao-de-site-e-google-ads',
+  '/quanto-custa-otimizacao-google-meu-negocio',
+  '/quanto-custa-gestao-google-ads-local',
+  '/quanto-custa-criacao-de-site-profissional',
+  '/perfil-duplicado-google-maps',
+  '/recuperar-acesso-perfil-google-meu-negocio',
+  '/empresa-nao-aparece-no-google-maps',
+  '/avaliacao-falsa-ou-sumiu-google',
 ];
 
 test('all GMN and Google Ads commercial routes and 27 niche hubs are registered in routes-manifest', () => {

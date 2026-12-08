@@ -24,6 +24,8 @@ const GoogleAdsEGmn = lazy(() => import("./pages/GoogleAdsEGmn"));
 const AuditoriaGoogleAds = lazy(() => import("./pages/AuditoriaGoogleAds"));
 const GoogleAdsNicheHub = lazy(() => import("./pages/GoogleAdsNicheHub"));
 const CriacaoSitesLanding = lazy(() => import("./pages/CriacaoSitesLanding"));
+const AeoPricingGuideLanding = lazy(() => import("./pages/AeoPricingGuideLanding"));
+const GmnTroubleshootingLanding = lazy(() => import("./pages/GmnTroubleshootingLanding"));
 const RecuperarPerfilSuspenso = lazy(() => import("./pages/RecuperarPerfilSuspenso"));
 const AuditoriaPerfilGoogle = lazy(() => import("./pages/AuditoriaPerfilGoogle"));
 const GoogleMeuNegocioMedicosCfm = lazy(() => import("./pages/GoogleMeuNegocioMedicosCfm"));
@@ -142,6 +144,17 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
             <Route path="/criacao-de-landing-page" element={<CriacaoSitesLanding />} />
             <Route path="/site-para-negocios-locais" element={<CriacaoSitesLanding />} />
             <Route path="/criacao-de-site-e-google-ads" element={<CriacaoSitesLanding />} />
+
+            {/* Guias AEO de Decisão Comercial ("Quanto Custa") */}
+            <Route path="/quanto-custa-otimizacao-google-meu-negocio" element={<AeoPricingGuideLanding />} />
+            <Route path="/quanto-custa-gestao-google-ads-local" element={<AeoPricingGuideLanding />} />
+            <Route path="/quanto-custa-criacao-de-site-profissional" element={<AeoPricingGuideLanding />} />
+
+            {/* Dores Agudas & Resgate Google Meu Negócio */}
+            <Route path="/perfil-duplicado-google-maps" element={<GmnTroubleshootingLanding />} />
+            <Route path="/recuperar-acesso-perfil-google-meu-negocio" element={<GmnTroubleshootingLanding />} />
+            <Route path="/empresa-nao-aparece-no-google-maps" element={<GmnTroubleshootingLanding />} />
+            <Route path="/avaliacao-falsa-ou-sumiu-google" element={<GmnTroubleshootingLanding />} />
 
             {/* Guias Estratégicos de SEO Local e Aquisição */}
             <Route path="/primeiro-lugar-no-google-2027" element={<PrimeiroLugarNoGoogle2027 />} />

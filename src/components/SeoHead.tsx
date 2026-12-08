@@ -127,11 +127,32 @@ export function SeoHead({
               "Criação de Sites Profissionais para Negócios Locais",
               "Criação de Landing Pages de Alta Conversão para Google Ads",
               "Sites Otimizados para SEO Local e WhatsApp",
+              "Recuperação de Acesso ao Google Meu Negócio",
+              "Diagnóstico de Empresa Invisível no Google Maps",
+              "Gestão e Contestação de Avaliações no Google",
             ],
             hasOfferCatalog: {
               "@type": "OfferCatalog",
               name: "Serviços de SEO Local, Google Meu Negócio, Criação de Sites e Google Ads",
               itemListElement: [
+                {
+                  "@type": "Offer",
+                  itemOffered: {
+                    "@type": "Service",
+                    name: "Unificação de Perfil Duplicado no Google Maps",
+                    description: "Saneamento de fichas duplicadas ou clínicas em endereço compartilhado preservando avaliações e evitando suspensões.",
+                    url: "https://leobrasil.com.br/perfil-duplicado-google-maps",
+                  },
+                },
+                {
+                  "@type": "Offer",
+                  itemOffered: {
+                    "@type": "Service",
+                    name: "Recuperação de Acesso ao Google Meu Negócio",
+                    description: "Retomada oficial da propriedade do Perfil da Empresa sem e-mail antigo ou com retenção por terceiros.",
+                    url: "https://leobrasil.com.br/recuperar-acesso-perfil-google-meu-negocio",
+                  },
+                },
                 {
                   "@type": "Offer",
                   itemOffered: {

@@ -32,6 +32,8 @@ import GoogleAdsNicheHub from "./pages/GoogleAdsNicheHub";
 import GoogleAdsEGmn from "./pages/GoogleAdsEGmn";
 import AuditoriaGoogleAds from "./pages/AuditoriaGoogleAds";
 import CriacaoSitesLanding from "./pages/CriacaoSitesLanding";
+import AeoPricingGuideLanding from "./pages/AeoPricingGuideLanding";
+import GmnTroubleshootingLanding from "./pages/GmnTroubleshootingLanding";
 import RecuperarPerfilSuspenso from "./pages/RecuperarPerfilSuspenso";
 import AuditoriaPerfilGoogle from "./pages/AuditoriaPerfilGoogle";
 import GoogleMeuNegocioMedicosCfm from "./pages/GoogleMeuNegocioMedicosCfm";
@@ -114,6 +116,17 @@ export function render(url: string): { appHtml: string; head: string } {
           <Route path="/criacao-de-landing-page" element={<CriacaoSitesLanding />} />
           <Route path="/site-para-negocios-locais" element={<CriacaoSitesLanding />} />
           <Route path="/criacao-de-site-e-google-ads" element={<CriacaoSitesLanding />} />
+
+          {/* Guias AEO de Decisão Comercial ("Quanto Custa") */}
+          <Route path="/quanto-custa-otimizacao-google-meu-negocio" element={<AeoPricingGuideLanding />} />
+          <Route path="/quanto-custa-gestao-google-ads-local" element={<AeoPricingGuideLanding />} />
+          <Route path="/quanto-custa-criacao-de-site-profissional" element={<AeoPricingGuideLanding />} />
+
+          {/* Dores Agudas & Resgate Google Meu Negócio */}
+          <Route path="/perfil-duplicado-google-maps" element={<GmnTroubleshootingLanding />} />
+          <Route path="/recuperar-acesso-perfil-google-meu-negocio" element={<GmnTroubleshootingLanding />} />
+          <Route path="/empresa-nao-aparece-no-google-maps" element={<GmnTroubleshootingLanding />} />
+          <Route path="/avaliacao-falsa-ou-sumiu-google" element={<GmnTroubleshootingLanding />} />
 
           {/* Guias Estratégicos de SEO Local e Aquisição */}
           <Route path="/primeiro-lugar-no-google-2027" element={<PrimeiroLugarNoGoogle2027 />} />

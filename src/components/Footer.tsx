@@ -44,6 +44,26 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link to="/perfil-duplicado-google-maps" className="hover:text-accent transition-colors">
+                  Perfil Duplicado no Maps
+                </Link>
+              </li>
+              <li>
+                <Link to="/recuperar-acesso-perfil-google-meu-negocio" className="hover:text-accent transition-colors">
+                  Recuperar Acesso ao Perfil
+                </Link>
+              </li>
+              <li>
+                <Link to="/empresa-nao-aparece-no-google-maps" className="hover:text-accent transition-colors">
+                  Empresa Não Aparece no Maps
+                </Link>
+              </li>
+              <li>
+                <Link to="/avaliacao-falsa-ou-sumiu-google" className="hover:text-accent transition-colors">
+                  Avaliação Falsa / Sumiu
+                </Link>
+              </li>
+              <li>
                 <Link to="/consultor-google-meu-negocio" className="hover:text-accent transition-colors">
                   Consultor Google Meu Negócio
                 </Link>
@@ -185,7 +205,22 @@ export function Footer() {
                   Recuperar Perfil Suspenso no Google
                 </Link>
               </li>
-              <li className="pt-2 text-text font-semibold">Guias de SEO Local:</li>
+              <li className="pt-2 text-text font-semibold">Guias de Investimento &amp; SEO:</li>
+              <li>
+                <Link to="/quanto-custa-otimizacao-google-meu-negocio" className="text-gold hover:underline font-medium">
+                  Quanto Custa Google Meu Negócio
+                </Link>
+              </li>
+              <li>
+                <Link to="/quanto-custa-gestao-google-ads-local" className="text-gold hover:underline font-medium">
+                  Quanto Custa Gestão Google Ads
+                </Link>
+              </li>
+              <li>
+                <Link to="/quanto-custa-criacao-de-site-profissional" className="text-emerald-400 hover:underline font-medium">
+                  Quanto Custa Criar um Site
+                </Link>
+              </li>
               <li>
                 <Link to="/primeiro-lugar-no-google-2027" className="text-emerald-400 hover:text-emerald-300 transition-colors font-semibold">
                   ★ Primeiro Lugar no Google em 2027

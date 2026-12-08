@@ -93,3 +93,31 @@ test('Site creation pillar is exposed across llms, Home, Footer and uses AEO Spe
   assert.ok(siteLanding.includes('Resposta Direta'), 'CriacaoSitesLanding must include AEO Resposta Direta block');
   assert.ok(engine.includes('ping-indexnow.mjs'), 'daily-seo-engine must integrate ping-indexnow.mjs');
 });
+
+test('P2 AEO pricing guides and GMN troubleshooting cluster are wired with HowTo and Speakable', () => {
+  const llms = readRepoFile('public/llms.txt');
+  const llmsFull = readRepoFile('public/llms-full.txt');
+  const pricingPage = readRepoFile('src/pages/AeoPricingGuideLanding.tsx');
+  const troubleshootingPage = readRepoFile('src/pages/GmnTroubleshootingLanding.tsx');
+
+  const p2Routes = [
+    '/quanto-custa-otimizacao-google-meu-negocio',
+    '/quanto-custa-gestao-google-ads-local',
+    '/quanto-custa-criacao-de-site-profissional',
+    '/perfil-duplicado-google-maps',
+    '/recuperar-acesso-perfil-google-meu-negocio',
+    '/empresa-nao-aparece-no-google-maps',
+    '/avaliacao-falsa-ou-sumiu-google',
+  ];
+
+  for (const route of p2Routes) {
+    assert.ok(llms.includes(route), `llms.txt must link to ${route}`);
+    assert.ok(llmsFull.includes(route), `llms-full.txt must link to ${route}`);
+  }
+
+  assert.ok(pricingPage.includes('SpeakableSpecification'), 'AeoPricingGuideLanding must include SpeakableSpecification');
+  assert.ok(pricingPage.includes('Resposta Direta'), 'AeoPricingGuideLanding must include Resposta Direta');
+  assert.ok(troubleshootingPage.includes('"@type": "HowTo"'), 'GmnTroubleshootingLanding must include HowTo JSON-LD');
+  assert.ok(troubleshootingPage.includes('SpeakableSpecification'), 'GmnTroubleshootingLanding must include SpeakableSpecification');
+  assert.ok(troubleshootingPage.includes('Resposta Direta'), 'GmnTroubleshootingLanding must include Resposta Direta');
+});
