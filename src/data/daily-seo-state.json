@@ -103,7 +103,15 @@
     "direito-civil-e-contratos",
     "direito-de-transito",
     "sistemas-de-incendio-avcb",
-    "pocos-artesianos"
+    "pocos-artesianos",
+    "cirurgia-bariatrica",
+    "genetica-medica",
+    "laboratorio-analises-clinicas",
+    "veterinaria-hospital-24h",
+    "direito-compliance-corporativo",
+    "direito-maritimo-portuario",
+    "pisos-industriais-epoxi",
+    "topografia-e-georreferenciamento"
   ],
   "publishedCityHubs": [
     "campinas",
@@ -209,7 +217,15 @@
     "toledo",
     "santa-cruz-do-sul",
     "sinop",
-    "imperatriz"
+    "imperatriz",
+    "rio-grande",
+    "lages",
+    "botucatu",
+    "itu",
+    "nova-friburgo",
+    "varginha",
+    "aparecida-de-goiania",
+    "camacari"
   ],
   "publishedBlogSlugs": [
     "como-funciona-o-leilao-do-google-ads-para-negocios-locais",
@@ -315,7 +331,15 @@
     "google-ads-e-maps-para-pocos-artesianos-como-qualificar-orcamentos-regionais",
     "como-usar-correspondencia-de-frase-e-exata-no-google-ads-para-negocios-locais",
     "como-otimizar-produtos-e-servicos-no-google-meu-negocio-para-aparecer-em-mais-buscas",
-    "como-fazer-follow-up-no-whatsapp-para-orcamentos-do-google-sem-parecer-insistente"
+    "como-fazer-follow-up-no-whatsapp-para-orcamentos-do-google-sem-parecer-insistente",
+    "google-ads-para-cirurgia-bariatrica-captacao-etica-cfm",
+    "google-ads-para-laboratorios-de-analises-clinicas-exames-particulares",
+    "google-meu-negocio-para-hospitais-veterinarios-24h-emergencia-local",
+    "google-ads-para-compliance-corporativo-e-direito-maritimo-oab",
+    "google-ads-e-maps-para-pisos-industriais-e-topografia-b2b",
+    "como-estruturar-pagina-de-obrigado-e-eventos-whatsapp-no-google-ads",
+    "como-usar-avaliacoes-com-fotos-e-servicos-no-google-meu-negocio",
+    "como-definir-orcamento-de-teste-e-escala-no-google-ads-para-servicos-locais"
   ],
   "runs": [
     {
@@ -745,6 +769,39 @@
         "como-usar-correspondencia-de-frase-e-exata-no-google-ads-para-negocios-locais",
         "como-otimizar-produtos-e-servicos-no-google-meu-negocio-para-aparecer-em-mais-buscas",
         "como-fazer-follow-up-no-whatsapp-para-orcamentos-do-google-sem-parecer-insistente"
+      ]
+    },
+    {
+      "timestamp": "2026-12-08T13:09:00.057Z",
+      "batchNiches": [
+        "cirurgia-bariatrica",
+        "genetica-medica",
+        "laboratorio-analises-clinicas",
+        "veterinaria-hospital-24h",
+        "direito-compliance-corporativo",
+        "direito-maritimo-portuario",
+        "pisos-industriais-epoxi",
+        "topografia-e-georreferenciamento"
+      ],
+      "batchCities": [
+        "rio-grande",
+        "lages",
+        "botucatu",
+        "itu",
+        "nova-friburgo",
+        "varginha",
+        "aparecida-de-goiania",
+        "camacari"
+      ],
+      "batchBlog": [
+        "google-ads-para-cirurgia-bariatrica-captacao-etica-cfm",
+        "google-ads-para-laboratorios-de-analises-clinicas-exames-particulares",
+        "google-meu-negocio-para-hospitais-veterinarios-24h-emergencia-local",
+        "google-ads-para-compliance-corporativo-e-direito-maritimo-oab",
+        "google-ads-e-maps-para-pisos-industriais-e-topografia-b2b",
+        "como-estruturar-pagina-de-obrigado-e-eventos-whatsapp-no-google-ads",
+        "como-usar-avaliacoes-com-fotos-e-servicos-no-google-meu-negocio",
+        "como-definir-orcamento-de-teste-e-escala-no-google-ads-para-servicos-locais"
       ]
     }
   ]

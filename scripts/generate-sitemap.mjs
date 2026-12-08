@@ -154,6 +154,14 @@ function generateSitemap() {
 
   // City Hubs das Capitais e Polos Prioritários
   const priorityCities = [
+    "camacari",
+    "aparecida-de-goiania",
+    "varginha",
+    "nova-friburgo",
+    "itu",
+    "botucatu",
+    "lages",
+    "rio-grande",
     "imperatriz",
     "sinop",
     "santa-cruz-do-sul",

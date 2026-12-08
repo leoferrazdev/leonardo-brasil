@@ -28376,6 +28376,38 @@
     {
       "slug": "pocos-artesianos",
       "nome": "Poços Artesianos"
+    },
+    {
+      "slug": "cirurgia-bariatrica",
+      "nome": "Cirurgia Bariátrica"
+    },
+    {
+      "slug": "genetica-medica",
+      "nome": "Genética Médica"
+    },
+    {
+      "slug": "laboratorio-analises-clinicas",
+      "nome": "Análises Clínicas"
+    },
+    {
+      "slug": "veterinaria-hospital-24h",
+      "nome": "Hospital Veterinário 24h"
+    },
+    {
+      "slug": "direito-compliance-corporativo",
+      "nome": "Compliance Corporativo"
+    },
+    {
+      "slug": "direito-maritimo-portuario",
+      "nome": "Direito Marítimo"
+    },
+    {
+      "slug": "pisos-industriais-epoxi",
+      "nome": "Pisos Industriais & Epóxi"
+    },
+    {
+      "slug": "topografia-e-georreferenciamento",
+      "nome": "Topografia & Georreferenciamento"
     }
   ]
 }

@@ -13,6 +13,134 @@ export interface NicheData {
 
 export const NICHES: NicheData[] = [
   {
+    slug: "topografia-e-georreferenciamento",
+    title: "Google Meu Negócio para Topografia & Georreferenciamento | Leonardo Brasil",
+    description: "Coloque seu negócio de Topografia & Georreferenciamento no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Topografia & Georreferenciamento",
+    h1: "Sua empresa de Topografia & Georreferenciamento fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Feche contratos com construtoras, loteadoras, produtores rurais e cartórios para levantamento planialtimétrico, georreferenciamento INCRA e mapeamento com LiDAR/drone.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Topografia & Georreferenciamento",
+    waMessage: "Olá, Leonardo! Temos empresa de topografia e georreferenciamento e queremos captar mais contratos pelo Google."
+  },
+  {
+    slug: "pisos-industriais-epoxi",
+    title: "Google Meu Negócio para Pisos Industriais & Epóxi | Leonardo Brasil",
+    description: "Coloque seu negócio de Pisos Industriais & Epóxi no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Pisos Industriais & Epóxi",
+    h1: "Sua empresa de Pisos Industriais & Epóxi fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Gere orçamentos B2B de galpões logísticos, indústrias alimentícias, farmacêuticas e estacionamentos que precisam de piso epóxi, uretano argamassado ou lapidação de concreto.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Pisos Industriais & Epóxi",
+    waMessage: "Olá, Leonardo! Executamos pisos industriais e revestimentos epóxi e queremos gerar mais orçamentos B2B no Google."
+  },
+  {
+    slug: "direito-maritimo-portuario",
+    title: "Google Meu Negócio para Direito Marítimo | Leonardo Brasil",
+    description: "Coloque seu negócio de Direito Marítimo no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Direito Marítimo",
+    h1: "Sua empresa de Direito Marítimo fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Atraia importadores, exportadores, operadores portuários e empresas de logística que necessitam de assessoria jurídica especializada em comércio marítimo e cargas.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Direito Marítimo",
+    waMessage: "Olá, Leonardo! Nosso escritório atua com Direito Marítimo e Portuário e queremos captar demandas corporativas pelo Google."
+  },
+  {
+    slug: "direito-compliance-corporativo",
+    title: "Google Meu Negócio para Compliance Corporativo | Leonardo Brasil",
+    description: "Coloque seu negócio de Compliance Corporativo no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Compliance Corporativo",
+    h1: "Sua empresa de Compliance Corporativo fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Posicione seu escritório para atender diretorias, conselhos e departamentos jurídicos em programas de integridade, adequação à LGPD e investigações internas.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Compliance Corporativo",
+    waMessage: "Olá, Leonardo! Atuo com Compliance e LGPD para empresas e quero estruturar nossa presença no Google dentro das regras da OAB."
+  },
+  {
+    slug: "veterinaria-hospital-24h",
+    title: "Google Meu Negócio para Hospital Veterinário 24h | Leonardo Brasil",
+    description: "Coloque seu negócio de Hospital Veterinário 24h no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Hospital Veterinário 24h",
+    h1: "Sua empresa de Hospital Veterinário 24h fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Esteja no topo do Google no exato segundo em que tutores buscam pronto atendimento 24 horas, cirurgias veterinárias, internação e exames de imagem.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Hospital Veterinário 24h",
+    waMessage: "Olá, Leonardo! Temos um hospital veterinário e queremos captar mais atendimentos e cirurgias pelo Google."
+  },
+  {
+    slug: "laboratorio-analises-clinicas",
+    title: "Google Meu Negócio para Análises Clínicas | Leonardo Brasil",
+    description: "Coloque seu negócio de Análises Clínicas no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Análises Clínicas",
+    h1: "Sua empresa de Análises Clínicas fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Aumente o fluxo de coletas particulares, check-ups laboratoriais, exames toxicológicos e atendimento domiciliar dominando o Top 3 do Google Maps na sua cidade.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Análises Clínicas",
+    waMessage: "Olá, Leonardo! Administro um laboratório de análises clínicas e quero ampliar nossas coletas particulares pelo Google."
+  },
+  {
+    slug: "genetica-medica",
+    title: "Google Meu Negócio para Genética Médica | Leonardo Brasil",
+    description: "Coloque seu negócio de Genética Médica no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Genética Médica",
+    h1: "Sua empresa de Genética Médica fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Conecte seu consultório a pacientes, famílias e médicos solicitantes que buscam avaliação genética clínica, oncogenética e painéis moleculares particulares.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Genética Médica",
+    waMessage: "Olá, Leonardo! Sou médico geneticista e quero estruturar o Google Ads e Maps para meu consultório."
+  },
+  {
+    slug: "cirurgia-bariatrica",
+    title: "Google Meu Negócio para Cirurgia Bariátrica | Leonardo Brasil",
+    description: "Coloque seu negócio de Cirurgia Bariátrica no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Cirurgia Bariátrica",
+    h1: "Sua empresa de Cirurgia Bariátrica fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Atraia pacientes particulares e de alta consideração para avaliação pré-operatória de cirurgia bariátrica, metabólica e acompanhamento clínico com total conformidade ao CFM.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Cirurgia Bariátrica",
+    waMessage: "Olá, Leonardo! Atuo com cirurgia bariátrica e quero estruturar a captação ética de pacientes no Google."
+  },
+  {
     slug: "pocos-artesianos",
     title: "Google Meu Negócio para Poços Artesianos | Leonardo Brasil",
     description: "Coloque seu negócio de Poços Artesianos no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",

@@ -13,6 +13,86 @@
 }
 
 export const BLOG_POSTS: BlogPost[] = [  {
+    slug: "como-definir-orcamento-de-teste-e-escala-no-google-ads-para-servicos-locais",
+    title: "Orçamento de Teste vs Escala no Google Ads Local: Quanto Investir para Ter Dados Reais Sem Desperdício",
+    excerpt: "Dividir uma verba pequena entre dezenas de campanhas trava o algoritmo. Veja como concentrar o investimento inicial nos serviços de maior margem.",
+    date: "2026-12-08",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: "Uma dúvida recorrente de clínicas, escritórios e prestadores de serviços é quanto investir inicialmente no **Google Ads**. Mais importante do que o valor absoluto é garantir que a verba diária seja suficiente para gerar volume mínimo de cliques qualificados por campanha.\n\n---\n\n## Regra Prática para Orçamento Inicial e Escala\n\n1. **Concentre nos Serviços Carro-Chefe:** Em vez de abrir 8 campanhas com R$ 15/dia cada, comece com 1 ou 2 serviços de maior ticket e demanda comprovada na sua cidade.\n2. **Garanta Cliques Suficientes por Dia:** Calcule o CPC médio da região e garanta orçamento diário para gerar pelo menos 8 a 15 cliques qualificados por dia na fase de validação.\n3. **Escale Somente Após Validar Qualidade no WhatsApp:** Aumente a verba em 20% a 30% por ciclo apenas nas campanhas que já geram conversas qualificadas e agendamentos reais."
+  },
+  {
+    slug: "como-usar-avaliacoes-com-fotos-e-servicos-no-google-meu-negocio",
+    title: "Avaliações com Fotos e Menção aos Serviços no Google Meu Negócio: Por Que Isso Impulsiona o Top 3",
+    excerpt: "Comentários de clientes que citam o serviço realizado e a cidade reforçam a relevância semântica do perfil no algoritmo local do Google Maps.",
+    date: "2026-12-08",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "pillar",
+    content: "Ter dezenas de avaliações 5 estrelas apenas sem texto ajuda, mas **avaliações detalhadas** — onde o cliente descreve o atendimento recebido, o serviço executado e inclui uma foto legítima quando aplicável — geram um impacto muito maior no **Google Maps**.\n\n---\n\n## Como Incentivar Avaliações Ricas Sem Violar Políticas do Google\n\n* **Peça no Momento de Maior Satisfação:** Envie o link direto de avaliação pelo WhatsApp logo após a conclusão bem-sucedida do atendimento ou entrega do projeto.\n* **Oriente com Naturalidade (Sem Roteiro Engessado):** Convide o cliente a contar brevemente qual serviço realizou e como foi a experiência com a equipe — nunca ofereça descontos ou brindes em troca de nota.\n* **Responda Com Contexto Local:** Ao agradecer, mencione de forma natural o serviço prestado e o bairro ou cidade da unidade para reforçar coerência semântica."
+  },
+  {
+    slug: "como-estruturar-pagina-de-obrigado-e-eventos-whatsapp-no-google-ads",
+    title: "Eventos de Conversão no WhatsApp para Google Ads: O Que Mensurar Além do Clique no Botão",
+    excerpt: "Configurar eventos limpos e diferenciar clique inicial de lead qualificado melhora drasticamente o aprendizado do algoritmo do Google Ads.",
+    date: "2026-12-08",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "pillar",
+    content: "O algoritmo do **Google Ads** aprende com os sinais de conversão que você envia de volta. Quando qualquer clique acidental no ícone do WhatsApp conta como conversão primária, o sistema passa a buscar mais usuários curiosos e menos compradores reais.\n\n---\n\n## Boas Práticas de Mensuração para Negócios Locais\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para otimizar conversões no funil site-WhatsApp:  \n> 1. **Dispare o evento de conversão com parâmetros claros** (origem, página de serviço e intenção).  \n> 2. **Use ações secundárias para microinterações** (scroll, clique em telefone) e reserve a conversão principal para contatos reais iniciados ou formulários enviados.  \n> 3. **Cruze semanalmente os dados com o atendimento** para validar se o custo por cliente fechado está caindo."
+  },
+  {
+    slug: "google-ads-e-maps-para-pisos-industriais-e-topografia-b2b",
+    title: "Google Ads e Maps para Engenharia B2B (Pisos Industriais e Topografia): Como Filtrar Obras de Alto Valor",
+    excerpt: "Empresas de piso epóxi e topografia perdem dinheiro quando atendem pedidos domésticos ou amadores. Veja como qualificar contratos B2B antes do orçamento.",
+    date: "2026-12-08",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "No mercado de **engenharia e serviços técnicos B2B** — como aplicação de pisos industriais epóxi/uretano e levantamentos topográficos com drone —, um único contrato fechado paga meses de tráfego pago, desde que o funil filtre o pequeno varejo.\n\n---\n\n## Como Separar Projetos B2B de Pedidos Domésticos\n\n1. **Palavras-Chave de Escala Industrial e Corporativa:** Priorize termos como *piso epóxi galpão logístico*, *piso uretano indústria alimentícia*, *levantamento planialtimétrico obra* e *georreferenciamento INCRA*.\n2. **Lista Negativa Contra Varejo:** Bloqueie *tinta epóxi lata*, *pintar banheiro*, *drone brinquedo* e *curso grátis*.\n3. **Triagem Técnica no WhatsApp:** Solicite logo na primeira resposta a cidade da obra/planta e a metragem aproximada (em m² ou hectares) para priorizar orçamentos viáveis."
+  },
+  {
+    slug: "google-ads-para-compliance-corporativo-e-direito-maritimo-oab",
+    title: "Google Ads para Advocacia Corporativa (Compliance, LGPD e Marítimo): Como Atrair Empresas na OAB",
+    excerpt: "Nichos jurídicos empresariais exigem filtragem cirúrgica contra estudantes e modelos gratuitos em PDF, mantendo sobriedade total ao Provimento 205/2021.",
+    date: "2026-12-08",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Escritórios especializados em **Compliance Corporativo, LGPD e Direito Marítimo** lidam com contratos de alto valor e clientes empresariais, mas desperdiçam verba quando deixam buscas acadêmicas entrarem na campanha.\n\n---\n\n## Filtros Essenciais para Advocacia Empresarial no Google Ads\n\n* **Exclusão de Conteúdo Acadêmico e Modelos:** Negative termos como *pdf*, *resumo*, *tcc*, *curso grátis*, *modelo política de privacidade* e *vaga jurídico*.\n* **Segmentação por Polos Empresariais e Portuários:** Concentre a entrega em distritos corporativos, zonas industriais e complexos portuários onde os decisores atuam.\n* **Sobriedade Exigida pela OAB:** Redija anúncios informativos destacando a área de atuação técnica do escritório, sem promessas de êxito ou apelos comerciais."
+  },
+  {
+    slug: "google-meu-negocio-para-hospitais-veterinarios-24h-emergencia-local",
+    title: "Google Meu Negócio e Ads para Hospitais Veterinários 24h: Como Dominar Buscas de Emergência",
+    excerpt: "Em urgências veterinárias, o tutor decide em segundos. Veja como configurar horários 24h, extensões de chamada e exclusões para evitar tráfego de banho e tosa.",
+    date: "2026-12-08",
+    author: "Leonardo Brasil",
+    category: "Google Meu Negócio",
+    clusterType: "satellite",
+    content: "Quando um pet passa mal à noite ou sofre um acidente, o tutor não compara dez sites: ele abre o **Google Maps** ou pesquisa *\"hospital veterinário aberto agora\"* e clica no primeiro resultado que transmite confiança e atendimento imediato.\n\n---\n\n## Checklist de Alta Conversão para Plantão Veterinário 24h\n\n1. **Categoria e Horário Verificados:** Configure o Perfil da Empresa com categoria principal correta (*Hospital veterinário*) e horário *\"Aberto 24 horas\"* apenas se houver plantão presencial real.\n2. **Extensões de Ligação e Local no Google Ads:** Facilite o toque direto no telefone e o traçado de rota pelo celular em buscas de madrugada e fins de semana.\n3. **Blindagem de Termos Negativos:** Bloqueie buscas por *hospital público gratuito*, *ong*, *ração* e *banho e tosa barato* para preservar a verba para emergências, internações e cirurgias."
+  },
+  {
+    slug: "google-ads-para-laboratorios-de-analises-clinicas-exames-particulares",
+    title: "Google Ads para Laboratórios de Análises Clínicas: Como Captar Coletas Particulares e Domiciliares",
+    excerpt: "Aprenda a evitar cliques de pacientes buscando apenas baixar resultados antigos e foque a verba em novos exames, check-ups e toxicológico.",
+    date: "2026-12-08",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Um dos maiores ralos de verba em **Google Ads para laboratórios de análises clínicas** acontece quando o anúncio aparece para quem já fez o exame e está apenas digitando o nome do laboratório ou \"resultado de exame online\".\n\n---\n\n## Como Estruturar Campanhas Lucrativas para Laboratórios\n\n* **Negativação de Portal de Resultados:** Exclua palavras como *ver resultado*, *login paciente*, *baixar laudo* e *imprimir exame*.\n* **Campanhas por Frente de Receita:** Separe **coleta domiciliar**, **painéis de check-up particular** e **exame toxicológico**, cada qual com anúncio e WhatsApp direto.\n* **Sinergia com o Google Meu Negócio:** Mantenha os horários de coleta matinal e abertura aos sábados atualizados em todas as unidades no Google Maps."
+  },
+  {
+    slug: "google-ads-para-cirurgia-bariatrica-captacao-etica-cfm",
+    title: "Google Ads para Cirurgia Bariátrica e Metabólica: Como Atrair Pacientes Particulares Dentro do CFM",
+    excerpt: "Estruture campanhas éticas para avaliação cirúrgica e equipe multidisciplinar, bloqueando buscas por receitas caseiras e medicamentos sem prescrição.",
+    date: "2026-12-08",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Pacientes que consideram **cirurgia bariátrica ou metabólica** pesquisam extensivamente por credibilidade médica, equipe multidisciplinar e segurança hospitalar antes de agendar uma consulta. No **Google Ads**, o segredo está em separar quem busca orientação médica séria de quem procura atalhos perigosos.\n\n---\n\n## Diretrizes de Campanha e Ética Médica\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para captar pacientes de cirurgia bariátrica com ética pela Resolução CFM nº 2.336/2023:  \n> 1. **Foque em termos de avaliação clínica** (*cirurgião bariátrico especialista*, *avaliação cirurgia metabólica*).  \n> 2. **Negative termos não clínicos** como *remédio sem receita*, *chá para emagrecer*, *sus fila* e *dieta milagrosa*.  \n> 3. **Direcione para uma página informativa** destacando CRM/RQE do cirurgião, suporte nutricional e psicológico e canal direto no WhatsApp para agendamento."
+  },
+  {
     slug: "como-fazer-follow-up-no-whatsapp-para-orcamentos-do-google-sem-parecer-insistente",
     title: "Follow-up no WhatsApp para Leads do Google: Como Retomar Orçamentos Abertos Sem Parecer Insistente",
     excerpt: "Grande parte das vendas de serviços locais acontece após o segundo ou terceiro contato. Veja uma cadência educada e consultiva para fechar mais orçamentos.",

@@ -15,6 +15,62 @@ interface CityMeta {
 }
 
 const CITIES_METADATA: Record<string, CityMeta> = {
+  "camacari": {
+    name: "Camaçari",
+    state: "Bahia",
+    uf: "BA",
+    regiao: "no maior polo industrial, petroquímico e de serviços B2B da Região Metropolitana de Salvador",
+    descriptionSnippet: "em Camaçari e na Região Metropolitana de Salvador (BA)",
+  },
+  "aparecida-de-goiania": {
+    name: "Aparecida de Goiânia",
+    state: "Goiás",
+    uf: "GO",
+    regiao: "no segundo maior polo industrial, logístico e populacional da Região Metropolitana de Goiânia",
+    descriptionSnippet: "em Aparecida de Goiânia e Grande Goiânia (GO)",
+  },
+  "varginha": {
+    name: "Varginha",
+    state: "Minas Gerais",
+    uf: "MG",
+    regiao: "no principal polo logístico, aduaneiro, médico e comercial do Sul de Minas Gerais",
+    descriptionSnippet: "em Varginha e no Sul de Minas Gerais",
+  },
+  "nova-friburgo": {
+    name: "Nova Friburgo",
+    state: "Rio de Janeiro",
+    uf: "RJ",
+    regiao: "no maior polo industrial, médico e comercial do Centro-Norte da Região Serrana fluminense",
+    descriptionSnippet: "em Nova Friburgo e Região Serrana (RJ)",
+  },
+  "itu": {
+    name: "Itu",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "em um dos principais polos residenciais de alto padrão, industriais e de serviços do eixo Sorocaba-Campinas",
+    descriptionSnippet: "em Itu, Salto e região (SP)",
+  },
+  "botucatu": {
+    name: "Botucatu",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no importante polo médico-universitário, aeronáutico e tecnológico do centro-oeste paulista",
+    descriptionSnippet: "em Botucatu e região centro-oeste de São Paulo",
+  },
+  "lages": {
+    name: "Lages",
+    state: "Santa Catarina",
+    uf: "SC",
+    regiao: "no maior polo médico, florestal, universitário e empresarial da Serra Catarinense",
+    descriptionSnippet: "em Lages e na Serra Catarinense (SC)",
+  },
+  "rio-grande": {
+    name: "Rio Grande",
+    state: "Rio Grande do Sul",
+    uf: "RS",
+    regiao: "no principal polo portuário, naval, universitário e de serviços da Zona Sul do Rio Grande do Sul",
+    descriptionSnippet: "em Rio Grande e na Zona Sul Gaúcha (RS)",
+  },
   "imperatriz": {
     name: "Imperatriz",
     state: "Maranhão",

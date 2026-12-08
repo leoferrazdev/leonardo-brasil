@@ -20,6 +20,298 @@ export interface GoogleAdsNicheConfig {
 }
 
 export const GOOGLE_ADS_NICHES: Record<string, GoogleAdsNicheConfig> = {
+  "topografia-e-georreferenciamento": {
+    "slug": "topografia-e-georreferenciamento",
+    "nome": "Empresas de Topografia, Drone e Georreferenciamento",
+    "badge": "Google Ads · Topografia & Georreferenciamento",
+    "headline": "Google Ads e Maps para Empresas de Topografia, Aerofotogrametria com Drone e Georreferenciamento",
+    "subheadline": "Feche contratos com construtoras, loteadoras, produtores rurais e cartórios para levantamento planialtimétrico, georreferenciamento INCRA e mapeamento com LiDAR/drone.",
+    "campaignFocus": "Georreferenciamento de imóveis rurais e urbanos + Levantamento planialtimétrico + Mapeamento com drone",
+    "typicalIntent": "Engenheiros, proprietários rurais e incorporadoras com prazos cartoriais ou início de obra",
+    "bottomFunnelKeywords": [
+      "empresa de topografia e georreferenciamento perto de mim",
+      "orçamento levantamento planialtimétrico terreno",
+      "georreferenciamento incra imóvel rural empresa",
+      "mapeamento com drone aerofotogrametria orçamento",
+      "topógrafo para loteamento e usucapião"
+    ],
+    "negativeKeywords": [
+      "curso de topografia grátis",
+      "vaga topógrafo",
+      "aparelho estação total usado",
+      "o que é topografia definição",
+      "drone brinquedo"
+    ],
+    "deliverables": [
+      "Campanhas separadas entre topografia urbana/obras (planialtimétrico, locação, usucapião) e georreferenciamento rural/INCRA",
+      "Negativação de cursos técnicos, vagas de trabalho e venda de drones recreativos",
+      "Otimização do Perfil da Empresa no Google Maps com foco em cobertura regional e equipamentos de precisão (RTK/LiDAR)",
+      "Qualificação rápida no WhatsApp coletando município, área em m² ou hectares e finalidade do levantamento"
+    ],
+    "faqs": [
+      {
+        "q": "É possível separar demandas de lotes urbanos pequenos de grandes áreas rurais e loteamentos?",
+        "a": "Sim. Criamos grupos específicos para georreferenciamento rural, obras civis e aerofotogrametria, ajustando a segmentação geográfica para as regiões onde sua equipe atua."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Temos empresa de topografia e georreferenciamento e queremos captar mais contratos pelo Google."
+  },
+  "pisos-industriais-epoxi": {
+    "slug": "pisos-industriais-epoxi",
+    "nome": "Empresas de Pisos Industriais, Epóxi e Uretano",
+    "badge": "Google Ads · Pisos Industriais & Epóxi",
+    "headline": "Google Ads e Google Meu Negócio para Empresas de Pisos Industriais e Revestimentos Epóxi",
+    "subheadline": "Gere orçamentos B2B de galpões logísticos, indústrias alimentícias, farmacêuticas e estacionamentos que precisam de piso epóxi, uretano argamassado ou lapidação de concreto.",
+    "campaignFocus": "Revestimentos epóxi e PU uretano + Lapidação e recuperação de pisos industriais de alta metragem",
+    "typicalIntent": "Engenheiros de obra, compradores industriais e gerentes de planta buscando empresa executora qualificada",
+    "bottomFunnelKeywords": [
+      "empresa aplicação piso epóxi industrial perto de mim",
+      "piso uretano argamassado indústria alimentícia orçamento",
+      "lapidação e polimento de piso industrial concreto",
+      "recuperação de piso de galpão logístico",
+      "empresa piso industrial alto desempenho b2b"
+    ],
+    "negativeKeywords": [
+      "tinta epóxi lata leroy",
+      "porcelanato líquido residencial barato",
+      "como pintar chão sala",
+      "vaga pedreiro",
+      "tinta banheiro"
+    ],
+    "deliverables": [
+      "Campanhas B2B focadas em grandes metragens (indústrias, centros de distribuição, hospitais e garagens)",
+      "Negativação rigorosa de tinta epóxi em lata de varejo e pequenas reformas domésticas de banheiro ou cozinha",
+      "Google Meu Negócio com portfólio de obras industriais, equipamentos de fresagem e regiões atendidas",
+      "Triagem no WhatsApp solicitando metragem em m², tipo de tráfego e cidade da planta industrial"
+    ],
+    "faqs": [
+      {
+        "q": "Como evitar leads pedindo orçamento para pintar apenas um banheiro ou cozinha residencial?",
+        "a": "Negativamos termos domésticos ('banheiro', 'cozinha', 'box', 'tinta em lata') e estruturamos os anúncios explicitando atendimento para galpões, indústrias e grandes áreas."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Executamos pisos industriais e revestimentos epóxi e queremos gerar mais orçamentos B2B no Google."
+  },
+  "direito-maritimo-portuario": {
+    "slug": "direito-maritimo-portuario",
+    "nome": "Advogados de Direito Marítimo e Portuário",
+    "badge": "Google Ads · Direito Marítimo",
+    "headline": "Google Ads e Google Maps para Escritórios de Direito Marítimo, Portuário e Aduaneiro",
+    "subheadline": "Atraia importadores, exportadores, operadores portuários e empresas de logística que necessitam de assessoria jurídica especializada em comércio marítimo e cargas.",
+    "campaignFocus": "Demurrage de contêineres + Contratos marítimos e portuários + Sinistros de carga",
+    "typicalIntent": "Empresas de logística, armadores e importadores com demandas urgentes e de alto valor econômico",
+    "bottomFunnelKeywords": [
+      "advogado direito marítimo e portuário especialista",
+      "escritório advocacia demurrage de contêiner",
+      "assessoria jurídica logística portuária e cargas",
+      "advogado sinistro marítimo e seguro carga",
+      "consultoria jurídica contratos afretamento marítimo"
+    ],
+    "negativeKeywords": [
+      "concurso marinha do brasil",
+      "vaga aquaviário",
+      "curso direito marítimo pdf",
+      "tabela maré",
+      "porto turístico"
+    ],
+    "deliverables": [
+      "Segmentação estratégica para polos portuários, zonas industriais e centros logísticos do Brasil",
+      "Campanhas por frente técnica: demurrage/detention, regulação portuária e contencioso de transporte marítimo",
+      "Negativação de concursos da Marinha, vagas operacionais e conteúdos acadêmicos",
+      "Direcionamento sóbrio para contato direto da diretoria jurídica no WhatsApp"
+    ],
+    "regulatoryNote": "Conforme o Provimento 205/2021 do CFOAB: publicidade estritamente informativa e técnica.",
+    "faqs": [
+      {
+        "q": "Funciona segmentar apenas para cidades portuárias ou para importadores em todo o Brasil?",
+        "a": "Combinamos presença local nos principais complexos portuários com segmentação para polos industriais importadores e exportadores que operam via porto."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Nosso escritório atua com Direito Marítimo e Portuário e queremos captar demandas corporativas pelo Google."
+  },
+  "direito-compliance-corporativo": {
+    "slug": "direito-compliance-corporativo",
+    "nome": "Advogados de Compliance Corporativo e LGPD",
+    "badge": "Google Ads · Compliance Corporativo",
+    "headline": "Google Ads e Maps para Escritórios de Compliance Corporativo, Governança e LGPD",
+    "subheadline": "Posicione seu escritório para atender diretorias, conselhos e departamentos jurídicos em programas de integridade, adequação à LGPD e investigações internas.",
+    "campaignFocus": "Programas de Compliance + Adequação LGPD empresarial + Due Diligence corporativa",
+    "typicalIntent": "Empresas médias e grandes buscando consultoria jurídica especializada com sobriedade técnica",
+    "bottomFunnelKeywords": [
+      "consultoria jurídica compliance corporativo empresa",
+      "advogado especialista em lgpd adequação empresarial",
+      "escritório implantação programa de integridade",
+      "auditoria jurídica due diligence corporativa",
+      "assessoria jurídica canal de denúncias empresa"
+    ],
+    "negativeKeywords": [
+      "curso compliance gratuito",
+      "modelo política privacidade grátis",
+      "vaga analista lgpd",
+      "pdf lei lgpd",
+      "certificado grátis"
+    ],
+    "deliverables": [
+      "Campanhas B2B focadas em projetos de integridade, Lei Anticorrupção, LGPD e due diligence de fornecedores",
+      "Negativação de estudantes, vagas corporativas e buscas por modelos gratuitos de política de privacidade",
+      "Copy institucional sóbria e informativa em total conformidade com o Provimento 205/2021 da OAB",
+      "Canal direto para agendamento de reunião executiva via WhatsApp corporativo"
+    ],
+    "regulatoryNote": "Em estrita observância ao Provimento 205/2021 do CFOAB: comunicação jurídica informativa, sóbria e sem mercantilização.",
+    "faqs": [
+      {
+        "q": "Como filtrar empresas reais e evitar estudantes buscando material sobre LGPD?",
+        "a": "Utilizamos palavras-chave de contratação B2B ('consultoria empresarial', 'escritório especialista') e excluímos termos acadêmicos como 'pdf', 'resumo', 'curso' e 'tcc'."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo com Compliance e LGPD para empresas e quero estruturar nossa presença no Google dentro das regras da OAB."
+  },
+  "veterinaria-hospital-24h": {
+    "slug": "veterinaria-hospital-24h",
+    "nome": "Hospitais Veterinários 24h e Clínicas Especializadas",
+    "badge": "Google Ads · Hospital Veterinário 24h",
+    "headline": "Google Ads e Google Maps para Hospitais Veterinários 24h e Especialidades",
+    "subheadline": "Esteja no topo do Google no exato segundo em que tutores buscam pronto atendimento 24 horas, cirurgias veterinárias, internação e exames de imagem.",
+    "campaignFocus": "Pronto-socorro veterinário 24h + Especialidades e cirurgias + Google Maps Local",
+    "typicalIntent": "Urgência imediata com necessidade de rota rápida, telefone ativo e plantão confirmado",
+    "bottomFunnelKeywords": [
+      "hospital veterinário 24 horas perto de mim",
+      "pronto socorro veterinário aberto agora",
+      "clínica veterinária internação e cirurgia",
+      "ortopedista e cardiologista veterinário consulta",
+      "ultrassom e raio x veterinário atendimento"
+    ],
+    "negativeKeywords": [
+      "hospital veterinário público gratuito",
+      "ong adoção grátis",
+      "banho e tosa barato",
+      "ração promoção",
+      "vaga auxiliar"
+    ],
+    "deliverables": [
+      "Campanhas de alta urgência com programação horária para plantão noturno, fins de semana e feriados",
+      "Extensões de chamada e local no Google Maps para acelerar rota de GPS e ligação direta",
+      "Negativação rigorosa de hospitais públicos gratuitos, ONGs e buscas por ração ou banho e tosa",
+      "Atendimento ágil via WhatsApp e telefone para triagem imediata do quadro do pet"
+    ],
+    "faqs": [
+      {
+        "q": "Vale a pena anunciar em horários de madrugada para pronto-socorro veterinário?",
+        "a": "Sim. Durante a madrugada a concorrência diminui e o tutor com emergência decide imediatamente pelo hospital que aparece no topo com telefone e endereço claros."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Temos um hospital veterinário e queremos captar mais atendimentos e cirurgias pelo Google."
+  },
+  "laboratorio-analises-clinicas": {
+    "slug": "laboratorio-analises-clinicas",
+    "nome": "Laboratórios de Análises Clínicas e Exames",
+    "badge": "Google Ads · Análises Clínicas",
+    "headline": "Google Ads e Google Meu Negócio para Laboratórios de Análises Clínicas",
+    "subheadline": "Aumente o fluxo de coletas particulares, check-ups laboratoriais, exames toxicológicos e atendimento domiciliar dominando o Top 3 do Google Maps na sua cidade.",
+    "campaignFocus": "Google Maps por bairro e unidade + Pesquisa de exames particulares e coleta domiciliar",
+    "typicalIntent": "Pacientes com pedido médico buscando laboratório confiável, próximo e com entrega rápida de laudos",
+    "bottomFunnelKeywords": [
+      "laboratório de análises clínicas perto de mim",
+      "exame de sangue particular resultado rápido",
+      "coleta domiciliar laboratório exames",
+      "exame toxicológico cnh laboratório credenciado",
+      "check-up exames laboratoriais particular"
+    ],
+    "negativeKeywords": [
+      "posto de saúde gratuito",
+      "sus",
+      "vaga técnico laboratório",
+      "resultado exame login",
+      "curso biomedicina"
+    ],
+    "deliverables": [
+      "Otimização multiunidade no Google Maps com horários de coleta, estacionamento e diferenciais de atendimento",
+      "Campanhas de Google Ads separadas para coleta domiciliar, painéis de check-up e exames toxicológicos",
+      "Negativação de buscas por portais de resultados de concorrentes e vagas de emprego",
+      "Botão direto de WhatsApp para envio do pedido médico e orçamento imediato"
+    ],
+    "faqs": [
+      {
+        "q": "Como evitar que pacientes que já fizeram exame cliquem no anúncio apenas para baixar o resultado?",
+        "a": "Negativamos termos como 'resultado', 'login', 'portal do paciente' e 'laudo online', direcionando a verba para quem quer agendar ou cotar uma nova coleta."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Administro um laboratório de análises clínicas e quero ampliar nossas coletas particulares pelo Google."
+  },
+  "genetica-medica": {
+    "slug": "genetica-medica",
+    "nome": "Médicos Geneticistas e Clínicas de Genética Médica",
+    "badge": "Google Ads · Genética Médica",
+    "headline": "Google Ads e Maps para Médicos Geneticistas e Aconselhamento Genético",
+    "subheadline": "Conecte seu consultório a pacientes, famílias e médicos solicitantes que buscam avaliação genética clínica, oncogenética e painéis moleculares particulares.",
+    "campaignFocus": "Aconselhamento genético + Oncogenética + Doenças raras e medicina de precisão",
+    "typicalIntent": "Pacientes com histórico familiar ou encaminhamento buscando médico geneticista qualificado",
+    "bottomFunnelKeywords": [
+      "médico geneticista particular perto de mim",
+      "clínica de aconselhamento genético consulta",
+      "especialista em oncogenética consulta médica",
+      "médico genética clínica avaliação doenças raras",
+      "consulta geneticista reprodutiva particular"
+    ],
+    "negativeKeywords": [
+      "teste ancestralidade barato",
+      "dna paternidade gratuito",
+      "sus",
+      "curso biologia genética",
+      "apostila"
+    ],
+    "deliverables": [
+      "Segmentação por frentes clínicas: oncogenética, genética reprodutiva, pediátrica e doenças raras",
+      "Exclusão de buscas por testes recreativos de ancestralidade e exames populares de paternidade",
+      "Presença no Google Maps transmitindo rigor científico e facilidade de agendamento presencial ou telemedicina",
+      "Triagem consultiva no WhatsApp para organizar laudos prévios antes da consulta médica"
+    ],
+    "regulatoryNote": "Conforme a Resolução CFM nº 2.336/2023: comunicação técnica, informativa e sem promessas diagnósticas.",
+    "faqs": [
+      {
+        "q": "Como evitar cliques de pessoas buscando apenas testes recreativos de DNA?",
+        "a": "Aplicamos palavras-chave específicas de consulta médica e aconselhamento genético clínico, negativando termos de testes comerciais de ancestralidade e kits populares."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou médico geneticista e quero estruturar o Google Ads e Maps para meu consultório."
+  },
+  "cirurgia-bariatrica": {
+    "slug": "cirurgia-bariatrica",
+    "nome": "Cirurgiões Bariátricos e Clínicas Metabólicas",
+    "badge": "Google Ads · Cirurgia Bariátrica",
+    "headline": "Google Ads e Google Meu Negócio para Cirurgiões Bariátricos e Equipes Multidisciplinares",
+    "subheadline": "Atraia pacientes particulares e de alta consideração para avaliação pré-operatória de cirurgia bariátrica, metabólica e acompanhamento clínico com total conformidade ao CFM.",
+    "campaignFocus": "Consultas de avaliação bariátrica e metabólica + Rede de Pesquisa por procedimento + Google Maps Local",
+    "typicalIntent": "Pacientes pesquisando segurança cirúrgica, equipe multidisciplinar e avaliação médica particular",
+    "bottomFunnelKeywords": [
+      "cirurgião bariátrico especialista perto de mim",
+      "clínica de cirurgia bariátrica particular",
+      "consulta avaliação cirurgia metabólica médico",
+      "cirurgia bariátrica por videolaparoscopia especialista",
+      "equipe multidisciplinar cirurgia bariátrica"
+    ],
+    "negativeKeywords": [
+      "sus fila",
+      "gratuito",
+      "remédio para emagrecer sem receita",
+      "chá emagrecedor",
+      "dieta milagrosa"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas para avaliação cirúrgica bariátrica e metabólica com rigor ético médico",
+      "Negativação agressiva de termos sobre fórmulas caseiras, suplementos e atendimentos gratuitos",
+      "Otimização do Perfil da Empresa no Google Maps destacando corpo clínico, RQE e infraestrutura hospitalar",
+      "Fluxo de atendimento no WhatsApp para triagem inicial e agendamento de consulta presencial"
+    ],
+    "regulatoryNote": "Em estrita observância à Resolução CFM nº 2.336/2023: publicidade médica informativa, ética e sem promessas de resultado estético ou perda de peso garantida.",
+    "faqs": [
+      {
+        "q": "Como posicionar uma clínica de cirurgia bariátrica no Google mantendo conformidade com o CFM?",
+        "a": "Os anúncios e a página de destino apresentam informações objetivas sobre a especialidade, formação médica (CRM/RQE) e etapas da avaliação multidisciplinar, sem sensacionalismo."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo com cirurgia bariátrica e quero estruturar a captação ética de pacientes no Google."
+  },
   "pocos-artesianos": {
     "slug": "pocos-artesianos",
     "nome": "Empresas de Perfuração e Manutenção de Poços Artesianos",
