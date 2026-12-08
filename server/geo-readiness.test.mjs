@@ -186,3 +186,11 @@ test('P4 Google Ads silo, interactive audits, niche hubs and global Organization
   const gmnNicheHub = readRepoFile('src/pages/GoogleMeuNegocioNicheHub.tsx');
   assert.ok(gmnNicheHub.includes('/criacao-de-sites'), 'GoogleMeuNegocioNicheHub must link to /criacao-de-sites');
 });
+
+test('SeoHead links official Google Maps Business Profile in sameAs and hasMap', () => {
+  const seoHead = readRepoFile('src/components/SeoHead.tsx');
+  const mapsUrl = 'https://www.google.com/maps/place/Leonardo+Brasil/data=!4m2!3m1!1s0x0:0x89fa33f1fdc3266c';
+  assert.ok(seoHead.includes('hasMap'), 'SeoHead ProfessionalService must include hasMap');
+  assert.ok(seoHead.includes(mapsUrl), 'SeoHead must include canonical Google Maps profile URL');
+  assert.ok(seoHead.includes('https://share.google/Qgs86jtxDPcVOUNi0'), 'SeoHead must include official share.google URL');
+});
