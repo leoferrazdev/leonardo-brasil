@@ -101,6 +101,27 @@ export function Footer() {
                   Especialista vs Agência Google Ads
                 </Link>
               </li>
+              <li className="pt-2 text-text font-semibold">Criação de Sites &amp; LPs:</li>
+              <li>
+                <Link to="/criacao-de-sites" className="hover:text-accent transition-colors font-medium text-text">
+                  Criação de Sites Profissionais
+                </Link>
+              </li>
+              <li>
+                <Link to="/criacao-de-landing-page" className="hover:text-accent transition-colors">
+                  Landing Page para Google Ads
+                </Link>
+              </li>
+              <li>
+                <Link to="/site-para-negocios-locais" className="hover:text-accent transition-colors">
+                  Site para Negócios Locais
+                </Link>
+              </li>
+              <li>
+                <Link to="/criacao-de-site-e-google-ads" className="hover:text-gold transition-colors">
+                  Site + Google Ads + Maps
+                </Link>
+              </li>
               <li className="pt-2 text-text font-semibold">Google Ads por Nicho:</li>
               <li>
                 <Link to="/google-ads/dentistas" className="hover:text-accent transition-colors">Google Ads para Dentistas</Link>
@@ -338,6 +359,12 @@ export function Footer() {
             <Link to="/consultor-google-meu-negocio" className="hover:text-accent transition-colors">Consultor GMN</Link>
             <span className="text-line-strong">·</span>
             <Link to="/especialista-google-maps" className="hover:text-accent transition-colors">Especialista Maps</Link>
+            <span className="text-line-strong">·</span>
+            <Link to="/criacao-de-sites" className="hover:text-accent transition-colors font-medium text-text">Criação de Sites</Link>
+            <span className="text-line-strong">·</span>
+            <Link to="/criacao-de-landing-page" className="hover:text-accent transition-colors">Landing Page Ads</Link>
+            <span className="text-line-strong">·</span>
+            <Link to="/google-ads" className="hover:text-gold transition-colors font-medium text-gold">Google Ads</Link>
             <span className="text-line-strong">·</span>
             <Link to="/recuperar-perfil-suspenso-google" className="hover:text-red-400 text-red-400/90 transition-colors font-medium">Perfil Suspenso?</Link>
             <span className="text-line-strong">·</span>

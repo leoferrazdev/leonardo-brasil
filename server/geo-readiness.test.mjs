@@ -67,4 +67,29 @@ test('SeoHead links founder Person and includes new rescue services in hasOfferC
   assert.match(seoHead, /founder:\s*\{\s*"@id":\s*"https:\/\/leobrasil\.com\.br\/#person"\s*\}/);
   assert.ok(seoHead.includes('https://leobrasil.com.br/corrigir-localizacao-e-foto-google-maps'));
   assert.ok(seoHead.includes('https://leobrasil.com.br/nao-consigo-verificar-google-meu-negocio'));
+  assert.ok(seoHead.includes('https://leobrasil.com.br/criacao-de-sites'));
+  assert.ok(seoHead.includes('https://leobrasil.com.br/criacao-de-landing-page'));
+});
+
+test('Site creation pillar is exposed across llms, Home, Footer and uses AEO SpeakableSpecification', () => {
+  const llms = readRepoFile('public/llms.txt');
+  const llmsFull = readRepoFile('public/llms-full.txt');
+  const app = readRepoFile('src/App.tsx');
+  const footer = readRepoFile('src/components/Footer.tsx');
+  const siteLanding = readRepoFile('src/pages/CriacaoSitesLanding.tsx');
+  const engine = readRepoFile('scripts/daily-seo-engine.mjs');
+
+  for (const [label, content] of [
+    ['llms.txt', llms],
+    ['llms-full.txt', llmsFull],
+    ['App.tsx', app],
+    ['Footer.tsx', footer],
+  ]) {
+    assert.ok(content.includes('/criacao-de-sites'), `${label} must link to /criacao-de-sites`);
+    assert.ok(content.includes('/criacao-de-landing-page'), `${label} must link to /criacao-de-landing-page`);
+  }
+
+  assert.ok(siteLanding.includes('SpeakableSpecification'), 'CriacaoSitesLanding must include SpeakableSpecification');
+  assert.ok(siteLanding.includes('Resposta Direta'), 'CriacaoSitesLanding must include AEO Resposta Direta block');
+  assert.ok(engine.includes('ping-indexnow.mjs'), 'daily-seo-engine must integrate ping-indexnow.mjs');
 });

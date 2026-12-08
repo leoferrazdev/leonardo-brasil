@@ -506,16 +506,16 @@ export default function App() {
           </div>
         </section>
 
-        {/* ECOSSISTEMA DE SERVIÇOS: GOOGLE MEU NEGÓCIO + GOOGLE ADS */}
+        {/* ECOSSISTEMA DE SERVIÇOS: GOOGLE MEU NEGÓCIO + SITE PROFISSIONAL + GOOGLE ADS */}
         <section aria-labelledby="servicos-google" className="py-20 border-b border-line bg-ink">
           <div className="mx-auto max-w-6xl px-5">
             <div className="text-center max-w-2xl mx-auto mb-12">
               <span className="text-xs font-bold uppercase tracking-widest text-gold">Estrutura Completa de Aquisição no Google</span>
               <h2 id="servicos-google" className="text-3xl sm:text-4xl font-black tracking-tight mt-2">
-                Google Meu Negócio + Google Ads trabalhando juntos
+                Google Meu Negócio + Site Profissional + Google Ads trabalhando juntos
               </h2>
               <p className="mt-3 text-muted text-sm sm:text-base">
-                Escolha o serviço exato para a fase do seu negócio local — do orgânico no Google Maps até campanhas de alta intenção no Google Ads.
+                Escolha o serviço exato para a fase do seu negócio local — do orgânico no Google Maps e criação de site rápido até campanhas de alta intenção no Google Ads.
               </p>
             </div>
 
@@ -572,6 +572,33 @@ export default function App() {
                   <p className="mt-2 text-xs text-muted leading-relaxed">Ocupe dois espaços na 1ª tela: anúncio patrocinado com Extensão de Local + Top 3 orgânico do Google Maps.</p>
                 </div>
                 <span className="text-xs font-bold text-accent-300 mt-4">Ver estratégia híbrida →</span>
+              </Link>
+
+              <Link to="/criacao-de-sites" className="rounded-2xl border border-line bg-panel p-6 hover:border-accent transition-all group flex flex-col justify-between">
+                <div>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-accent-300">Site Oficial</span>
+                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-accent transition-colors">Criação de Sites Profissionais</h3>
+                  <p className="mt-2 text-xs text-muted leading-relaxed">Sites rápidos, código próprio, SEO Local com Schema.org e integração direta ao Google Meu Negócio e WhatsApp.</p>
+                </div>
+                <span className="text-xs font-bold text-accent mt-4">Ver criação de sites →</span>
+              </Link>
+
+              <Link to="/criacao-de-landing-page" className="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6 hover:border-emerald-400 transition-all group flex flex-col justify-between">
+                <div>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Alta Conversão</span>
+                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-emerald-300 transition-colors">Landing Page para Google Ads</h3>
+                  <p className="mt-2 text-xs text-muted leading-relaxed">Página dedicada para campanhas pagas, reduzindo o custo por clique e multiplicando pedidos de orçamento no WhatsApp.</p>
+                </div>
+                <span className="text-xs font-bold text-emerald-400 mt-4">Ver landing pages →</span>
+              </Link>
+
+              <Link to="/criacao-de-site-e-google-ads" className="rounded-2xl border border-gold/30 bg-panel p-6 hover:border-gold transition-all group flex flex-col justify-between">
+                <div>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-gold">Tripé Completo</span>
+                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-gold transition-colors">Site + Google Ads + Google Maps</h3>
+                  <p className="mt-2 text-xs text-muted leading-relaxed">Unifique os 3 pilares sob a mesma engenharia: presença no mapa, página rápida de conversão e tráfego comprador.</p>
+                </div>
+                <span className="text-xs font-bold text-gold mt-4">Ver tripé integrado →</span>
               </Link>
             </div>
           </div>

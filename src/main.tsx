@@ -23,6 +23,7 @@ const GoogleAdsLanding = lazy(() => import("./pages/GoogleAdsLanding"));
 const GoogleAdsEGmn = lazy(() => import("./pages/GoogleAdsEGmn"));
 const AuditoriaGoogleAds = lazy(() => import("./pages/AuditoriaGoogleAds"));
 const GoogleAdsNicheHub = lazy(() => import("./pages/GoogleAdsNicheHub"));
+const CriacaoSitesLanding = lazy(() => import("./pages/CriacaoSitesLanding"));
 const RecuperarPerfilSuspenso = lazy(() => import("./pages/RecuperarPerfilSuspenso"));
 const AuditoriaPerfilGoogle = lazy(() => import("./pages/AuditoriaPerfilGoogle"));
 const GoogleMeuNegocioMedicosCfm = lazy(() => import("./pages/GoogleMeuNegocioMedicosCfm"));
@@ -135,6 +136,12 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
             <Route path="/google-ads-e-google-meu-negocio" element={<GoogleAdsEGmn />} />
             <Route path="/auditoria-google-ads" element={<AuditoriaGoogleAds />} />
             <Route path="/google-ads/:nicho" element={<GoogleAdsNicheHub />} />
+
+            {/* Vertical 6: Criação de Sites & Landing Pages */}
+            <Route path="/criacao-de-sites" element={<CriacaoSitesLanding />} />
+            <Route path="/criacao-de-landing-page" element={<CriacaoSitesLanding />} />
+            <Route path="/site-para-negocios-locais" element={<CriacaoSitesLanding />} />
+            <Route path="/criacao-de-site-e-google-ads" element={<CriacaoSitesLanding />} />
 
             {/* Guias Estratégicos de SEO Local e Aquisição */}
             <Route path="/primeiro-lugar-no-google-2027" element={<PrimeiroLugarNoGoogle2027 />} />

@@ -24,6 +24,10 @@ const COMMERCIAL_ROUTES = [
   '/agencia-google-ads-negocios-locais',
   '/google-ads-e-google-meu-negocio',
   '/auditoria-google-ads',
+  '/criacao-de-sites',
+  '/criacao-de-landing-page',
+  '/site-para-negocios-locais',
+  '/criacao-de-site-e-google-ads',
 ];
 
 test('all GMN and Google Ads commercial routes and 27 niche hubs are registered in routes-manifest', () => {

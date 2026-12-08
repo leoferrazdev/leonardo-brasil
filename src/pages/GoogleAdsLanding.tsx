@@ -473,6 +473,20 @@ export default function GoogleAdsLanding() {
                 </p>
               </Link>
             </div>
+
+            <div className="mt-4">
+              <Link to="/criacao-de-landing-page" className="block rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-5 hover:border-emerald-400 transition-all group">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div>
+                    <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Conversão na Página de Destino</span>
+                    <h3 className="font-bold text-base text-text mt-1 group-hover:text-emerald-300">
+                      Landing Page para Google Ads — reduza o custo por lead com página rápida focada em WhatsApp
+                    </h3>
+                  </div>
+                  <span className="text-xs font-bold text-emerald-400 shrink-0">Conhecer Criação de Landing Page →</span>
+                </div>
+              </Link>
+            </div>
           </div>
         </section>
 

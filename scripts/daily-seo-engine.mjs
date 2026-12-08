@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -6745,6 +6746,30 @@ export async function runDailyEngine() {
     batchBlog: batchBlog.map(b => b.slug)
   });
   fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2), 'utf8');
+
+  const newUrls = [
+    ...batchNiches.map(n => `https://leobrasil.com.br/google-meu-negocio/${n.slug}`),
+    ...batchNiches.map(n => `https://leobrasil.com.br/google-ads/${n.slug}`),
+    ...batchCities.map(c => `https://leobrasil.com.br/cidades/${c.slug}`),
+    ...batchBlog.map(b => `https://leobrasil.com.br/blog/${b.slug}`)
+  ];
+
+  if (newUrls.length > 0) {
+    if (process.argv.includes('--ping-indexnow')) {
+      try {
+        execFileSync(
+          process.execPath,
+          [path.join(__dirname, 'ping-indexnow.mjs'), `--urls=${newUrls.join(',')}`],
+          { stdio: 'inherit' }
+        );
+      } catch (err) {
+        console.warn('⚠️ IndexNow não concluído agora (verifique se o deploy já está no ar):', err.message);
+      }
+    } else {
+      console.log(`📡 Para enviar as ${newUrls.length} novas URLs ao Bing/ChatGPT Search após o deploy, rode:`);
+      console.log(`npm run indexnow -- --urls=${newUrls.join(',')}`);
+    }
+  }
 
   console.log('🎉 Execução do Motor Diário de SEO concluída com sucesso!');
   return { batchNiches, batchCities, batchBlog };

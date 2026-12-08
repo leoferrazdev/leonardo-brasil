@@ -31,6 +31,7 @@ import GoogleAdsLanding from "./pages/GoogleAdsLanding";
 import GoogleAdsNicheHub from "./pages/GoogleAdsNicheHub";
 import GoogleAdsEGmn from "./pages/GoogleAdsEGmn";
 import AuditoriaGoogleAds from "./pages/AuditoriaGoogleAds";
+import CriacaoSitesLanding from "./pages/CriacaoSitesLanding";
 import RecuperarPerfilSuspenso from "./pages/RecuperarPerfilSuspenso";
 import AuditoriaPerfilGoogle from "./pages/AuditoriaPerfilGoogle";
 import GoogleMeuNegocioMedicosCfm from "./pages/GoogleMeuNegocioMedicosCfm";
@@ -107,6 +108,12 @@ export function render(url: string): { appHtml: string; head: string } {
           <Route path="/agencia-google-ads-negocios-locais" element={<GoogleAdsLanding />} />
           <Route path="/google-ads-e-google-meu-negocio" element={<GoogleAdsEGmn />} />
           <Route path="/auditoria-google-ads" element={<AuditoriaGoogleAds />} />
+
+          {/* Vertical 6: Criação de Sites & Landing Pages */}
+          <Route path="/criacao-de-sites" element={<CriacaoSitesLanding />} />
+          <Route path="/criacao-de-landing-page" element={<CriacaoSitesLanding />} />
+          <Route path="/site-para-negocios-locais" element={<CriacaoSitesLanding />} />
+          <Route path="/criacao-de-site-e-google-ads" element={<CriacaoSitesLanding />} />
 
           {/* Guias Estratégicos de SEO Local e Aquisição */}
           <Route path="/primeiro-lugar-no-google-2027" element={<PrimeiroLugarNoGoogle2027 />} />

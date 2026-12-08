@@ -124,11 +124,32 @@ export function SeoHead({
               "Google Meu Negócio para Dentistas (CFO)",
               "Google Meu Negócio para Médicos (CFM)",
               "Google Meu Negócio para Advogados (OAB)",
+              "Criação de Sites Profissionais para Negócios Locais",
+              "Criação de Landing Pages de Alta Conversão para Google Ads",
+              "Sites Otimizados para SEO Local e WhatsApp",
             ],
             hasOfferCatalog: {
               "@type": "OfferCatalog",
-              name: "Serviços de SEO Local, Google Meu Negócio e Google Ads",
+              name: "Serviços de SEO Local, Google Meu Negócio, Criação de Sites e Google Ads",
               itemListElement: [
+                {
+                  "@type": "Offer",
+                  itemOffered: {
+                    "@type": "Service",
+                    name: "Criação de Sites Profissionais para Negócios Locais",
+                    description: "Desenvolvimento de sites rápidos, otimizados para SEO Local, Google Meu Negócio e geração de contatos pelo WhatsApp.",
+                    url: "https://leobrasil.com.br/criacao-de-sites",
+                  },
+                },
+                {
+                  "@type": "Offer",
+                  itemOffered: {
+                    "@type": "Service",
+                    name: "Criação de Landing Page de Alta Conversão para Google Ads",
+                    description: "Páginas de destino rápidas focadas em reduzir o custo por clique e multiplicar leads no WhatsApp.",
+                    url: "https://leobrasil.com.br/criacao-de-landing-page",
+                  },
+                },
                 {
                   "@type": "Offer",
                   itemOffered: {
@@ -251,6 +272,9 @@ export function SeoHead({
               "Correção de Pino e Localização no Google Maps",
               "Recuperação de Perfil Suspenso no Google",
               "Conformidade CFO, CFM e OAB no Google",
+              "Criação de Sites Profissionais para Negócios Locais",
+              "Criação de Landing Pages de Alta Conversão para Google Ads",
+              "Sites Otimizados para SEO Local e WhatsApp",
             ],
           },
           {
