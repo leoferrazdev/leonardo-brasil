@@ -95,7 +95,15 @@
     "propriedade-intelectual",
     "direito-recuperacao-judicial",
     "manutencao-de-elevadores",
-    "terraplenagem-e-fundacoes"
+    "terraplenagem-e-fundacoes",
+    "oncologia-clinica",
+    "medicina-da-dor",
+    "medicina-do-sono",
+    "diagnostico-por-imagem",
+    "direito-civil-e-contratos",
+    "direito-de-transito",
+    "sistemas-de-incendio-avcb",
+    "pocos-artesianos"
   ],
   "publishedCityHubs": [
     "campinas",
@@ -193,7 +201,15 @@
     "sao-leopoldo",
     "itabuna",
     "sobral",
-    "santarem"
+    "santarem",
+    "sao-caetano-do-sul",
+    "aracatuba",
+    "pouso-alegre",
+    "sao-jose",
+    "toledo",
+    "santa-cruz-do-sul",
+    "sinop",
+    "imperatriz"
   ],
   "publishedBlogSlugs": [
     "como-funciona-o-leilao-do-google-ads-para-negocios-locais",
@@ -291,7 +307,15 @@
     "google-ads-para-manutencao-de-elevadores-como-fechar-contratos-com-condominios",
     "como-usar-utms-e-gclid-no-whatsapp-para-saber-quais-palavras-chave-geram-vendas",
     "como-estruturar-perguntas-frequentes-e-schema-faq-para-aparecer-mais-no-google",
-    "checklist-de-migracao-de-site-sem-perder-posicionamento-no-google-meu-negocio"
+    "checklist-de-migracao-de-site-sem-perder-posicionamento-no-google-meu-negocio",
+    "google-ads-para-clinicas-de-dor-e-medicina-do-sono-captacao-etica-cfm",
+    "google-ads-para-clinicas-de-diagnostico-por-imagem-exames-particulares",
+    "google-ads-para-advogados-de-transito-e-contratos-captacao-na-oab",
+    "google-ads-para-engenharia-contra-incendio-avcb-e-clcb-b2b",
+    "google-ads-e-maps-para-pocos-artesianos-como-qualificar-orcamentos-regionais",
+    "como-usar-correspondencia-de-frase-e-exata-no-google-ads-para-negocios-locais",
+    "como-otimizar-produtos-e-servicos-no-google-meu-negocio-para-aparecer-em-mais-buscas",
+    "como-fazer-follow-up-no-whatsapp-para-orcamentos-do-google-sem-parecer-insistente"
   ],
   "runs": [
     {
@@ -688,6 +712,39 @@
         "como-usar-utms-e-gclid-no-whatsapp-para-saber-quais-palavras-chave-geram-vendas",
         "como-estruturar-perguntas-frequentes-e-schema-faq-para-aparecer-mais-no-google",
         "checklist-de-migracao-de-site-sem-perder-posicionamento-no-google-meu-negocio"
+      ]
+    },
+    {
+      "timestamp": "2026-12-08T02:48:57.758Z",
+      "batchNiches": [
+        "oncologia-clinica",
+        "medicina-da-dor",
+        "medicina-do-sono",
+        "diagnostico-por-imagem",
+        "direito-civil-e-contratos",
+        "direito-de-transito",
+        "sistemas-de-incendio-avcb",
+        "pocos-artesianos"
+      ],
+      "batchCities": [
+        "sao-caetano-do-sul",
+        "aracatuba",
+        "pouso-alegre",
+        "sao-jose",
+        "toledo",
+        "santa-cruz-do-sul",
+        "sinop",
+        "imperatriz"
+      ],
+      "batchBlog": [
+        "google-ads-para-clinicas-de-dor-e-medicina-do-sono-captacao-etica-cfm",
+        "google-ads-para-clinicas-de-diagnostico-por-imagem-exames-particulares",
+        "google-ads-para-advogados-de-transito-e-contratos-captacao-na-oab",
+        "google-ads-para-engenharia-contra-incendio-avcb-e-clcb-b2b",
+        "google-ads-e-maps-para-pocos-artesianos-como-qualificar-orcamentos-regionais",
+        "como-usar-correspondencia-de-frase-e-exata-no-google-ads-para-negocios-locais",
+        "como-otimizar-produtos-e-servicos-no-google-meu-negocio-para-aparecer-em-mais-buscas",
+        "como-fazer-follow-up-no-whatsapp-para-orcamentos-do-google-sem-parecer-insistente"
       ]
     }
   ]

@@ -28344,6 +28344,38 @@
     {
       "slug": "terraplenagem-e-fundacoes",
       "nome": "Terraplenagem & Obras"
+    },
+    {
+      "slug": "oncologia-clinica",
+      "nome": "Oncologia Clínica"
+    },
+    {
+      "slug": "medicina-da-dor",
+      "nome": "Medicina da Dor"
+    },
+    {
+      "slug": "medicina-do-sono",
+      "nome": "Medicina do Sono"
+    },
+    {
+      "slug": "diagnostico-por-imagem",
+      "nome": "Diagnóstico por Imagem"
+    },
+    {
+      "slug": "direito-civil-e-contratos",
+      "nome": "Direito Civil & Contratos"
+    },
+    {
+      "slug": "direito-de-transito",
+      "nome": "Direito de Trânsito"
+    },
+    {
+      "slug": "sistemas-de-incendio-avcb",
+      "nome": "Incêndio & AVCB"
+    },
+    {
+      "slug": "pocos-artesianos",
+      "nome": "Poços Artesianos"
     }
   ]
 }

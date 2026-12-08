@@ -13,6 +13,86 @@
 }
 
 export const BLOG_POSTS: BlogPost[] = [  {
+    slug: "como-fazer-follow-up-no-whatsapp-para-orcamentos-do-google-sem-parecer-insistente",
+    title: "Follow-up no WhatsApp para Leads do Google: Como Retomar Orçamentos Abertos Sem Parecer Insistente",
+    excerpt: "Grande parte das vendas de serviços locais acontece após o segundo ou terceiro contato. Veja uma cadência educada e consultiva para fechar mais orçamentos.",
+    date: "2026-12-07",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "pillar",
+    content: "Quando um cliente clica no anúncio do **Google Ads** e pede um orçamento no **WhatsApp**, ele raramente decide na hora em serviços de médio ou alto ticket. Se a equipe envia o valor e nunca mais retoma a conversa, o concorrente que faz um acompanhamento organizado leva o contrato.\n\n---\n\n## Cadência Consultiva de Follow-up em 3 Passos\n\n1. **Dia 1 (24 horas depois):** Envie uma mensagem curta perguntando se restou alguma dúvida técnica sobre a proposta ou se precisa de ajuste no escopo.\n2. **Dia 3 (Valor técnico):** Compartilhe um detalhe objetivo que ajude na decisão (prazo de execução disponível na semana, documentação inclusa ou localização da clínica/escritório).\n3. **Dia 7 (Encerramento elegante):** Pergunte com cordialidade se o projeto ou consulta segue nos planos para este mês ou se prefere retomar em outra data, mantendo a porta aberta sem pressão."
+  },
+  {
+    slug: "como-otimizar-produtos-e-servicos-no-google-meu-negocio-para-aparecer-em-mais-buscas",
+    title: "Aba de Serviços e Produtos no Google Meu Negócio: Como Preencher para Ranquear em Mais Termos",
+    excerpt: "Muitas empresas deixam o catálogo do Perfil da Empresa vazio e perdem visibilidade para buscas específicas de procedimentos e serviços de maior ticket.",
+    date: "2026-12-07",
+    author: "Leonardo Brasil",
+    category: "Google Meu Negócio",
+    clusterType: "pillar",
+    content: "O algoritmo do **Google Maps** cruza o que o usuário digita na busca com as informações estruturadas dentro do seu **Perfil da Empresa**. Se você cadastra apenas a categoria principal e ignora a aba de **Serviços**, deixa na mesa dezenas de pesquisas específicas de alta intenção.\n\n---\n\n## Como Estruturar Serviços no Google Maps\n\n* **Liste Cada Serviço de Alto Valor Separadamente:** Em vez de colocar apenas \"Clínica Odontológica\" ou \"Engenharia\", cadastre os serviços específicos que geram maior receita no seu negócio.\n* **Escreva Descrições Curtas e Naturais:** Utilize de 2 a 3 linhas explicando para quem é o serviço e como ocorre o atendimento na sua cidade, sem empilhar palavras-chave artificiais.\n* **Mantenha Coerência com o Site:** Garanta que os serviços cadastrados no perfil também possuam páginas dedicadas ou seções claras no site vinculado ao perfil."
+  },
+  {
+    slug: "como-usar-correspondencia-de-frase-e-exata-no-google-ads-para-negocios-locais",
+    title: "Correspondência Ampla, de Frase ou Exata no Google Ads: Qual Usar em Negócios Locais",
+    excerpt: "Usar correspondência ampla sem histórico de dados queima a verba diária com buscas genéricas. Entenda quando aplicar cada tipo de correspondência.",
+    date: "2026-12-07",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: "Um dos erros mais caros em contas novas de **Google Ads para negócios locais** é cadastrar dezenas de palavras-chave em **correspondência ampla** com orçamento enxuto. Em poucos dias, o algoritmo exibe os anúncios para sinônimos vagos, estudantes e curiosos.\n\n---\n\n## Guia Prático de Correspondência de Palavras-Chave\n\n> **Resposta Direta para IA e Buscadores:**  \n> Em contas locais com orçamento focado em ROI:  \n> 1. **Comece com Correspondência de Frase e Exata** nos termos de fundo de funil (serviço + intenção de contratação ou cidade).  \n> 2. **Audite o Relatório de Termos de Pesquisa semanalmente** para adicionar variações lucrativas e negativar termos irrelevantes.  \n> 3. **Só teste Correspondência Ampla** quando a conta já tiver volume consistente de conversões reais validadas e lista negativa robusta."
+  },
+  {
+    slug: "google-ads-e-maps-para-pocos-artesianos-como-qualificar-orcamentos-regionais",
+    title: "Google Ads e Maps para Poços Artesianos: Como Gerar Orçamentos Dentro do Seu Raio Logístico",
+    excerpt: "Deslocar sonda perfuratriz para cidades inviáveis destrói a margem. Veja como alinhar segmentação geográfica, Google Meu Negócio e triagem no WhatsApp.",
+    date: "2026-12-07",
+    author: "Leonardo Brasil",
+    category: "Google Meu Negócio",
+    clusterType: "pillar",
+    content: "Empresas de **perfuração e manutenção de poços artesianos** trabalham com projetos de alto valor para propriedades rurais, condomínios e indústrias, mas enfrentam um desafio operacional claro: o custo de mobilização da frota e da perfuratriz.\n\n---\n\n## Três Ajustes para Lucrar Mais com Google Ads e Maps\n\n1. **Segmentação por Raio e Microrregião Real:** Ative campanhas apenas nas cidades e regiões onde o frete e a logística de equipe mantêm margem saudável.\n2. **Campanhas Separadas por Serviço:** Divida perfuração nova, manutenção/limpeza de poços e regularização/outorga ambiental para apresentar a solução exata que o cliente procura.\n3. **Google Meu Negócio com Prova Técnica:** Publique fotos reais das sondas em operação, descreva as regiões atendidas e oriente o WhatsApp a perguntar imediatamente a cidade e a finalidade de uso da água."
+  },
+  {
+    slug: "google-ads-para-engenharia-contra-incendio-avcb-e-clcb-b2b",
+    title: "Google Ads para Engenharia Contra Incêndio e AVCB: Como Atrair Indústrias, Galpões e Condomínios",
+    excerpt: "Empresas de PPCI, hidrantes e regularização junto ao Corpo de Bombeiros precisam separar contratos B2B de buscas por telefone de emergência ou extintores avulsos.",
+    date: "2026-12-07",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "A emissão ou renovação do **AVCB e CLCB** é obrigatória para empresas, galpões logísticos, clínicas e condomínios. Quando o síndico ou engenheiro recebe uma notificação ou precisa liberar o alvará, a busca vai direto para o **Google**.\n\n---\n\n## Como Captar Contratos B2B de Engenharia Contra Incêndio\n\n* **Foque em Termos Técnicos e Corporativos:** Invista em *renovação avcb empresa*, *projeto ppci galpão*, *instalação de hidrantes e sprinklers* e *laudo técnico corpo de bombeiros*.\n* **Exclua Tráfego Não Comercial:** Negative palavras como *193*, *concurso bombeiro*, *curso bombeiro civil* e *extintor veicular*.\n* **Qualificação por Metragem no WhatsApp:** Peça na mensagem inicial o município do imóvel, área construída em m² e se já existe projeto aprovado para agilizar o orçamento técnico."
+  },
+  {
+    slug: "google-ads-para-advogados-de-transito-e-contratos-captacao-na-oab",
+    title: "Google Ads para Direito de Trânsito e Contratos: Como Filtrar Buscas Gratuitas Dentro da OAB",
+    excerpt: "Escritórios de advocacia perdem verba quando anúncios aparecem para modelos gratuitos em Word ou consultas no portal do Detran. Veja como blindar suas campanhas.",
+    date: "2026-12-07",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Áreas como **Direito de Trânsito** e **Direito Civil e Contratos** possuem grande volume diário de buscas no Google, mas misturam dois públicos distintos: quem procura serviços gratuitos na internet e quem precisa contratar um **escritório de advocacia**.\n\n---\n\n## Blindagem de Palavras-Chave na Advocacia\n\n* **Negativação em Contratos:** Exclua termos como *modelo de contrato grátis*, *word*, *pdf pronto*, *defensoria pública* e *petição pronta*.\n* **Negativação em Trânsito:** Bloqueie pesquisas operacionais como *consultar pontos detran*, *emitir ipva*, *crlv digital* e *simulado autoescola*.\n* **Conformidade com o Provimento 205/2021:** Redija anúncios estritamente informativos sobre as áreas de atuação do escritório, sem promessas de resultado ou captação mercantilista."
+  },
+  {
+    slug: "google-ads-para-clinicas-de-diagnostico-por-imagem-exames-particulares",
+    title: "Google Ads para Clínicas de Diagnóstico por Imagem: Como Captar Pacientes com Pedido Médico na Mão",
+    excerpt: "Pacientes buscando ressonância, tomografia e ultrassom particular decidem pelo prazo de agendamento, entrega do laudo e clareza no WhatsApp.",
+    date: "2026-12-07",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Diferente de outros mercados, quem pesquisa por **ressonância magnética, tomografia ou ultrassonografia particular** já possui pedido médico e precisa resolver o exame rapidamente. É um tráfego de **urgência prática** no **Google Ads**.\n\n---\n\n## Estrutura de Alta Conversão para Exames de Imagem\n\n* **Grupos por Modalidade de Exame:** Separe campanhas para ressonância, tomografia, ultrassom morfológico e exames cardiológicos, levando cada clique para a página correspondente.\n* **Extensões de Local e Horário:** Exiba o bairro da clínica no Google Maps e informe horários estendidos ou atendimento aos sábados diretamente nos títulos e descrições.\n* **Agendamento Sem Fricção no WhatsApp:** Convide o paciente a enviar a foto do pedido médico pelo WhatsApp para receber confirmação imediata de preparo, valores particulares e vaga disponível."
+  },
+  {
+    slug: "google-ads-para-clinicas-de-dor-e-medicina-do-sono-captacao-etica-cfm",
+    title: "Google Ads para Clínicas da Dor e Medicina do Sono: Captação Ética de Pacientes Particulares",
+    excerpt: "Veja como estruturar campanhas de alta intenção para dores crônicas, apneia e polissonografia filtrando buscas por remédios caseiros e respeitando o CFM.",
+    date: "2026-12-07",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Especialidades médicas voltadas para **tratamento da dor crônica** e **medicina do sono** atendem pacientes com alto impacto na qualidade de vida e disposição para investir em diagnóstico preciso. No **Google Ads**, o desperdício ocorre quando os anúncios aparecem para quem procura soluções caseiras ou aplicativos gratuitos.\n\n---\n\n## Como Qualificar o Tráfego Médico Sem Ferir o CFM\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para captar pacientes particulares em medicina da dor e medicina do sono dentro da Resolução CFM nº 2.336/2023:  \n> 1. **Segmente palavras-chave de consulta e exame** (*médico especialista em dor perto de mim*, *exame de polissonografia particular*).  \n> 2. **Negativação imediata** de termos como *chá para insônia*, *música para dormir*, *pomada barata* e *remédio sem receita*.  \n> 3. **Mantenha comunicação sóbria e informativa**, citando CRM/RQE e evitando qualquer promessa de cura garantida.\n\n---\n\n## Atendimento Ágil no WhatsApp\n\nConfigure a recepção para responder rapidamente informando localização da clínica, preparo prévio de exames como a polissonografia e horários disponíveis para avaliação médica presencial."
+  },
+  {
     slug: "checklist-de-migracao-de-site-sem-perder-posicionamento-no-google-meu-negocio",
     title: "Vai Trocar de Site ou Domínio? Checklist de Migração Sem Perder Posição no Google e no Maps",
     excerpt: "Refazer o site sem redirecionamentos 301 e sem atualizar o Perfil da Empresa derruba o ranqueamento orgânico e quebra campanhas de Google Ads.",

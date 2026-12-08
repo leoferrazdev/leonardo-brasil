@@ -20,6 +20,300 @@ export interface GoogleAdsNicheConfig {
 }
 
 export const GOOGLE_ADS_NICHES: Record<string, GoogleAdsNicheConfig> = {
+  "pocos-artesianos": {
+    "slug": "pocos-artesianos",
+    "nome": "Empresas de Perfuração e Manutenção de Poços Artesianos",
+    "badge": "Google Ads · Poços Artesianos",
+    "headline": "Google Ads e Maps para Perfuração, Manutenção e Outorga de Poços Artesianos",
+    "subheadline": "Gere orçamentos qualificados de propriedades rurais, condomínios, indústrias e hotéis que buscam segurança hídrica com perfuração técnica e regularização ambiental.",
+    "campaignFocus": "Perfuração de poço artesiano e semiartesiano + Outorga e manutenção de bombas submersas",
+    "typicalIntent": "Produtores rurais, síndicos e gestores industriais buscando viabilidade técnica e orçamento por região",
+    "bottomFunnelKeywords": [
+      "empresa de perfuração de poço artesiano perto de mim",
+      "orçamento poço artesiano fazenda e indústria",
+      "manutenção e limpeza de poço artesiano",
+      "outorga e regularização de poço artesiano",
+      "perfuração poço semiartesiano empresa especializada"
+    ],
+    "negativeKeywords": [
+      "bomba de aquário",
+      "poço dos desejos",
+      "como cavar poço manual",
+      "motor usado barato",
+      "vaga ajudante"
+    ],
+    "deliverables": [
+      "Segmentação geográfica alinhada ao raio operacional da perfuratriz para preservar margem de deslocamento",
+      "Campanhas separadas para perfuração nova, manutenção/pescaria de bomba e regularização/outorga",
+      "Google Meu Negócio com fotos reais de sondas em operação e municípios atendidos",
+      "Qualificação rápida no WhatsApp coletando município da propriedade, profundidade estimada e finalidade da água"
+    ],
+    "faqs": [
+      {
+        "q": "Como evitar pedidos de cidades muito distantes onde o transporte da sonda não compensa?",
+        "a": "Delimitamos as campanhas exatamente para os municípios e microrregiões onde sua empresa opera com logística viável e retorno financeiro."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Temos empresa de poços artesianos e queremos gerar mais orçamentos qualificados pelo Google."
+  },
+  "sistemas-de-incendio-avcb": {
+    "slug": "sistemas-de-incendio-avcb",
+    "nome": "Empresas de Engenharia Contra Incêndio, AVCB e CLCB",
+    "badge": "Google Ads · Incêndio & AVCB",
+    "headline": "Google Ads e Google Meu Negócio para Engenharia Contra Incêndio, AVCB e CLCB",
+    "subheadline": "Feche contratos B2B com indústrias, galpões, condomínios e estabelecimentos comerciais para projeto, instalação de sistemas preventivos e emissão ou renovação de AVCB.",
+    "campaignFocus": "Projetos PPCI / AVCB / CLCB + Instalações de hidrantes, sprinklers e alarme de incêndio",
+    "typicalIntent": "Síndicos, engenheiros de segurança e empresários com exigência legal imediata de regularização",
+    "bottomFunnelKeywords": [
+      "empresa de engenharia contra incêndio avcb perto de mim",
+      "renovação avcb e clcb orçamento empresa",
+      "projeto ppci combate a incêndio galpão",
+      "instalação rede de hidrantes e sprinklers",
+      "laudo técnico corpo de bombeiros empresa"
+    ],
+    "negativeKeywords": [
+      "concurso bombeiro militar",
+      "telefone 193",
+      "extintor carro pequeno",
+      "curso bombeiro civil",
+      "mangueira jardim"
+    ],
+    "deliverables": [
+      "Campanhas B2B separadas entre regularização documental (AVCB/CLCB/PPCI) e execução de obras hidráulicas e elétricas de incêndio",
+      "Negativação de concursos públicos, cursos de brigadista e extintores automotivos de varejo",
+      "Otimização do Google Meu Negócio destacando área de atendimento regional e portfólio de obras prediais e industriais",
+      "Fluxo de WhatsApp qualificado solicitando metragem da edificação, cidade e situação atual da vistoria"
+    ],
+    "faqs": [
+      {
+        "q": "Como captar indústrias e condomínios em vez de clientes pedindo apenas recarga de um extintor?",
+        "a": "Estruturamos grupos de anúncios para AVCB, projeto técnico e sistemas de hidrantes/sprinklers, negativando termos de recarga unitária ou automotiva."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuamos com engenharia contra incêndio e AVCB e queremos fechar mais contratos B2B pelo Google."
+  },
+  "direito-de-transito": {
+    "slug": "direito-de-transito",
+    "nome": "Advogados Especialistas em Direito de Trânsito",
+    "badge": "Google Ads · Direito de Trânsito",
+    "headline": "Google Ads e Maps para Advogados de Direito de Trânsito e Defesa de CNH",
+    "subheadline": "Posicione seu escritório para atender motoristas profissionais, frotistas e condutores que necessitam de assessoria jurídica em processos de suspensão ou cassação da CNH.",
+    "campaignFocus": "Assessoria jurídica em trânsito + Processos administrativos e judiciais de CNH",
+    "typicalIntent": "Condutores e motoristas profissionais que dependem da habilitação para trabalhar e buscam orientação jurídica técnica",
+    "bottomFunnelKeywords": [
+      "advogado especialista em direito de trânsito perto de mim",
+      "advogado defesa suspensão cnh escritório",
+      "assessoria jurídica processo cassação cnh",
+      "advogado recurso multa lei seca consulta",
+      "escritório advocacia direito de trânsito"
+    ],
+    "negativeKeywords": [
+      "consultar pontuação detran grátis",
+      "ipva boleto",
+      "crlv baixar",
+      "simulado detran",
+      "agendar prova cnh"
+    ],
+    "deliverables": [
+      "Segmentação por demandas jurídicas reais (defesa administrativa e judicial, motorista profissional, frotas)",
+      "Negativação de serviços gratuitos do Detran, emissão de boletos e simulados de autoescola",
+      "Comunicação informativa alinhada ao Provimento 205/2021 do CFOAB sem promessas de êxito",
+      "Direcionamento para triagem inicial no WhatsApp com solicitação do auto ou notificação"
+    ],
+    "regulatoryNote": "Conforme o Provimento 205/2021 do CFOAB: conteúdo estritamente informativo, sem garantias de deferimento ou anulação.",
+    "faqs": [
+      {
+        "q": "Como evitar cliques de motoristas querendo apenas consultar pontos ou emitir guia do Detran?",
+        "a": "Aplicamos exclusão contínua de termos operacionais do Detran (boletos, agendamentos, consultas gratuitas) e direcionamos os anúncios para quem busca advogado especialista."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo com Direito de Trânsito e quero captar clientes qualificados no Google dentro das regras da OAB."
+  },
+  "direito-civil-e-contratos": {
+    "slug": "direito-civil-e-contratos",
+    "nome": "Advogados Cíveis e Especialistas em Contratos",
+    "badge": "Google Ads · Direito Civil & Contratos",
+    "headline": "Google Ads e Google Maps para Escritórios de Direito Civil e Elaboração de Contratos",
+    "subheadline": "Atraia empresas e clientes particulares que precisam de revisão contratual, cobrança judicial, responsabilidade civil e assessoria preventiva.",
+    "campaignFocus": "Contratos empresariais e cíveis + Contencioso estratégico + Presença local no Google Maps",
+    "typicalIntent": "Empresários e pessoas físicas buscando segurança jurídica antes de assinar ou rescindir contratos",
+    "bottomFunnelKeywords": [
+      "advogado especialista em contratos perto de mim",
+      "escritório advocacia direito civil consulta",
+      "revisão de contrato empresarial advogado",
+      "advogado para cobrança judicial e execução",
+      "assessoria jurídica cível preventiva"
+    ],
+    "negativeKeywords": [
+      "modelo contrato grátis",
+      "word contrato simples",
+      "defensoria pública",
+      "justiça gratuita",
+      "petição pronto"
+    ],
+    "deliverables": [
+      "Campanhas voltadas para revisão de contratos, distrato comercial e contencioso cível de maior complexidade",
+      "Bloqueio rigoroso de buscas por modelos prontos em Word/PDF e assistência gratuita",
+      "Comunicação sóbria e informativa em conformidade com o Provimento 205/2021 do CFOAB",
+      "Rastreamento de contatos qualificados enviados ao WhatsApp do escritório"
+    ],
+    "regulatoryNote": "Em estrita observância ao Provimento 205/2021 do CFOAB: publicidade informativa, discreta e sem mercantilização da advocacia.",
+    "faqs": [
+      {
+        "q": "Como filtrar pessoas que querem apenas baixar modelos de contrato gratuitos na internet?",
+        "a": "Negativamos termos como 'modelo', 'pdf', 'word', 'pronto' e 'grátis', focando as campanhas em assessoria jurídica e revisão contratual com advogado."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou advogado cível e quero posicionar meu escritório no Google para demandas contratuais e empresariais."
+  },
+  "diagnostico-por-imagem": {
+    "slug": "diagnostico-por-imagem",
+    "nome": "Clínicas de Diagnóstico por Imagem e Ultrassonografia",
+    "badge": "Google Ads · Diagnóstico por Imagem",
+    "headline": "Google Ads e Maps para Clínicas de Diagnóstico por Imagem, Ressonância e Ultrassom",
+    "subheadline": "Capte pacientes particulares com pedido médico em mãos buscando agilidade no agendamento de ressonância magnética, tomografia e ultrassonografia.",
+    "campaignFocus": "Agendamento rápido de exames particulares + Top 3 no Google Maps Local",
+    "typicalIntent": "Urgência prática de pacientes com pedido médico que não querem esperar meses por fila",
+    "bottomFunnelKeywords": [
+      "clínica de ultrassonografia particular perto de mim",
+      "ressonância magnética particular agendamento rápido",
+      "tomografia computadorizada clínica particular",
+      "exame de imagem resultado rápido clínica",
+      "ultrassom morfológico consulta particular"
+    ],
+    "negativeKeywords": [
+      "sus gratuito",
+      "vaga técnico radiologia",
+      "curso ultrassonografia",
+      "apostila anatomia",
+      "tabela sus"
+    ],
+    "deliverables": [
+      "Campanhas estruturadas por modalidade de exame (ressonância, tomografia, ultrassom, densitometria)",
+      "Destaque no Google Maps enfatizando estacionamento, entrega rápida de laudos e horários estendidos",
+      "Negativação de buscas por vagas de técnico, cursos de radiologia e guias gratuitos do SUS",
+      "Integração direta com o WhatsApp da central de agendamentos para envio de foto do pedido médico"
+    ],
+    "regulatoryNote": "Conforme a Resolução CFM nº 2.336/2023: comunicação objetiva sobre serviços diagnósticos e corpo clínico responsável.",
+    "faqs": [
+      {
+        "q": "Como aumentar os agendamentos particulares de pacientes que já têm pedido médico?",
+        "a": "Posicionamos sua clínica nas buscas locais por modalidade de exame com extensão de local e acesso direto ao WhatsApp para confirmação imediata de horário."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Administro uma clínica de diagnóstico por imagem e quero aumentar nossos agendamentos particulares no Google."
+  },
+  "medicina-do-sono": {
+    "slug": "medicina-do-sono",
+    "nome": "Clínicas do Sono e Polissonografia",
+    "badge": "Google Ads · Medicina do Sono",
+    "headline": "Google Ads e Google Meu Negócio para Clínicas do Sono e Exames de Polissonografia",
+    "subheadline": "Posicione sua clínica para pacientes que buscam diagnóstico médico de apneia do sono, insônia crônica e agendamento de polissonografia particular.",
+    "campaignFocus": "Consultas em medicina do sono + Exame de polissonografia + Google Maps Local",
+    "typicalIntent": "Pacientes com indicação médica de exame ou buscando investigação para ronco, apneia e distúrbios do sono",
+    "bottomFunnelKeywords": [
+      "clínica do sono perto de mim",
+      "exame de polissonografia particular preço",
+      "médico especialista em medicina do sono",
+      "tratamento apneia do sono consulta médica",
+      "polissonografia domiciliar agendamento"
+    ],
+    "negativeKeywords": [
+      "música para dormir",
+      "som de chuva",
+      "chá para insônia",
+      "aplicativo sono grátis",
+      "sus fila"
+    ],
+    "deliverables": [
+      "Grupos de anúncios separados entre consultas em medicina do sono e exame de polissonografia",
+      "Negativação imediata de áudios relaxantes, aplicativos gratuitos e chás caseiros para insônia",
+      "Otimização do Google Meu Negócio destacando conforto das suítes de exame e facilidade de agendamento",
+      "Botão direto para WhatsApp permitindo envio rápido do pedido médico ou agendamento de consulta"
+    ],
+    "regulatoryNote": "Em estrita observância à Resolução CFM nº 2.336/2023 sobre publicidade médica ética e informativa.",
+    "faqs": [
+      {
+        "q": "Como evitar cliques de pessoas procurando músicas ou dicas gratuitas para dormir?",
+        "a": "Aplicamos uma lista negativa específica desde o início da campanha e utilizamos termos de intenção clínica como 'exame de polissonografia' e 'médico especialista em sono'."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Administro uma clínica do sono e quero ampliar os agendamentos particulares de consultas e polissonografia pelo Google."
+  },
+  "medicina-da-dor": {
+    "slug": "medicina-da-dor",
+    "nome": "Médicos Especialistas em Dor e Clínicas de Tratamento da Dor",
+    "badge": "Google Ads · Medicina da Dor",
+    "headline": "Google Ads e Maps para Médicos Especialistas em Dor e Clínicas de Dor Crônica",
+    "subheadline": "Atraia pacientes particulares que sofrem com dores crônicas na coluna, neuropatias e dores articulares em busca de avaliação médica especializada.",
+    "campaignFocus": "Consultas para dor crônica + Procedimentos intervencionistas da dor + Top 3 no Google Maps",
+    "typicalIntent": "Pacientes cansados de paliativos buscando diagnóstico médico preciso e acompanhamento contínuo",
+    "bottomFunnelKeywords": [
+      "médico especialista em dor perto de mim",
+      "clínica de tratamento da dor crônica",
+      "médico da dor coluna consulta particular",
+      "especialista em dor neuropática avaliação",
+      "bloqueio da dor consulta médica particular"
+    ],
+    "negativeKeywords": [
+      "remédio sem receita",
+      "pomada barata",
+      "sus gratuito",
+      "massagem erótica",
+      "curso fisioterapia"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas por quadros de dor crônica (coluna, fibromialgia, dor neuropática e articular)",
+      "Filtro negativo contra buscas por automedicação, receitas caseiras e medicamentos de balcão",
+      "Presença de destaque no Google Maps com foco em autoridade médica e avaliações legítimas de pacientes",
+      "Roteiro de atendimento no WhatsApp para agilizar o agendamento da primeira consulta médica"
+    ],
+    "regulatoryNote": "Em conformidade com a Resolução CFM nº 2.336/2023: divulgação informativa da área de atuação médica, sem promessas de resultado.",
+    "faqs": [
+      {
+        "q": "É possível atrair pacientes específicos para tratamento intervencionista da dor?",
+        "a": "Sim. Segmentamos palavras-chave de pacientes que pesquisam por médico especialista em dor crônica e avaliação médica, filtrando buscas por remédios genéricos."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou médico especialista em dor e quero atrair pacientes particulares qualificados pelo Google."
+  },
+  "oncologia-clinica": {
+    "slug": "oncologia-clinica",
+    "nome": "Oncologistas e Clínicas de Oncologia",
+    "badge": "Google Ads · Oncologia Clínica",
+    "headline": "Google Ads e Google Meu Negócio para Clínicas de Oncologia e Consultórios Oncológicos",
+    "subheadline": "Posicione sua clínica oncológica para pacientes e familiares que buscam avaliação médica especializada, segunda opinião e acompanhamento integrado com rigor ético do CFM.",
+    "campaignFocus": "Consultas oncológicas particulares + Centro de infusão e acompanhamento + Google Maps Local",
+    "typicalIntent": "Pacientes e familiares buscando acolhimento, credibilidade médica e agilidade no agendamento de consulta",
+    "bottomFunnelKeywords": [
+      "médico oncologista particular perto de mim",
+      "clínica de oncologia consulta especializada",
+      "oncologista clínico segunda opinião consulta",
+      "centro de oncologia atendimento particular",
+      "consulta oncológica avaliação médica"
+    ],
+    "negativeKeywords": [
+      "sus gratuito",
+      "vaga técnico enfermagem",
+      "estágio hospital",
+      "tratamento gratuito",
+      "remédio caseiro câncer"
+    ],
+    "deliverables": [
+      "Estruturação de campanhas informativas por área de atuação oncológica e consulta de segunda opinião",
+      "Negativação rigorosa de receitas caseiras, termos assistenciais gratuitos e vagas de emprego",
+      "Otimização do Perfil da Empresa no Google Maps destacando acessibilidade, corpo clínico e localização",
+      "Direcionamento para WhatsApp com orientação de triagem humanizada e acolhedora pela recepção"
+    ],
+    "regulatoryNote": "Em estrita observância à Resolução CFM nº 2.336/2023: comunicação médica informativa, sóbria e sem promessas de cura ou resultados garantidos.",
+    "faqs": [
+      {
+        "q": "Como divulgar serviços de oncologia no Google respeitando a ética médica?",
+        "a": "Utilizamos textos exclusivamente informativos sobre o corpo clínico, especialidade e estrutura de atendimento, sem apelos sensacionalistas ou promessas terapêuticas."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuo em uma clínica de oncologia e quero estruturar nossa presença ética no Google Ads e Google Maps."
+  },
   "terraplenagem-e-fundacoes": {
     "slug": "terraplenagem-e-fundacoes",
     "nome": "Empresas de Terraplenagem, Escavação e Fundações",

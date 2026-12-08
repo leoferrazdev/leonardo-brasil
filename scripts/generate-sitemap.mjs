@@ -154,6 +154,14 @@ function generateSitemap() {
 
   // City Hubs das Capitais e Polos Prioritários
   const priorityCities = [
+    "imperatriz",
+    "sinop",
+    "santa-cruz-do-sul",
+    "toledo",
+    "sao-jose",
+    "pouso-alegre",
+    "aracatuba",
+    "sao-caetano-do-sul",
     "santarem",
     "sobral",
     "itabuna",

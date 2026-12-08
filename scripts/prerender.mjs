@@ -105,6 +105,14 @@ function buildRoutes() {
   const blogRoutes = blogSlugs.map((slug) => `/blog/${slug}`);
 
   const priorityCities = [
+    "imperatriz",
+    "sinop",
+    "santa-cruz-do-sul",
+    "toledo",
+    "sao-jose",
+    "pouso-alegre",
+    "aracatuba",
+    "sao-caetano-do-sul",
     "santarem",
     "sobral",
     "itabuna",

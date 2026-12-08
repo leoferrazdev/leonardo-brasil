@@ -15,6 +15,62 @@ interface CityMeta {
 }
 
 const CITIES_METADATA: Record<string, CityMeta> = {
+  "imperatriz": {
+    name: "Imperatriz",
+    state: "Maranhão",
+    uf: "MA",
+    regiao: "na segunda maior cidade do Maranhão e principal polo médico, comercial e logístico da Região Tocantina",
+    descriptionSnippet: "em Imperatriz e na Região Tocantina (MA)",
+  },
+  "sinop": {
+    name: "Sinop",
+    state: "Mato Grosso",
+    uf: "MT",
+    regiao: "na capital do Nortão mato-grossense e maior polo médico, jurídico e do agronegócio do Norte de MT",
+    descriptionSnippet: "em Sinop e no Norte de Mato Grosso",
+  },
+  "santa-cruz-do-sul": {
+    name: "Santa Cruz do Sul",
+    state: "Rio Grande do Sul",
+    uf: "RS",
+    regiao: "no principal polo econômico, industrial e médico do Vale do Rio Pardo",
+    descriptionSnippet: "em Santa Cruz do Sul e no Vale do Rio Pardo (RS)",
+  },
+  "toledo": {
+    name: "Toledo",
+    state: "Paraná",
+    uf: "PR",
+    regiao: "no grande polo agroindustrial, universitário e de serviços especializados do Oeste do Paraná",
+    descriptionSnippet: "em Toledo e no Oeste do Paraná",
+  },
+  "sao-jose": {
+    name: "São José",
+    state: "Santa Catarina",
+    uf: "SC",
+    regiao: "no maior polo comercial, empresarial e de serviços da Grande Florianópolis",
+    descriptionSnippet: "em São José e na Grande Florianópolis (SC)",
+  },
+  "pouso-alegre": {
+    name: "Pouso Alegre",
+    state: "Minas Gerais",
+    uf: "MG",
+    regiao: "no maior polo industrial, logístico e médico em expansão do Sul de Minas Gerais",
+    descriptionSnippet: "em Pouso Alegre e no Sul de Minas Gerais",
+  },
+  "aracatuba": {
+    name: "Araçatuba",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no principal polo médico, universitário e agropecuário do Noroeste Paulista",
+    descriptionSnippet: "em Araçatuba e no Noroeste Paulista (SP)",
+  },
+  "sao-caetano-do-sul": {
+    name: "São Caetano do Sul",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no município de maior IDH do Brasil e polo médico e empresarial do ABC Paulista",
+    descriptionSnippet: "em São Caetano do Sul e no Grande ABC (SP)",
+  },
   "santarem": {
     name: "Santarém",
     state: "Pará",
