@@ -28408,6 +28408,38 @@
     {
       "slug": "topografia-e-georreferenciamento",
       "nome": "Topografia & Georreferenciamento"
+    },
+    {
+      "slug": "cirurgia-da-mao",
+      "nome": "Cirurgia da Mão"
+    },
+    {
+      "slug": "cirurgia-de-cabeca-e-pescoco",
+      "nome": "Cabeça e Pescoço"
+    },
+    {
+      "slug": "neurocirurgia-coluna",
+      "nome": "Neurocirurgia & Coluna"
+    },
+    {
+      "slug": "medicina-fetal-obstetricia",
+      "nome": "Medicina Fetal"
+    },
+    {
+      "slug": "direito-licitacoes-e-contratos",
+      "nome": "Direito de Licitações"
+    },
+    {
+      "slug": "pericia-contabil-e-financeira",
+      "nome": "Perícia Contábil & Valuation"
+    },
+    {
+      "slug": "tratamento-de-agua-e-efluentes",
+      "nome": "Tratamento de Água & Efluentes"
+    },
+    {
+      "slug": "refrigeracao-industrial-camaras-frias",
+      "nome": "Refrigeração Industrial"
     }
   ]
 }

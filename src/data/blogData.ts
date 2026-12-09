@@ -13,6 +13,86 @@
 }
 
 export const BLOG_POSTS: BlogPost[] = [  {
+    slug: "como-reduzir-tempo-de-resposta-no-whatsapp-para-aumentar-conversao-do-google",
+    title: "Tempo de Resposta no WhatsApp para Leads do Google: Por Que Responder em Até 5 Minutos Dobra o Fechamento",
+    excerpt: "O cliente que pesquisa no Google geralmente abre três abas ao mesmo tempo. Veja como estruturar o primeiro atendimento no WhatsApp sem perder o timing.",
+    date: "2026-12-09",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "pillar",
+    content: "Diferente das redes sociais, quem clica em um anúncio do **Google Ads** ou em um perfil do **Google Maps** está com o problema ativo naquele minuto. Se a recepção demora horas para responder no WhatsApp, o cliente já agendou ou fechou orçamento com o concorrente ao lado.\n\n---\n\n## Como Acelerar e Padronizar o Primeiro Contato\n\n1. **Recepção Humana Rápida (Sem Robôs Longos):** Evite menus automáticos com 8 opções; dê boas-vindas com o nome da empresa e vá direto à pergunta essencial do serviço.\n2. **Roteiro Simples em 3 Etapas:** Acolhimento + confirmação rápida do escopo/cidade + encaminhamento objetivo para agendamento ou avaliação técnica.\n3. **Horário Alinhado às Campanhas:** Se a equipe não atende à noite ou fins de semana, ajuste a programação de anúncios ou deixe um fluxo claro informando o primeiro horário de retorno."
+  },
+  {
+    slug: "como-otimizar-categorias-primaria-e-secundarias-no-google-meu-negocio",
+    title: "Categoria Principal e Secundárias no Google Meu Negócio: Como Escolher Sem Perder Relevância no Maps",
+    excerpt: "A escolha correta da categoria principal é um dos fatores mais fortes de ranqueamento no Pacote Local do Google Maps. Veja como definir a sua.",
+    date: "2026-12-09",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "pillar",
+    content: "Muitas empresas colocam dezenas de categorias desconexas no **Perfil da Empresa no Google** achando que vão aparecer para tudo, mas acabam diluindo sua relevância principal para o serviço de maior margem.\n\n---\n\n## Método Prático para Configurar Categorias no Google Maps\n\n* **Categoria Principal Cirúrgica:** Escolha a categoria que representa exatamente o seu serviço carro-chefe e principal fonte de faturamento.\n* **Secundárias Apenas Reais e Complementares:** Adicione somente categorias que correspondam a serviços realmente prestados e documentados no seu site e perfil.\n* **Coerência com o Catálogo de Serviços:** Reforce cada categoria secundária cadastrando os serviços correspondentes com descrições claras e termos pesquisados pelos clientes locais."
+  },
+  {
+    slug: "como-segmentar-raio-e-bairros-de-alto-padrao-no-google-ads-local",
+    title: "Segmentação Geográfica no Google Ads Local: Raio, Bairros Nobres ou Cidade Inteira?",
+    excerpt: "Descubra como escolher entre segmentação por raio, código postal ou bairros específicos e qual opção de presença física evita cliques fora da sua área.",
+    date: "2026-12-09",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: "Uma configuração mal ajustada nas opções de local do **Google Ads** faz sua empresa pagar por cliques de pessoas em outros estados ou bairros distantes que dificilmente se deslocarão até o seu endereço.\n\n---\n\n## Regras de Ouro da Segmentação Local\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para segmentar corretamente campanhas locais no Google Ads:  \n> 1. **Altere a opção de presença para \"Presença: pessoas que estão ou frequentam regularmente\"** em vez de \"Presença ou interesse\".  \n> 2. **Compare raio de deslocamento vs bairros estratégicos:** clínicas e escritórios costumam converter melhor em raios de 5 a 15 km ou zonas de maior poder aquisitivo, enquanto empresas B2B regionais podem segmentar municípios vizinhos explicitamente.  \n> 3. **Analise o relatório de locais mensalmente** e exclua cidades ou regiões com custo alto e zero agendamentos."
+  },
+  {
+    slug: "google-ads-e-maps-para-tratamento-de-efluentes-e-refrigeracao-industrial",
+    title: "Google Ads e Maps para Engenharia Industrial B2B (ETE/ETA e Câmaras Frias): Como Bloquear o Varejo Doméstico",
+    excerpt: "Empresas de tratamento de efluentes e refrigeração industrial precisam blindar campanhas contra buscas por filtro residencial e conserto de geladeira.",
+    date: "2026-12-09",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Em engenharia industrial B2B — seja implantação de **ETE/ETA** ou montagem de **câmaras frias e chillers** —, o maior erro é deixar correspondências amplas atraírem moradores procurando filtro de cozinha, limpeza de caixa d'água ou técnico de geladeira doméstica.\n\n---\n\n## Como Qualificar Cotações Industriais Pelo Google\n\n1. **Termos Técnicos de Planta Industrial:** Concentre o investimento em *estação de tratamento de efluentes ete*, *reuso de água industrial*, *montagem câmara fria industrial* e *manutenção chiller*.\n2. **Negativação Doméstica Completa:** Exclua *geladeira*, *frigobar*, *frost free*, *filtro de barro*, *purificador residencial* e *piscina*.\n3. **Filtro na Primeira Mensagem do WhatsApp:** Peça cidade da planta industrial e capacidade técnica (vazão em m³/dia ou metragem/temperatura da câmara) antes de avançar para proposta."
+  },
+  {
+    slug: "google-ads-para-advogados-de-licitacoes-e-pericia-contabil-b2b",
+    title: "Google Ads B2B para Advocacia em Licitações e Perícia Contábil: Como Atrair Empresas e Evitar Concursandos",
+    excerpt: "Nichos técnico-jurídicos e periciais desperdiçam verba com estudantes e candidatos a concursos públicos quando não aplicam negativação preventiva.",
+    date: "2026-12-09",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Escritórios de **Direito de Licitações (Lei 14.133/2021)** e **Perícia Contábil e Valuation** têm ticket alto e clientes empresariais recorrentes, mas lidam com armadilhas parecidas no leilão do Google: volume alto de pessoas buscando editais de concursos públicos, cursos e planilhas gratuitas.\n\n---\n\n## Lista de Blindagem Para Demandas Jurídicas e Periciais B2B\n\n* **Exclusão de Concursos e Portais Públicos:** Negative *concurso público*, *edital concurso*, *perito criminal concurso*, *comprasnet login* e *modelo grátis*.\n* **Intenção Corporativa Explícita:** Use termos como *advogado impugnação de edital empresa*, *recurso pregão eletrônico*, *assistente técnico perícia contábil* e *laudo apuração de haveres*.\n* **Sobriedade Ética:** No setor jurídico, mantenha textos estritamente informativos conforme o Provimento 205/2021 da OAB."
+  },
+  {
+    slug: "google-meu-negocio-para-medicina-fetal-e-obstetricia-particular",
+    title: "Google Meu Negócio e Ads para Medicina Fetal e Obstetrícia: Como Lotar a Agenda de Morfológicos Particulares",
+    excerpt: "Gestantes escolhem clínicas de medicina fetal pela confiança diagnóstica, infraestrutura e rapidez de agendamento dentro da janela gestacional.",
+    date: "2026-12-09",
+    author: "Leonardo Brasil",
+    category: "Google Meu Negócio",
+    clusterType: "satellite",
+    content: "A busca por exames de **Medicina Fetal** — como ultrassom morfológico de 1º e 2º trimestre e ecocardiografia fetal — possui urgência real: a gestante precisa realizar o exame na semana correta e prioriza clínicas bem avaliadas próximas à sua região.\n\n---\n\n## Pilares para Dominar o Top 3 em Medicina Fetal\n\n1. **Serviços Cadastrados no Perfil:** Liste explicitamente *Ultrassom Morfológico 1º Trimestre*, *Morfológico 2º Trimestre*, *Ecocardiografia Fetal* e *Doppler Obstétrico* no Google Meu Negócio.\n2. **Fotos Reais da Estrutura:** Mostre a sala de exame, tecnologia de imagem e recepção acolhedora para transmitir segurança às famílias.\n3. **Agendamento Ágil no WhatsApp:** Informe horários disponíveis logo na primeira resposta para evitar que a paciente feche em outro laboratório por demora."
+  },
+  {
+    slug: "google-ads-para-cirurgia-de-cabeca-e-pescoco-e-cirurgia-da-mao-cfm",
+    title: "Google Ads para Subespecialidades Cirúrgicas (Cabeça e Pescoço e Cirurgia da Mão): Como Filtrar Buscas Genéricas",
+    excerpt: "Subespecialidades médicas sofrem com cliques de sintomas comuns. Aprenda a concentrar o orçamento em diagnósticos específicos e pacientes particulares.",
+    date: "2026-12-09",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Especialidades altamente técnicas, como **Cirurgia de Cabeça e Pescoço** e **Cirurgia da Mão e Microcirurgia**, não devem competir por palavras amplas como \"dor no pescoço\" ou \"dor na mão\", que atraem pesquisas informais sem intenção de consulta especializada.\n\n---\n\n## Como Qualificar o Tráfego de Subespecialidades no Google\n\n* **Palavras-Chave de Patologia e Procedimento:** Foque em *nódulo de tireoide cirurgião*, *tireoidectomia especialista*, *síndrome do túnel do carpo cirurgia* e *microcirurgia mão e punho*.\n* **Bloqueio de Sintomas Gerais:** Negative *torcicolo*, *dor de garganta*, *remédio caseiro* e *atendimento gratuito*.\n* **Autoridade no Google Maps:** Exiba claramente o título da subespecialidade e RQE nas categorias secundárias, descrição e respostas do Perfil da Empresa."
+  },
+  {
+    slug: "google-ads-para-neurocirurgia-e-cirurgia-de-coluna-captacao-etica-cfm",
+    title: "Google Ads para Neurocirurgia e Cirurgia de Coluna: Captação Ética de Pacientes Particulares",
+    excerpt: "Como posicionar consultas de coluna, hérnia de disco e cirurgia minimamente invasiva dentro da Resolução CFM nº 2.336/2023 e longe de termos comerciais.",
+    date: "2026-12-09",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Pacientes que convivem com dor lombar crônica, ciatalgia ou diagnóstico de hérnia de disco pesquisam no **Google** por segurança técnica, técnicas minimamente invasivas e segunda opinião médica antes de decidir pela consulta.\n\n---\n\n## Estrutura Segura Para Neurocirurgia e Coluna no Google Ads\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para captar pacientes particulares em Neurocirurgia e Coluna com conformidade ao CFM:  \n> 1. **Segmente termos de avaliação especializada** (*neurocirurgião coluna*, *endoscopia de coluna*, *cirurgia minimamente invasiva hérnia*).  \n> 2. **Negative termos de varejo e curiosidade** como *colchão ortopédico*, *cadeira ergonômica*, *cinta lombar* e *exercício caseiro*.  \n> 3. **Destaque CRM/RQE e preparo da consulta** (solicitar exames de ressonância no WhatsApp) sem promessas de cura."
+  },
+  {
     slug: "como-definir-orcamento-de-teste-e-escala-no-google-ads-para-servicos-locais",
     title: "Orçamento de Teste vs Escala no Google Ads Local: Quanto Investir para Ter Dados Reais Sem Desperdício",
     excerpt: "Dividir uma verba pequena entre dezenas de campanhas trava o algoritmo. Veja como concentrar o investimento inicial nos serviços de maior margem.",

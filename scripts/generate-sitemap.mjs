@@ -165,6 +165,14 @@ function generateSitemap() {
 
   // City Hubs das Capitais e Polos Prioritários
   const priorityCities = [
+    "lajeado",
+    "tubarao",
+    "umuarama",
+    "cachoeiro-de-itapemirim",
+    "cabo-frio",
+    "cotia",
+    "suzano",
+    "praia-grande",
     "camacari",
     "aparecida-de-goiania",
     "varginha",

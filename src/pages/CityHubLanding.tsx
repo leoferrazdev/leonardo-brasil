@@ -15,6 +15,62 @@ interface CityMeta {
 }
 
 const CITIES_METADATA: Record<string, CityMeta> = {
+  "lajeado": {
+    name: "Lajeado",
+    state: "Rio Grande do Sul",
+    uf: "RS",
+    regiao: "no maior polo econômico, empresarial, alimentício e de saúde do Vale do Taquari",
+    descriptionSnippet: "em Lajeado e no Vale do Taquari (RS)",
+  },
+  "tubarao": {
+    name: "Tubarão",
+    state: "Santa Catarina",
+    uf: "SC",
+    regiao: "no principal polo médico, universitário e de serviços especializados do Sul Catarinense (Amurel)",
+    descriptionSnippet: "em Tubarão e no Sul de Santa Catarina",
+  },
+  "umuarama": {
+    name: "Umuarama",
+    state: "Paraná",
+    uf: "PR",
+    regiao: "no principal polo médico, universitário e comercial do Noroeste do Paraná",
+    descriptionSnippet: "em Umuarama e no Noroeste do Paraná",
+  },
+  "cachoeiro-de-itapemirim": {
+    name: "Cachoeiro de Itapemirim",
+    state: "Espírito Santo",
+    uf: "ES",
+    regiao: "no maior polo econômico, médico, de rochas ornamentais e serviços do Sul do Espírito Santo",
+    descriptionSnippet: "em Cachoeiro de Itapemirim e no Sul do ES",
+  },
+  "cabo-frio": {
+    name: "Cabo Frio",
+    state: "Rio de Janeiro",
+    uf: "RJ",
+    regiao: "na maior cidade e polo médico, jurídico e comercial da Região dos Lagos fluminense",
+    descriptionSnippet: "em Cabo Frio e na Região dos Lagos (RJ)",
+  },
+  "cotia": {
+    name: "Cotia",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no importante polo empresarial, residencial de alto padrão da Granja Viana e logístico do Oeste da Grande SP",
+    descriptionSnippet: "em Cotia, Granja Viana e região (SP)",
+  },
+  "suzano": {
+    name: "Suzano",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no principal polo industrial, logístico e de serviços médicos do Alto Tietê",
+    descriptionSnippet: "em Suzano e no Alto Tietê (SP)",
+  },
+  "praia-grande": {
+    name: "Praia Grande",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "em uma das cidades que mais crescem na Baixada Santista em serviços, clínicas e mercado imobiliário",
+    descriptionSnippet: "em Praia Grande e na Baixada Santista (SP)",
+  },
   "camacari": {
     name: "Camaçari",
     state: "Bahia",

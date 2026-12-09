@@ -111,7 +111,15 @@
     "direito-compliance-corporativo",
     "direito-maritimo-portuario",
     "pisos-industriais-epoxi",
-    "topografia-e-georreferenciamento"
+    "topografia-e-georreferenciamento",
+    "cirurgia-da-mao",
+    "cirurgia-de-cabeca-e-pescoco",
+    "neurocirurgia-coluna",
+    "medicina-fetal-obstetricia",
+    "direito-licitacoes-e-contratos",
+    "pericia-contabil-e-financeira",
+    "tratamento-de-agua-e-efluentes",
+    "refrigeracao-industrial-camaras-frias"
   ],
   "publishedCityHubs": [
     "campinas",
@@ -225,7 +233,15 @@
     "nova-friburgo",
     "varginha",
     "aparecida-de-goiania",
-    "camacari"
+    "camacari",
+    "praia-grande",
+    "suzano",
+    "cotia",
+    "cabo-frio",
+    "cachoeiro-de-itapemirim",
+    "umuarama",
+    "tubarao",
+    "lajeado"
   ],
   "publishedBlogSlugs": [
     "como-funciona-o-leilao-do-google-ads-para-negocios-locais",
@@ -339,7 +355,15 @@
     "google-ads-e-maps-para-pisos-industriais-e-topografia-b2b",
     "como-estruturar-pagina-de-obrigado-e-eventos-whatsapp-no-google-ads",
     "como-usar-avaliacoes-com-fotos-e-servicos-no-google-meu-negocio",
-    "como-definir-orcamento-de-teste-e-escala-no-google-ads-para-servicos-locais"
+    "como-definir-orcamento-de-teste-e-escala-no-google-ads-para-servicos-locais",
+    "google-ads-para-neurocirurgia-e-cirurgia-de-coluna-captacao-etica-cfm",
+    "google-ads-para-cirurgia-de-cabeca-e-pescoco-e-cirurgia-da-mao-cfm",
+    "google-meu-negocio-para-medicina-fetal-e-obstetricia-particular",
+    "google-ads-para-advogados-de-licitacoes-e-pericia-contabil-b2b",
+    "google-ads-e-maps-para-tratamento-de-efluentes-e-refrigeracao-industrial",
+    "como-segmentar-raio-e-bairros-de-alto-padrao-no-google-ads-local",
+    "como-otimizar-categorias-primaria-e-secundarias-no-google-meu-negocio",
+    "como-reduzir-tempo-de-resposta-no-whatsapp-para-aumentar-conversao-do-google"
   ],
   "runs": [
     {
@@ -802,6 +826,39 @@
         "como-estruturar-pagina-de-obrigado-e-eventos-whatsapp-no-google-ads",
         "como-usar-avaliacoes-com-fotos-e-servicos-no-google-meu-negocio",
         "como-definir-orcamento-de-teste-e-escala-no-google-ads-para-servicos-locais"
+      ]
+    },
+    {
+      "timestamp": "2026-12-09T14:48:46.116Z",
+      "batchNiches": [
+        "cirurgia-da-mao",
+        "cirurgia-de-cabeca-e-pescoco",
+        "neurocirurgia-coluna",
+        "medicina-fetal-obstetricia",
+        "direito-licitacoes-e-contratos",
+        "pericia-contabil-e-financeira",
+        "tratamento-de-agua-e-efluentes",
+        "refrigeracao-industrial-camaras-frias"
+      ],
+      "batchCities": [
+        "praia-grande",
+        "suzano",
+        "cotia",
+        "cabo-frio",
+        "cachoeiro-de-itapemirim",
+        "umuarama",
+        "tubarao",
+        "lajeado"
+      ],
+      "batchBlog": [
+        "google-ads-para-neurocirurgia-e-cirurgia-de-coluna-captacao-etica-cfm",
+        "google-ads-para-cirurgia-de-cabeca-e-pescoco-e-cirurgia-da-mao-cfm",
+        "google-meu-negocio-para-medicina-fetal-e-obstetricia-particular",
+        "google-ads-para-advogados-de-licitacoes-e-pericia-contabil-b2b",
+        "google-ads-e-maps-para-tratamento-de-efluentes-e-refrigeracao-industrial",
+        "como-segmentar-raio-e-bairros-de-alto-padrao-no-google-ads-local",
+        "como-otimizar-categorias-primaria-e-secundarias-no-google-meu-negocio",
+        "como-reduzir-tempo-de-resposta-no-whatsapp-para-aumentar-conversao-do-google"
       ]
     }
   ]

@@ -20,6 +20,299 @@ export interface GoogleAdsNicheConfig {
 }
 
 export const GOOGLE_ADS_NICHES: Record<string, GoogleAdsNicheConfig> = {
+  "refrigeracao-industrial-camaras-frias": {
+    "slug": "refrigeracao-industrial-camaras-frias",
+    "nome": "Empresas de Refrigeração Industrial e Câmaras Frias",
+    "badge": "Google Ads · Refrigeração Industrial",
+    "headline": "Google Ads e Maps para Refrigeração Industrial, Câmaras Frias e Chillers",
+    "subheadline": "Feche contratos de projeto, montagem e manutenção preventiva/corretiva de câmaras frigoríficas, túneis de congelamento e chillers para indústrias e varejo alimentar.",
+    "campaignFocus": "Câmaras frias sob medida + Manutenção de chillers e racks + Contratos PMOC industriais",
+    "typicalIntent": "Indústrias de alimentos, centros de distribuição, supermercados e farmácias com expansão ou urgência térmica",
+    "bottomFunnelKeywords": [
+      "empresa montagem câmara fria industrial orçamento",
+      "manutenção refrigeração industrial chiller perto de mim",
+      "fabricante de câmara frigorífica sob medida",
+      "túnel de congelamento rápido projeto empresa",
+      "contrato manutenção preventiva refrigeração comercial"
+    ],
+    "negativeKeywords": [
+      "geladeira consul assistência",
+      "freezer horizontal usado",
+      "conserto frigobar",
+      "ar condicionado portátil",
+      "vaga mecânico"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas entre novos projetos (câmaras frias e túneis) e contratos de manutenção industrial",
+      "Negativação absoluta de linha branca doméstica (geladeiras, freezers residenciais, micro-ondas)",
+      "Presença no Google Maps destacando atendimento técnico ágil, cobertura regional e engenharia térmica",
+      "Triagem no WhatsApp coletando dimensões/temperatura desejada (resfriados ou congelados) e cidade da obra"
+    ],
+    "faqs": [
+      {
+        "q": "Como impedir que donos de casa ligando para consertar geladeira consumam nosso orçamento?",
+        "a": "Negativamos marcas e termos de linha branca doméstica ('geladeira', 'duplex', 'frost free', 'frigobar') e focamos o leilão em 'câmara fria', 'chiller' e 'refrigeração industrial'."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Trabalhamos com refrigeração industrial e câmaras frias e queremos gerar mais orçamentos B2B no Google."
+  },
+  "tratamento-de-agua-e-efluentes": {
+    "slug": "tratamento-de-agua-e-efluentes",
+    "nome": "Empresas de Tratamento de Água, ETA e Efluentes (ETE)",
+    "badge": "Google Ads · Tratamento de Água & Efluentes",
+    "headline": "Google Ads e Google Meu Negócio para Empresas de Tratamento de Água e Efluentes",
+    "subheadline": "Gere orçamentos B2B de indústrias, condomínios, hospitais e agronegócio para projeto, implantação e operação de ETA, ETE e sistemas de reuso de água.",
+    "campaignFocus": "Estação de tratamento de efluentes (ETE) + ETA industrial + Reuso e adequação ambiental",
+    "typicalIntent": "Gestores industriais, engenheiros ambientais e síndicos com exigência de órgão ambiental ou redução de custo hídrico",
+    "bottomFunnelKeywords": [
+      "empresa estação de tratamento de efluentes ete",
+      "projeto e implantação eta industrial orçamento",
+      "manutenção e operação de ete e eta terceirizada",
+      "sistema de reuso de água industrial empresa",
+      "tratamento de efluentes industriais licenciamento"
+    ],
+    "negativeKeywords": [
+      "filtro de barro",
+      "purificador residencial",
+      "limpeza caixa d'água casa",
+      "cloro piscina preço",
+      "curso tratamento água"
+    ],
+    "deliverables": [
+      "Campanhas B2B focadas em indústrias, frigoríficos, shoppings, condomínios logísticos e hospitais",
+      "Negativação rigorosa de purificadores domésticos, filtros de cozinha e limpeza de caixa d'água residencial",
+      "Google Meu Negócio com portfólio técnico de estações compactas e serviços de operação assistida",
+      "Qualificação prévia no WhatsApp solicitando segmento da planta, vazão estimada (m³/dia) e município"
+    ],
+    "faqs": [
+      {
+        "q": "Como filtrar pedidos domésticos de filtro residencial e limpeza de caixa d'água?",
+        "a": "Usamos palavras-chave técnicas B2B (ETE, ETA, efluentes industriais) e negativamos termos residenciais como 'purificador', 'torneira', 'piscina' e 'residencial'."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Nossa empresa projeta e opera sistemas de tratamento de água e efluentes e queremos captar mais contratos B2B."
+  },
+  "pericia-contabil-e-financeira": {
+    "slug": "pericia-contabil-e-financeira",
+    "nome": "Peritos Contábeis, Auditoria e Valuation Empresarial",
+    "badge": "Google Ads · Perícia Contábil & Valuation",
+    "headline": "Google Ads e Maps para Peritos Contábeis, Assistência Técnica e Valuation",
+    "subheadline": "Conecte seu escritório a advogados, sócios e diretorias financeiras que buscam perícia contábil judicial/extrajudicial, apuração de haveres e avaliação de empresas.",
+    "campaignFocus": "Assistência técnica pericial + Apuração de haveres societários + Valuation e perícia bancária",
+    "typicalIntent": "Advogados e empresários em litígio societário, trabalhista ou contratual precisando de laudo técnico robusto",
+    "bottomFunnelKeywords": [
+      "perito contábil assistente técnico empresa",
+      "escritório perícia contábil judicial e extrajudicial",
+      "laudo apuração de haveres dissolução societária",
+      "consultoria valuation avaliação de empresas",
+      "perícia financeira cálculos trabalhistas e bancários"
+    ],
+    "negativeKeywords": [
+      "curso perito contábil grátis",
+      "concurso perito criminal",
+      "planilha grátis",
+      "vaga estágio contábil",
+      "o que faz um perito"
+    ],
+    "deliverables": [
+      "Campanhas B2B separadas entre assistência técnica para escritórios de advocacia e valuation empresarial",
+      "Negativação de concursos públicos de perito criminal, cursos e buscas por planilhas gratuitas",
+      "Presença no Google Maps destacando registro no CRC/CNPC e experiência em laudos complexos",
+      "Triagem consultiva no WhatsApp coletando tipo de demanda (judicial, societária ou M&A) e prazo processual"
+    ],
+    "faqs": [
+      {
+        "q": "Vale a pena anunciar assistência técnica contábil para outros escritórios de advocacia?",
+        "a": "Sim. Advogados empresariais, trabalhistas e cíveis buscam constantemente assistentes técnicos confiáveis para formular quesitos e impugnar laudos."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuamos com Perícia Contábil e Valuation e queremos gerar mais demandas corporativas pelo Google."
+  },
+  "direito-licitacoes-e-contratos": {
+    "slug": "direito-licitacoes-e-contratos",
+    "nome": "Advogados de Licitações e Contratos Públicos",
+    "badge": "Google Ads · Direito de Licitações",
+    "headline": "Google Ads e Google Maps para Advocacia em Licitações e Contratos Administrativos",
+    "subheadline": "Atraia empresas fornecedoras do setor público que necessitam de impugnação de editais, recursos administrativos, mandados de segurança e reequilíbrio contratual.",
+    "campaignFocus": "Nova Lei de Licitações (14.133/2021) + Impugnações e Recursos + Reequilíbrio econômico-financeiro",
+    "typicalIntent": "Empresas licitantes com prazos curtos de edital ou retenção de pagamentos buscando assessoria jurídica ágil",
+    "bottomFunnelKeywords": [
+      "advogado especialista em licitações e contratos públicos",
+      "assessoria jurídica impugnação de edital licitação",
+      "advogado recurso administrativo pregão eletrônico",
+      "reequilíbrio econômico financeiro contrato público",
+      "defesa empresa inidoneidade licitação advogado"
+    ],
+    "negativeKeywords": [
+      "edital concurso público",
+      "comprasnet login grátis",
+      "curso pregoeiro gratuito",
+      "vaga auxiliar licitação",
+      "modelo recurso grátis"
+    ],
+    "deliverables": [
+      "Campanhas B2B segmentadas para empresas participantes de pregões eletrônicos e obras públicas",
+      "Negativação severa de concursos públicos, portais de compras governamentais e modelos gratuitos",
+      "Comunicação jurídica sóbria e informativa conforme o Provimento 205/2021 da OAB",
+      "Canal direto de WhatsApp corporativo para análise rápida de prazos de edital"
+    ],
+    "regulatoryNote": "Em estrita observância ao Provimento 205/2021 do CFOAB: publicidade estritamente informativa e sem mercantilização.",
+    "faqs": [
+      {
+        "q": "Como evitar cliques de concursandos ou pessoas procurando portais de compras públicas?",
+        "a": "Negativamos termos de concursos e acessos ao Comprasnet/PNCP e focamos em termos de assessoria jurídica empresarial para licitantes."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuamos com Direito de Licitações e Contratos Públicos e queremos estruturar nossa captação B2B no Google."
+  },
+  "medicina-fetal-obstetricia": {
+    "slug": "medicina-fetal-obstetricia",
+    "nome": "Clínicas de Medicina Fetal e Obstetrícia de Alto Risco",
+    "badge": "Google Ads · Medicina Fetal",
+    "headline": "Google Ads e Maps para Clínicas de Medicina Fetal e Pré-Natal de Alto Risco",
+    "subheadline": "Posicione sua clínica no topo das buscas de gestantes que procuram ultrassom morfológico de alta resolução, ecocardiografia fetal e acompanhamento obstétrico particular.",
+    "campaignFocus": "Ultrassom morfológico 1º e 2º trimestre + Ecocardiografia fetal + Obstetrícia de alto risco",
+    "typicalIntent": "Gestantes com pedido médico buscando precisão diagnóstica, equipamentos modernos e acolhimento",
+    "bottomFunnelKeywords": [
+      "clínica de medicina fetal perto de mim",
+      "ultrassom morfológico particular especialista",
+      "ecocardiografia fetal consulta e exame",
+      "obstetra alto risco acompanhamento particular",
+      "exame doppler obstétrico medicina fetal"
+    ],
+    "negativeKeywords": [
+      "sus posto saúde",
+      "ultrassom gratuito",
+      "teste gravidez farmácia",
+      "tabela chinesa",
+      "curso obstetrícia"
+    ],
+    "deliverables": [
+      "Campanhas específicas por exame fetal (morfológico com translucência nucal, ecocardiografia, perfil biofísico)",
+      "Otimização no Google Maps com fotos das salas de exame, estacionamento e avaliações de gestantes",
+      "Negativação de termos curiosos e buscas por atendimentos gratuitos na rede pública",
+      "Atendimento ágil via WhatsApp respeitando a janela ideal de semanas gestacionais para agendamento"
+    ],
+    "regulatoryNote": "Conforme a Resolução CFM nº 2.336/2023: comunicação informativa, acolhedora e ética.",
+    "faqs": [
+      {
+        "q": "Por que a velocidade de resposta no WhatsApp é crítica para Medicina Fetal?",
+        "a": "Exames como o morfológico de 1º trimestre possuem janela gestacional curta; responder rápido com disponibilidade de agenda garante o agendamento na clínica."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Administramos uma clínica de medicina fetal e queremos ampliar nossos agendamentos particulares pelo Google."
+  },
+  "neurocirurgia-coluna": {
+    "slug": "neurocirurgia-coluna",
+    "nome": "Neurocirurgiões e Clínicas de Coluna Vertebral",
+    "badge": "Google Ads · Neurocirurgia & Coluna",
+    "headline": "Google Ads e Google Meu Negócio para Neurocirurgiões e Especialistas em Coluna",
+    "subheadline": "Atraia pacientes particulares para avaliação de hérnia de disco, estenose do canal lombar, cirurgia minimamente invasiva e bloqueios da coluna dentro das normas do CFM.",
+    "campaignFocus": "Cirurgia minimamente invasiva de coluna + Hérnia de disco + Neurocirurgia particular",
+    "typicalIntent": "Pacientes com dor irradiada ou indicação cirúrgica buscando segunda opinião e técnica segura",
+    "bottomFunnelKeywords": [
+      "neurocirurgião especialista em coluna perto de mim",
+      "cirurgia hérnia de disco minimamente invasiva particular",
+      "médico especialista coluna vertebral consulta",
+      "avaliação estenose lombar neurocirurgião",
+      "endoscopia de coluna consulta especialista"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "exercício caseiro coluna",
+      "colchão ortopédico",
+      "cadeira ergonômica",
+      "massagem barata"
+    ],
+    "deliverables": [
+      "Segmentação por patologias de alta complexidade (hérnia cervical/lombar, estenose, espondilolistese, tumores)",
+      "Negativação de produtos comerciais (colchões, cintas, cadeiras) e buscas por exercícios caseiros",
+      "Posicionamento no Top 3 do Google Maps com foco em autoridade clínica e localização do consultório",
+      "Fluxo de WhatsApp estruturado para pré-agendamento de consultas com ressonância magnética"
+    ],
+    "regulatoryNote": "Em estrita observância à Resolução CFM nº 2.336/2023: sobriedade médica e ausência de promessas de cura.",
+    "faqs": [
+      {
+        "q": "É possível captar pacientes que buscam segunda opinião cirúrgica para coluna?",
+        "a": "Sim. Campanhas bem segmentadas para avaliação com neurocirurgião alcançam pacientes com exame em mãos que valorizam técnicas minimamente invasivas e segurança."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou neurocirurgião especialista em coluna e quero estruturar nossa captação particular no Google."
+  },
+  "cirurgia-de-cabeca-e-pescoco": {
+    "slug": "cirurgia-de-cabeca-e-pescoco",
+    "nome": "Cirurgiões de Cabeça e Pescoço",
+    "badge": "Google Ads · Cabeça e Pescoço",
+    "headline": "Google Ads e Maps para Cirurgiões de Cabeça e Pescoço (Tireoide e Paratireoide)",
+    "subheadline": "Conecte seu consultório a pacientes particulares com diagnóstico ou investigação de nódulos de tireoide, paratireoide, glândulas salivares e cirurgias cervicais.",
+    "campaignFocus": "Cirurgia de tireoide e paratireoide + Nódulos cervicais + Glândulas salivares",
+    "typicalIntent": "Pacientes recém-diagnosticados com nódulo ou encaminhamento buscando segurança cirúrgica e preservação vocal",
+    "bottomFunnelKeywords": [
+      "cirurgião de cabeça e pescoço particular perto de mim",
+      "especialista cirurgia de tireoide consulta",
+      "médico especialista nódulo tireoide particular",
+      "cirurgia paratireoide e glândulas salivares",
+      "avaliação cirurgião cabeça e pescoço"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "gratuito",
+      "dor de garganta remédio",
+      "torcicolo caseiro",
+      "vaga residência"
+    ],
+    "deliverables": [
+      "Campanhas de Rede de Pesquisa orientadas para investigação cirúrgica de tireoide, paratireoide e lesões cervicais",
+      "Exclusão de buscas por sintomas gripais simples, dores musculares e atendimento gratuito",
+      "Presença no Google Maps transmitindo autoridade técnica, CRM/RQE e acolhimento ao paciente",
+      "Atendimento organizado via WhatsApp para recepção de ultrassons e PAAF antes da consulta"
+    ],
+    "regulatoryNote": "Conforme a Resolução CFM nº 2.336/2023: comunicação ética, técnica e estritamente informativa.",
+    "faqs": [
+      {
+        "q": "Como evitar cliques de pessoas buscando apenas tratamento para dor de garganta comum?",
+        "a": "Focamos as palavras-chave em 'cirurgião de cabeça e pescoço', 'nódulo de tireoide' e 'tireoidectomia', negativando termos genéricos de sintomas virais."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou cirurgião de cabeça e pescoço e quero atrair pacientes particulares qualificados no Google."
+  },
+  "cirurgia-da-mao": {
+    "slug": "cirurgia-da-mao",
+    "nome": "Cirurgiões da Mão e Clínicas de Microcirurgia",
+    "badge": "Google Ads · Cirurgia da Mão",
+    "headline": "Google Ads e Google Meu Negócio para Cirurgiões da Mão e Microcirurgia",
+    "subheadline": "Atraia pacientes particulares para tratamento da síndrome do túnel do carpo, lesões de tendões e nervos, fraturas complexas de punho e artroscopia da mão em conformidade com o CFM.",
+    "campaignFocus": "Microcirurgia de mão e punho + Síndrome do túnel do carpo + Consultas particulares de alta complexidade",
+    "typicalIntent": "Pacientes com dor crônica, compressão nervosa ou trauma recente buscando especialista dedicado",
+    "bottomFunnelKeywords": [
+      "cirurgião da mão especialista perto de mim",
+      "médico especialista túnel do carpo consulta",
+      "cirurgia de mão e punho particular",
+      "ortopedista especialista em mão e microcirurgia",
+      "tratamento lesão tendão e nervo da mão"
+    ],
+    "negativeKeywords": [
+      "sus",
+      "fisioterapia gratuita",
+      "curso anatomia",
+      "atestado médico",
+      "remédio caseiro"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas para patologias de alta demanda (túnel do carpo, dedo em gatilho, cistos, fraturas)",
+      "Negativação de buscas por pronto-socorro público, receitas caseiras e fisioterapia genérica",
+      "Otimização do Google Maps destacando RQE em Cirurgia da Mão e facilidade de agendamento particular",
+      "Triagem consultiva no WhatsApp para agilizar encaminhamento com exames de imagem prévios"
+    ],
+    "regulatoryNote": "Em estrita observância à Resolução CFM nº 2.336/2023: publicidade médica informativa, ética e sem promessas de resultado.",
+    "faqs": [
+      {
+        "q": "Como diferenciar meu consultório de ortopedistas generalistas no Google?",
+        "a": "Estruturamos os anúncios e a ficha no Maps com termos específicos de subespecialidade (microcirurgia, túnel do carpo, artroscopia de punho) e exibição do RQE do cirurgião."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou cirurgião da mão e quero estruturar a captação de pacientes particulares pelo Google."
+  },
   "topografia-e-georreferenciamento": {
     "slug": "topografia-e-georreferenciamento",
     "nome": "Empresas de Topografia, Drone e Georreferenciamento",

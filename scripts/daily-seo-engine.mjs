@@ -3495,6 +3495,499 @@ export const MASTER_NICHES = [
       }
     ],
     waMessage: "Olá, Leonardo! Temos empresa de topografia e georreferenciamento e queremos captar mais contratos pelo Google."
+  },
+
+  // --- LOTE 15 (Publicação em 09/12/2026) ---
+  {
+    slug: "cirurgia-da-mao",
+    nome: "Cirurgiões da Mão e Clínicas de Microcirurgia",
+    badge: "Cirurgia da Mão",
+    headline: "Google Ads e Google Meu Negócio para Cirurgiões da Mão e Microcirurgia",
+    subheadline: "Atraia pacientes particulares para tratamento da síndrome do túnel do carpo, lesões de tendões e nervos, fraturas complexas de punho e artroscopia da mão em conformidade com o CFM.",
+    campaignFocus: "Microcirurgia de mão e punho + Síndrome do túnel do carpo + Consultas particulares de alta complexidade",
+    typicalIntent: "Pacientes com dor crônica, compressão nervosa ou trauma recente buscando especialista dedicado",
+    bottomFunnelKeywords: [
+      "cirurgião da mão especialista perto de mim",
+      "médico especialista túnel do carpo consulta",
+      "cirurgia de mão e punho particular",
+      "ortopedista especialista em mão e microcirurgia",
+      "tratamento lesão tendão e nervo da mão"
+    ],
+    negativeKeywords: ["sus", "fisioterapia gratuita", "curso anatomia", "atestado médico", "remédio caseiro"],
+    deliverables: [
+      "Campanhas segmentadas para patologias de alta demanda (túnel do carpo, dedo em gatilho, cistos, fraturas)",
+      "Negativação de buscas por pronto-socorro público, receitas caseiras e fisioterapia genérica",
+      "Otimização do Google Maps destacando RQE em Cirurgia da Mão e facilidade de agendamento particular",
+      "Triagem consultiva no WhatsApp para agilizar encaminhamento com exames de imagem prévios"
+    ],
+    regulatoryNote: "Em estrita observância à Resolução CFM nº 2.336/2023: publicidade médica informativa, ética e sem promessas de resultado.",
+    faqs: [
+      {
+        q: "Como diferenciar meu consultório de ortopedistas generalistas no Google?",
+        a: "Estruturamos os anúncios e a ficha no Maps com termos específicos de subespecialidade (microcirurgia, túnel do carpo, artroscopia de punho) e exibição do RQE do cirurgião."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Sou cirurgião da mão e quero estruturar a captação de pacientes particulares pelo Google."
+  },
+  {
+    slug: "cirurgia-de-cabeca-e-pescoco",
+    nome: "Cirurgiões de Cabeça e Pescoço",
+    badge: "Cabeça e Pescoço",
+    headline: "Google Ads e Maps para Cirurgiões de Cabeça e Pescoço (Tireoide e Paratireoide)",
+    subheadline: "Conecte seu consultório a pacientes particulares com diagnóstico ou investigação de nódulos de tireoide, paratireoide, glândulas salivares e cirurgias cervicais.",
+    campaignFocus: "Cirurgia de tireoide e paratireoide + Nódulos cervicais + Glândulas salivares",
+    typicalIntent: "Pacientes recém-diagnosticados com nódulo ou encaminhamento buscando segurança cirúrgica e preservação vocal",
+    bottomFunnelKeywords: [
+      "cirurgião de cabeça e pescoço particular perto de mim",
+      "especialista cirurgia de tireoide consulta",
+      "médico especialista nódulo tireoide particular",
+      "cirurgia paratireoide e glândulas salivares",
+      "avaliação cirurgião cabeça e pescoço"
+    ],
+    negativeKeywords: ["sus", "gratuito", "dor de garganta remédio", "torcicolo caseiro", "vaga residência"],
+    deliverables: [
+      "Campanhas de Rede de Pesquisa orientadas para investigação cirúrgica de tireoide, paratireoide e lesões cervicais",
+      "Exclusão de buscas por sintomas gripais simples, dores musculares e atendimento gratuito",
+      "Presença no Google Maps transmitindo autoridade técnica, CRM/RQE e acolhimento ao paciente",
+      "Atendimento organizado via WhatsApp para recepção de ultrassons e PAAF antes da consulta"
+    ],
+    regulatoryNote: "Conforme a Resolução CFM nº 2.336/2023: comunicação ética, técnica e estritamente informativa.",
+    faqs: [
+      {
+        q: "Como evitar cliques de pessoas buscando apenas tratamento para dor de garganta comum?",
+        a: "Focamos as palavras-chave em 'cirurgião de cabeça e pescoço', 'nódulo de tireoide' e 'tireoidectomia', negativando termos genéricos de sintomas virais."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Sou cirurgião de cabeça e pescoço e quero atrair pacientes particulares qualificados no Google."
+  },
+  {
+    slug: "neurocirurgia-coluna",
+    nome: "Neurocirurgiões e Clínicas de Coluna Vertebral",
+    badge: "Neurocirurgia & Coluna",
+    headline: "Google Ads e Google Meu Negócio para Neurocirurgiões e Especialistas em Coluna",
+    subheadline: "Atraia pacientes particulares para avaliação de hérnia de disco, estenose do canal lombar, cirurgia minimamente invasiva e bloqueios da coluna dentro das normas do CFM.",
+    campaignFocus: "Cirurgia minimamente invasiva de coluna + Hérnia de disco + Neurocirurgia particular",
+    typicalIntent: "Pacientes com dor irradiada ou indicação cirúrgica buscando segunda opinião e técnica segura",
+    bottomFunnelKeywords: [
+      "neurocirurgião especialista em coluna perto de mim",
+      "cirurgia hérnia de disco minimamente invasiva particular",
+      "médico especialista coluna vertebral consulta",
+      "avaliação estenose lombar neurocirurgião",
+      "endoscopia de coluna consulta especialista"
+    ],
+    negativeKeywords: ["sus", "exercício caseiro coluna", "colchão ortopédico", "cadeira ergonômica", "massagem barata"],
+    deliverables: [
+      "Segmentação por patologias de alta complexidade (hérnia cervical/lombar, estenose, espondilolistese, tumores)",
+      "Negativação de produtos comerciais (colchões, cintas, cadeiras) e buscas por exercícios caseiros",
+      "Posicionamento no Top 3 do Google Maps com foco em autoridade clínica e localização do consultório",
+      "Fluxo de WhatsApp estruturado para pré-agendamento de consultas com ressonância magnética"
+    ],
+    regulatoryNote: "Em estrita observância à Resolução CFM nº 2.336/2023: sobriedade médica e ausência de promessas de cura.",
+    faqs: [
+      {
+        q: "É possível captar pacientes que buscam segunda opinião cirúrgica para coluna?",
+        a: "Sim. Campanhas bem segmentadas para avaliação com neurocirurgião alcançam pacientes com exame em mãos que valorizam técnicas minimamente invasivas e segurança."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Sou neurocirurgião especialista em coluna e quero estruturar nossa captação particular no Google."
+  },
+  {
+    slug: "medicina-fetal-obstetricia",
+    nome: "Clínicas de Medicina Fetal e Obstetrícia de Alto Risco",
+    badge: "Medicina Fetal",
+    headline: "Google Ads e Maps para Clínicas de Medicina Fetal e Pré-Natal de Alto Risco",
+    subheadline: "Posicione sua clínica no topo das buscas de gestantes que procuram ultrassom morfológico de alta resolução, ecocardiografia fetal e acompanhamento obstétrico particular.",
+    campaignFocus: "Ultrassom morfológico 1º e 2º trimestre + Ecocardiografia fetal + Obstetrícia de alto risco",
+    typicalIntent: "Gestantes com pedido médico buscando precisão diagnóstica, equipamentos modernos e acolhimento",
+    bottomFunnelKeywords: [
+      "clínica de medicina fetal perto de mim",
+      "ultrassom morfológico particular especialista",
+      "ecocardiografia fetal consulta e exame",
+      "obstetra alto risco acompanhamento particular",
+      "exame doppler obstétrico medicina fetal"
+    ],
+    negativeKeywords: ["sus posto saúde", "ultrassom gratuito", "teste gravidez farmácia", "tabela chinesa", "curso obstetrícia"],
+    deliverables: [
+      "Campanhas específicas por exame fetal (morfológico com translucência nucal, ecocardiografia, perfil biofísico)",
+      "Otimização no Google Maps com fotos das salas de exame, estacionamento e avaliações de gestantes",
+      "Negativação de termos curiosos e buscas por atendimentos gratuitos na rede pública",
+      "Atendimento ágil via WhatsApp respeitando a janela ideal de semanas gestacionais para agendamento"
+    ],
+    regulatoryNote: "Conforme a Resolução CFM nº 2.336/2023: comunicação informativa, acolhedora e ética.",
+    faqs: [
+      {
+        q: "Por que a velocidade de resposta no WhatsApp é crítica para Medicina Fetal?",
+        a: "Exames como o morfológico de 1º trimestre possuem janela gestacional curta; responder rápido com disponibilidade de agenda garante o agendamento na clínica."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Administramos uma clínica de medicina fetal e queremos ampliar nossos agendamentos particulares pelo Google."
+  },
+  {
+    slug: "direito-licitacoes-e-contratos",
+    nome: "Advogados de Licitações e Contratos Públicos",
+    badge: "Direito de Licitações",
+    headline: "Google Ads e Google Maps para Advocacia em Licitações e Contratos Administrativos",
+    subheadline: "Atraia empresas fornecedoras do setor público que necessitam de impugnação de editais, recursos administrativos, mandados de segurança e reequilíbrio contratual.",
+    campaignFocus: "Nova Lei de Licitações (14.133/2021) + Impugnações e Recursos + Reequilíbrio econômico-financeiro",
+    typicalIntent: "Empresas licitantes com prazos curtos de edital ou retenção de pagamentos buscando assessoria jurídica ágil",
+    bottomFunnelKeywords: [
+      "advogado especialista em licitações e contratos públicos",
+      "assessoria jurídica impugnação de edital licitação",
+      "advogado recurso administrativo pregão eletrônico",
+      "reequilíbrio econômico financeiro contrato público",
+      "defesa empresa inidoneidade licitação advogado"
+    ],
+    negativeKeywords: ["edital concurso público", "comprasnet login grátis", "curso pregoeiro gratuito", "vaga auxiliar licitação", "modelo recurso grátis"],
+    deliverables: [
+      "Campanhas B2B segmentadas para empresas participantes de pregões eletrônicos e obras públicas",
+      "Negativação severa de concursos públicos, portais de compras governamentais e modelos gratuitos",
+      "Comunicação jurídica sóbria e informativa conforme o Provimento 205/2021 da OAB",
+      "Canal direto de WhatsApp corporativo para análise rápida de prazos de edital"
+    ],
+    regulatoryNote: "Em estrita observância ao Provimento 205/2021 do CFOAB: publicidade estritamente informativa e sem mercantilização.",
+    faqs: [
+      {
+        q: "Como evitar cliques de concursandos ou pessoas procurando portais de compras públicas?",
+        a: "Negativamos termos de concursos e acessos ao Comprasnet/PNCP e focamos em termos de assessoria jurídica empresarial para licitantes."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Atuamos com Direito de Licitações e Contratos Públicos e queremos estruturar nossa captação B2B no Google."
+  },
+  {
+    slug: "pericia-contabil-e-financeira",
+    nome: "Peritos Contábeis, Auditoria e Valuation Empresarial",
+    badge: "Perícia Contábil & Valuation",
+    headline: "Google Ads e Maps para Peritos Contábeis, Assistência Técnica e Valuation",
+    subheadline: "Conecte seu escritório a advogados, sócios e diretorias financeiras que buscam perícia contábil judicial/extrajudicial, apuração de haveres e avaliação de empresas.",
+    campaignFocus: "Assistência técnica pericial + Apuração de haveres societários + Valuation e perícia bancária",
+    typicalIntent: "Advogados e empresários em litígio societário, trabalhista ou contratual precisando de laudo técnico robusto",
+    bottomFunnelKeywords: [
+      "perito contábil assistente técnico empresa",
+      "escritório perícia contábil judicial e extrajudicial",
+      "laudo apuração de haveres dissolução societária",
+      "consultoria valuation avaliação de empresas",
+      "perícia financeira cálculos trabalhistas e bancários"
+    ],
+    negativeKeywords: ["curso perito contábil grátis", "concurso perito criminal", "planilha grátis", "vaga estágio contábil", "o que faz um perito"],
+    deliverables: [
+      "Campanhas B2B separadas entre assistência técnica para escritórios de advocacia e valuation empresarial",
+      "Negativação de concursos públicos de perito criminal, cursos e buscas por planilhas gratuitas",
+      "Presença no Google Maps destacando registro no CRC/CNPC e experiência em laudos complexos",
+      "Triagem consultiva no WhatsApp coletando tipo de demanda (judicial, societária ou M&A) e prazo processual"
+    ],
+    faqs: [
+      {
+        q: "Vale a pena anunciar assistência técnica contábil para outros escritórios de advocacia?",
+        a: "Sim. Advogados empresariais, trabalhistas e cíveis buscam constantemente assistentes técnicos confiáveis para formular quesitos e impugnar laudos."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Atuamos com Perícia Contábil e Valuation e queremos gerar mais demandas corporativas pelo Google."
+  },
+  {
+    slug: "tratamento-de-agua-e-efluentes",
+    nome: "Empresas de Tratamento de Água, ETA e Efluentes (ETE)",
+    badge: "Tratamento de Água & Efluentes",
+    headline: "Google Ads e Google Meu Negócio para Empresas de Tratamento de Água e Efluentes",
+    subheadline: "Gere orçamentos B2B de indústrias, condomínios, hospitais e agronegócio para projeto, implantação e operação de ETA, ETE e sistemas de reuso de água.",
+    campaignFocus: "Estação de tratamento de efluentes (ETE) + ETA industrial + Reuso e adequação ambiental",
+    typicalIntent: "Gestores industriais, engenheiros ambientais e síndicos com exigência de órgão ambiental ou redução de custo hídrico",
+    bottomFunnelKeywords: [
+      "empresa estação de tratamento de efluentes ete",
+      "projeto e implantação eta industrial orçamento",
+      "manutenção e operação de ete e eta terceirizada",
+      "sistema de reuso de água industrial empresa",
+      "tratamento de efluentes industriais licenciamento"
+    ],
+    negativeKeywords: ["filtro de barro", "purificador residencial", "limpeza caixa d'água casa", "cloro piscina preço", "curso tratamento água"],
+    deliverables: [
+      "Campanhas B2B focadas em indústrias, frigoríficos, shoppings, condomínios logísticos e hospitais",
+      "Negativação rigorosa de purificadores domésticos, filtros de cozinha e limpeza de caixa d'água residencial",
+      "Google Meu Negócio com portfólio técnico de estações compactas e serviços de operação assistida",
+      "Qualificação prévia no WhatsApp solicitando segmento da planta, vazão estimada (m³/dia) e município"
+    ],
+    faqs: [
+      {
+        q: "Como filtrar pedidos domésticos de filtro residencial e limpeza de caixa d'água?",
+        a: "Usamos palavras-chave técnicas B2B (ETE, ETA, efluentes industriais) e negativamos termos residenciais como 'purificador', 'torneira', 'piscina' e 'residencial'."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Nossa empresa projeta e opera sistemas de tratamento de água e efluentes e queremos captar mais contratos B2B."
+  },
+  {
+    slug: "refrigeracao-industrial-camaras-frias",
+    nome: "Empresas de Refrigeração Industrial e Câmaras Frias",
+    badge: "Refrigeração Industrial",
+    headline: "Google Ads e Maps para Refrigeração Industrial, Câmaras Frias e Chillers",
+    subheadline: "Feche contratos de projeto, montagem e manutenção preventiva/corretiva de câmaras frigoríficas, túneis de congelamento e chillers para indústrias e varejo alimentar.",
+    campaignFocus: "Câmaras frias sob medida + Manutenção de chillers e racks + Contratos PMOC industriais",
+    typicalIntent: "Indústrias de alimentos, centros de distribuição, supermercados e farmácias com expansão ou urgência térmica",
+    bottomFunnelKeywords: [
+      "empresa montagem câmara fria industrial orçamento",
+      "manutenção refrigeração industrial chiller perto de mim",
+      "fabricante de câmara frigorífica sob medida",
+      "túnel de congelamento rápido projeto empresa",
+      "contrato manutenção preventiva refrigeração comercial"
+    ],
+    negativeKeywords: ["geladeira consul assistência", "freezer horizontal usado", "conserto frigobar", "ar condicionado portátil", "vaga mecânico"],
+    deliverables: [
+      "Campanhas segmentadas entre novos projetos (câmaras frias e túneis) e contratos de manutenção industrial",
+      "Negativação absoluta de linha branca doméstica (geladeiras, freezers residenciais, micro-ondas)",
+      "Presença no Google Maps destacando atendimento técnico ágil, cobertura regional e engenharia térmica",
+      "Triagem no WhatsApp coletando dimensões/temperatura desejada (resfriados ou congelados) e cidade da obra"
+    ],
+    faqs: [
+      {
+        q: "Como impedir que donos de casa ligando para consertar geladeira consumam nosso orçamento?",
+        a: "Negativamos marcas e termos de linha branca doméstica ('geladeira', 'duplex', 'frost free', 'frigobar') e focamos o leilão em 'câmara fria', 'chiller' e 'refrigeração industrial'."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Trabalhamos com refrigeração industrial e câmaras frias e queremos gerar mais orçamentos B2B no Google."
+  },
+
+  // --- LOTE 16 (Publicação em 10/12/2026) ---
+  {
+    slug: "cirurgia-toracica",
+    nome: "Cirurgiões Torácicos e Clínicas de Tórax",
+    badge: "Cirurgia Torácica",
+    headline: "Google Ads e Google Meu Negócio para Cirurgiões Torácicos",
+    subheadline: "Atraia pacientes particulares para avaliação especializada de nódulos pulmonares, hiperidrose, deformidades torácicas e cirurgia torácica minimamente invasiva/robótica.",
+    campaignFocus: "Cirurgia torácica minimamente invasiva + Nódulos pulmonares + Simpatectomia para hiperidrose",
+    typicalIntent: "Pacientes com achado em tomografia ou hiperidrose severa buscando cirurgião torácico experiente",
+    bottomFunnelKeywords: [
+      "cirurgião torácico particular perto de mim",
+      "médico especialista nódulo pulmonar consulta",
+      "cirurgia hiperidrose simpatectomia especialista",
+      "cirurgia torácica robótica e videotoracoscopia",
+      "avaliação especialista cirurgia do tórax"
+    ],
+    negativeKeywords: ["sus", "xarope tosse", "dor nas costas remédio", "desodorante hiperidrose", "vaga médico"],
+    deliverables: [
+      "Campanhas éticas separadas para investigação de nódulos/mediastino e tratamento de hiperidrose",
+      "Negativação de produtos de farmácia, desodorantes e receitas caseiras",
+      "Google Meu Negócio otimizado com RQE, hospitais de atuação e canal de agendamento particular",
+      "Atendimento consultivo via WhatsApp para organização de tomografias antes da consulta"
+    ],
+    regulatoryNote: "Em estrita observância à Resolução CFM nº 2.336/2023: publicidade médica informativa e ética.",
+    faqs: [
+      {
+        q: "Como separar buscas de pacientes buscando cirurgia para hiperidrose de quem busca apenas cremes?",
+        a: "Segmentamos palavras-chave de intenção cirúrgica ('simpatectomia torácica', 'cirurgião torácico hiperidrose') e negativamos termos cosméticos e farmacêuticos."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Sou cirurgião torácico e quero estruturar minha presença ética e particular no Google."
+  },
+  {
+    slug: "cirurgia-do-aparelho-digestivo",
+    nome: "Cirurgiões do Aparelho Digestivo",
+    badge: "Aparelho Digestivo",
+    headline: "Google Ads e Maps para Cirurgiões do Aparelho Digestivo e Videolaparoscopia",
+    subheadline: "Posicione seu consultório para pacientes particulares que buscam cirurgia de vesícula, hérnia inguinal/umbilical, refluxo e procedimentos digestivos por videolaparoscopia.",
+    campaignFocus: "Cirurgia de vesícula (colecistectomia) + Hérnias abdominais + Cirurgia do refluxo",
+    typicalIntent: "Pacientes com cálculo biliar ou hérnia diagnosticada procurando cirurgia rápida e segura com especialista",
+    bottomFunnelKeywords: [
+      "cirurgião aparelho digestivo particular perto de mim",
+      "cirurgia pedra na vesícula videolaparoscopia",
+      "médico especialista cirurgia hérnia inguinal",
+      "cirurgia refluxo gastroesofágico particular",
+      "consulta cirurgião digestivo avaliação"
+    ],
+    negativeKeywords: ["sus fila", "chá para pedra na vesícula", "remédio caseiro azia", "cinta para hérnia barata", "dieta refluxo grátis"],
+    deliverables: [
+      "Campanhas segmentadas por procedimento cirúrgico (vesícula biliar, hérnias abdominais e hiato/refluxo)",
+      "Negativação agressiva de receitas caseiras, chás e buscas por filas públicas",
+      "Perfil no Google Maps otimizado destacando técnica laparoscópica/robótica e credenciais do médico",
+      "Fluxo de WhatsApp para agendamento rápido de avaliação cirúrgica com exames"
+    ],
+    regulatoryNote: "Conforme a Resolução CFM nº 2.336/2023: comunicação médica objetiva, ética e sem sensacionalismo.",
+    faqs: [
+      {
+        q: "Quais procedimentos geram maior volume de busca particular na cirurgia digestiva?",
+        a: "Colecistectomia por videolaparoscopia (pedra na vesícula) e correção de hérnias inguinais e umbilicais concentram alta intenção de agendamento."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Sou cirurgião do aparelho digestivo e quero atrair mais consultas cirúrgicas particulares no Google."
+  },
+  {
+    slug: "home-care-e-enfermagem",
+    nome: "Empresas de Home Care e Internação Domiciliar",
+    badge: "Home Care & Enfermagem",
+    headline: "Google Ads e Google Meu Negócio para Empresas de Home Care e Assistência Domiciliar",
+    subheadline: "Conecte sua equipe a famílias que precisam de internação domiciliar particular, técnicos de enfermagem 24h, pós-operatório assistido e reabilitação em casa.",
+    campaignFocus: "Internação domiciliar particular + Enfermagem 24h + Cuidados pós-operatórios e idosos",
+    typicalIntent: "Familiares em alta hospitalar buscando suporte imediato, seguro e regularizado no domicílio",
+    bottomFunnelKeywords: [
+      "empresa de home care particular perto de mim",
+      "técnico de enfermagem domiciliar 24 horas",
+      "internação domiciliar pós operatório empresa",
+      "cuidador e enfermagem para idosos acamados",
+      "orçamento assistência domiciliar home care"
+    ],
+    negativeKeywords: ["vaga técnico enfermagem", "salário cuidador", "curso cuidador grátis", "sus melhor em casa", "estágio enfermagem"],
+    deliverables: [
+      "Campanhas orientadas para famílias em transição hospitalar com necessidade imediata de equipe domiciliar",
+      "Negativação rigorosa de vagas de emprego, cursos de cuidador e programas públicos gratuitos",
+      "Google Meu Negócio destacando cobertura 24h, supervisão de enfermagem e avaliações de familiares",
+      "Triagem ágil via WhatsApp coletando cidade, nível de complexidade assistencial e carga horária (12h/24h)"
+    ],
+    faqs: [
+      {
+        q: "Como evitar que candidatos buscando vaga de técnico de enfermagem ou cuidador cliquem nos anúncios?",
+        a: "Aplicamos listas negativas extensas para termos de RH ('vaga', 'currículo', 'salário', 'trabalhe conosco', 'curso') e copy direcionada exclusivamente a familiares contratantes."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Temos uma empresa de Home Care e queremos gerar mais solicitações particulares pelo Google."
+  },
+  {
+    slug: "clinica-de-hemodialise-e-infusao",
+    nome: "Clínicas de Infusão de Imunobiológicos e Terapias Assistidas",
+    badge: "Clínica de Infusão",
+    headline: "Google Ads e Maps para Clínicas de Infusão de Imunobiológicos e Terapia Assistida",
+    subheadline: "Atraia pacientes com prescrição médica buscando centro de infusão seguro e confortável para imunobiológicos, ferro endovenoso e terapias especiais.",
+    campaignFocus: "Infusão de imunobiológicos + Ferro endovenoso + Terapia assistida ambulatorial",
+    typicalIntent: "Pacientes reumatológicos, dermatológicos, gastrointestinais ou oncológicos buscando estrutura segura para aplicação",
+    bottomFunnelKeywords: [
+      "clínica de infusão de imunobiológicos perto de mim",
+      "aplicação ferro endovenoso clínica particular",
+      "centro de terapia assistida infusão médica",
+      "clínica aplicação medicamento biológico",
+      "agendar infusão ambulatorial com supervisão médica"
+    ],
+    negativeKeywords: ["comprar remédio barato", "bula medicamento", "sus farmácia alto custo", "efeito colateral fórum", "vaga enfermeiro"],
+    deliverables: [
+      "Campanhas segmentadas para busca ativa de aplicação assistida e infusões ambulatoriais com supervisão médica",
+      "Negativação de buscas por compra direta de medicamentos em farmácia, bulas e fóruns",
+      "Otimização no Google Maps com foco em conforto das poltronas, protocolos de segurança e acessibilidade",
+      "Canal de WhatsApp preparado para recepção da prescrição médica e orientação de agendamento"
+    ],
+    regulatoryNote: "Em estrita observância à Resolução CFM nº 2.336/2023: comunicação ética e exclusivamente informativa.",
+    faqs: [
+      {
+        q: "Como o Google Ads ajuda clínicas de infusão a receberem pacientes já com receita médica?",
+        a: "Anunciamos termos de aplicação assistida e centro de infusão, filtrando quem apenas pesquisa preços de medicamentos sem prescrição."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Administramos uma clínica de terapia infusional e queremos estruturar nossa visibilidade no Google."
+  },
+  {
+    slug: "direito-franquias-e-varejo",
+    nome: "Advogados de Franquias, COF e Expansão Comercial",
+    badge: "Direito de Franquias",
+    headline: "Google Ads e Google Maps para Advocacia em Franquias (COF) e Varejo",
+    subheadline: "Posicione seu escritório para atender marcas em expansão e investidores que buscam elaboração de Circular de Oferta de Franquia (COF), contratos e resolução de conflitos.",
+    campaignFocus: "Formatação jurídica de franquias (COF) + Contratos de franquia + Contencioso franqueado/franqueador",
+    typicalIntent: "Empresários querendo formatar sua rede ou resolver disputas contratuais sob a Lei 13.966/2019",
+    bottomFunnelKeywords: [
+      "advogado especialista em franquias e cof",
+      "escritório advocacia formatação jurídica franquia",
+      "revisão contrato de franquia e cof advogado",
+      "advogado rescisão contrato franquia empresarial",
+      "assessoria jurídica expansão rede de varejo"
+    ],
+    negativeKeywords: ["franquia barata até 5 mil", "melhores franquias para investir", "como abrir franquia correios", "modelo contrato grátis", "pdf lei franquia"],
+    deliverables: [
+      "Campanhas B2B focadas em empresários que desejam franquear negócios ou revisar contratos de adesão",
+      "Negativação pesada de buscas por compra de franquias baratas e rankings de investimento",
+      "Comunicação jurídica sóbria e informativa em total conformidade com o Provimento 205/2021 da OAB",
+      "Direcionamento para contato via WhatsApp corporativo do escritório"
+    ],
+    regulatoryNote: "Conforme o Provimento 205/2021 do CFOAB: publicidade informativa, sóbria e sem mercantilização.",
+    faqs: [
+      {
+        q: "Como evitar pessoas querendo apenas comprar uma franquia barata em vez de contratar um advogado?",
+        a: "Negativamos termos como 'franquia barata', 'investir', 'lucrativa' e 'top franquias', mantendo os anúncios restritos a assessoria jurídica, COF e contratos."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Atuamos com Direito de Franquias e Expansão Comercial e queremos captar demandas empresariais no Google."
+  },
+  {
+    slug: "consultoria-seguranca-do-trabalho-esocial",
+    nome: "Consultorias de Segurança do Trabalho (PGR, LTCAT e eSocial)",
+    badge: "Segurança do Trabalho & eSocial",
+    headline: "Google Ads e Maps para Consultorias de Segurança do Trabalho (PGR, LTCAT e eSocial)",
+    subheadline: "Feche contratos recorrentes B2B de elaboração de PGR, LTCAT, PCMSO, laudos de insalubridade e envio mensal dos eventos de SST ao eSocial.",
+    campaignFocus: "Elaboração de PGR e LTCAT + Gestão SST no eSocial + Contratos empresariais recorrentes",
+    typicalIntent: "Empresários, RH e contadores precisando regularizar SST com urgência para evitar multas trabalhistas",
+    bottomFunnelKeywords: [
+      "empresa consultoria pgr e ltcat orçamento",
+      "assessoria segurança do trabalho esocial sst",
+      "laudo insalubridade e periculosidade empresa",
+      "empresa medicina e segurança do trabalho b2b",
+      "renovação pgr e pcmso contrato mensal"
+    ],
+    negativeKeywords: ["vaga técnico segurança trabalho", "curso nr35 grátis", "modelo pgr word grátis", "salário engenheiro segurança", "apostila sst"],
+    deliverables: [
+      "Campanhas B2B separadas por necessidade (PGR/PCMSO, LTCAT/eSocial, treinamentos de NRs in company)",
+      "Negativação rigorosa de vagas de técnico de segurança, cursos gratuitos e modelos editáveis",
+      "Google Meu Negócio otimizado para captar empresas da região metropolitana e polos industriais",
+      "Triagem no WhatsApp solicitando CNPJ/ramo, número de colaboradores e cidade da empresa"
+    ],
+    faqs: [
+      {
+        q: "Por que consultorias de SST atraem tantos cliques de pessoas procurando emprego no Google Ads?",
+        a: "Sem negativação rigorosa de 'vaga', 'currículo', 'salário' e 'técnico de segurança emprego', grande parte da verba é gasta por profissionais procurando recolocação."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Temos uma consultoria de Segurança do Trabalho e queremos fechar mais contratos de PGR, LTCAT e eSocial."
+  },
+  {
+    slug: "aluguel-de-equipamentos-obras",
+    nome: "Locadoras de Máquinas, Plataformas e Equipamentos para Obras",
+    badge: "Locação de Equipamentos",
+    headline: "Google Ads e Google Meu Negócio para Locadoras de Equipamentos e Plataformas para Obras",
+    subheadline: "Gere pedidos de locação de construtoras, indústrias e empreiteiras para plataformas elevatórias, miniescavadeiras, andaimes, compactadores e torres de iluminação.",
+    campaignFocus: "Plataformas elevatórias (PTA) + Linha amarela compacta + Locação corporativa de obras",
+    typicalIntent: "Compradores de obra, engenheiros e mestres de obra com necessidade imediata de entrega no canteiro",
+    bottomFunnelKeywords: [
+      "locação plataforma elevatória tesoura perto de mim",
+      "aluguel de equipamentos para construção civil empresa",
+      "locação miniescavadeira e bobcat orçamento",
+      "aluguel de andaimes e escoramentos obra",
+      "locadora de máquinas pesadas e ferramentas b2b"
+    ],
+    negativeKeywords: ["comprar usada olx", "conserto furadeira casa", "vaga operador máquina", "curso operador empilhadeira", "manual operador pdf"],
+    deliverables: [
+      "Campanhas segmentadas por família de equipamento de maior margem (plataformas tesoura/articulada, miniescavadeiras, andaimes)",
+      "Segmentação geográfica precisa respeitando o raio econômico de frete da sua frota",
+      "Google Maps otimizado destacando disponibilidade de frota, entrega rápida e revisões em dia",
+      "Qualificação ágil no WhatsApp coletando equipamento, altura/capacidade, período de locação e endereço da obra"
+    ],
+    faqs: [
+      {
+        q: "Como limitar os anúncios apenas para cidades onde o frete do equipamento é viável?",
+        a: "Configuramos segmentação por raio e lista explícita de municípios atendidos, evitando pedidos fora da área de logística da locadora."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Administramos uma locadora de equipamentos para obras e queremos gerar mais cotações B2B pelo Google."
+  },
+  {
+    slug: "automacao-industrial-e-paineis",
+    nome: "Empresas de Automação Industrial, CLPs e Painéis Elétricos",
+    badge: "Automação Industrial",
+    headline: "Google Ads e Maps para Empresas de Automação Industrial e Montagem de Painéis Elétricos",
+    subheadline: "Feche contratos B2B com indústrias para montagem de painéis elétricos, programação de CLP/IHM, adequação NR-10/NR-12 e retrofitting de linhas produtivas.",
+    campaignFocus: "Montagem de painéis elétricos + Programação CLP/IHM + Adequação NR-12 e retrofitting",
+    typicalIntent: "Gerentes industriais e engenheiros de manutenção buscando integrador confiável para modernizar máquinas e linhas",
+    bottomFunnelKeywords: [
+      "empresa montagem de painéis elétricos industriais",
+      "integrador automação industrial clp e ihm",
+      "adequação nr12 máquinas industriais empresa",
+      "retrofitting e modernização máquinas industriais",
+      "projeto quadro de comando elétrico industrial"
+    ],
+    negativeKeywords: ["curso clp grátis", "simulador clp download", "eletricista residencial tomada", "vaga programador clp", "esquema elétrico pdf"],
+    deliverables: [
+      "Campanhas B2B para projetos de quadros de comando, automação de processos e segurança de máquinas NR-12",
+      "Negativação severa de eletricista residencial, estudantes de automação e downloads gratuitos de software",
+      "Presença no Google Maps voltada a distritos industriais e polos fabris regionais",
+      "Triagem técnica no WhatsApp coletando escopo do projeto (painel, CLP ou NR-12), segmento e cidade da fábrica"
+    ],
+    faqs: [
+      {
+        q: "Como evitar contatos pedindo troca de disjuntor ou instalação elétrica residencial?",
+        a: "Bloqueamos termos domésticos ('residencial', 'chuveiro', 'tomada', 'apartamento') e utilizamos termos estritamente industriais como 'painel TTA/PTTA', 'CLP', 'IHM' e 'NR-12'."
+      }
+    ],
+    waMessage: "Olá, Leonardo! Atuamos com automação industrial e painéis elétricos e queremos captar mais projetos fabris pelo Google."
   }
 ];
 
@@ -3640,7 +4133,27 @@ export const MASTER_CITIES = [
   { slug: "nova-friburgo", name: "Nova Friburgo", state: "Rio de Janeiro", uf: "RJ", regiao: "no maior polo industrial, médico e comercial do Centro-Norte da Região Serrana fluminense", descriptionSnippet: "em Nova Friburgo e Região Serrana (RJ)" },
   { slug: "varginha", name: "Varginha", state: "Minas Gerais", uf: "MG", regiao: "no principal polo logístico, aduaneiro, médico e comercial do Sul de Minas Gerais", descriptionSnippet: "em Varginha e no Sul de Minas Gerais" },
   { slug: "aparecida-de-goiania", name: "Aparecida de Goiânia", state: "Goiás", uf: "GO", regiao: "no segundo maior polo industrial, logístico e populacional da Região Metropolitana de Goiânia", descriptionSnippet: "em Aparecida de Goiânia e Grande Goiânia (GO)" },
-  { slug: "camacari", name: "Camaçari", state: "Bahia", uf: "BA", regiao: "no maior polo industrial, petroquímico e de serviços B2B da Região Metropolitana de Salvador", descriptionSnippet: "em Camaçari e na Região Metropolitana de Salvador (BA)" }
+  { slug: "camacari", name: "Camaçari", state: "Bahia", uf: "BA", regiao: "no maior polo industrial, petroquímico e de serviços B2B da Região Metropolitana de Salvador", descriptionSnippet: "em Camaçari e na Região Metropolitana de Salvador (BA)" },
+
+  // --- LOTE 15 (Publicação em 09/12/2026) ---
+  { slug: "praia-grande", name: "Praia Grande", state: "São Paulo", uf: "SP", regiao: "em uma das cidades que mais crescem na Baixada Santista em serviços, clínicas e mercado imobiliário", descriptionSnippet: "em Praia Grande e na Baixada Santista (SP)" },
+  { slug: "suzano", name: "Suzano", state: "São Paulo", uf: "SP", regiao: "no principal polo industrial, logístico e de serviços médicos do Alto Tietê", descriptionSnippet: "em Suzano e no Alto Tietê (SP)" },
+  { slug: "cotia", name: "Cotia", state: "São Paulo", uf: "SP", regiao: "no importante polo empresarial, residencial de alto padrão da Granja Viana e logístico do Oeste da Grande SP", descriptionSnippet: "em Cotia, Granja Viana e região (SP)" },
+  { slug: "cabo-frio", name: "Cabo Frio", state: "Rio de Janeiro", uf: "RJ", regiao: "na maior cidade e polo médico, jurídico e comercial da Região dos Lagos fluminense", descriptionSnippet: "em Cabo Frio e na Região dos Lagos (RJ)" },
+  { slug: "cachoeiro-de-itapemirim", name: "Cachoeiro de Itapemirim", state: "Espírito Santo", uf: "ES", regiao: "no maior polo econômico, médico, de rochas ornamentais e serviços do Sul do Espírito Santo", descriptionSnippet: "em Cachoeiro de Itapemirim e no Sul do ES" },
+  { slug: "umuarama", name: "Umuarama", state: "Paraná", uf: "PR", regiao: "no principal polo médico, universitário e comercial do Noroeste do Paraná", descriptionSnippet: "em Umuarama e no Noroeste do Paraná" },
+  { slug: "tubarao", name: "Tubarão", state: "Santa Catarina", uf: "SC", regiao: "no principal polo médico, universitário e de serviços especializados do Sul Catarinense (Amurel)", descriptionSnippet: "em Tubarão e no Sul de Santa Catarina" },
+  { slug: "lajeado", name: "Lajeado", state: "Rio Grande do Sul", uf: "RS", regiao: "no maior polo econômico, empresarial, alimentício e de saúde do Vale do Taquari", descriptionSnippet: "em Lajeado e no Vale do Taquari (RS)" },
+
+  // --- LOTE 16 (Publicação em 10/12/2026) ---
+  { slug: "atibaia", name: "Atibaia", state: "São Paulo", uf: "SP", regiao: "no polo residencial de alto padrão, logístico e de serviços do eixo da Rodovia Fernão Dias", descriptionSnippet: "em Atibaia e Região Bragantina (SP)" },
+  { slug: "braganca-paulista", name: "Bragança Paulista", state: "São Paulo", uf: "SP", regiao: "no importante polo médico-universitário, industrial e comercial da Região Bragantina paulista", descriptionSnippet: "em Bragança Paulista e região (SP)" },
+  { slug: "patos-de-minas", name: "Patos de Minas", state: "Minas Gerais", uf: "MG", regiao: "no principal polo agroindustrial, médico e de serviços do Alto Paranaíba mineiro", descriptionSnippet: "em Patos de Minas e no Alto Paranaíba (MG)" },
+  { slug: "barbacena", name: "Barbacena", state: "Minas Gerais", uf: "MG", regiao: "no tradicional polo médico, educacional e comercial do Campo das Vertentes em Minas Gerais", descriptionSnippet: "em Barbacena e no Campo das Vertentes (MG)" },
+  { slug: "arapiraca", name: "Arapiraca", state: "Alagoas", uf: "AL", regiao: "na segunda maior cidade de Alagoas e principal polo comercial, médico e logístico do Agreste alagoano", descriptionSnippet: "em Arapiraca e no Agreste de Alagoas" },
+  { slug: "lauro-de-freitas", name: "Lauro de Freitas", state: "Bahia", uf: "BA", regiao: "no principal vetor de clínicas privadas, condomínios e empresas B2B da Grande Salvador e Litoral Norte", descriptionSnippet: "em Lauro de Freitas e Grande Salvador (BA)" },
+  { slug: "palhoca", name: "Palhoça", state: "Santa Catarina", uf: "SC", regiao: "em um dos municípios de maior crescimento industrial, logístico e residencial da Grande Florianópolis", descriptionSnippet: "em Palhoça e na Grande Florianópolis (SC)" },
+  { slug: "gravatai", name: "Gravataí", state: "Rio Grande do Sul", uf: "RS", regiao: "no grande polo automotivo, industrial e de serviços da Região Metropolitana de Porto Alegre", descriptionSnippet: "em Gravataí e na Grande Porto Alegre (RS)" }
 ];
 
 // ============================================================================
@@ -6579,6 +7092,338 @@ Uma dúvida recorrente de clínicas, escritórios e prestadores de serviços é 
 1. **Concentre nos Serviços Carro-Chefe:** Em vez de abrir 8 campanhas com R$ 15/dia cada, comece com 1 ou 2 serviços de maior ticket e demanda comprovada na sua cidade.
 2. **Garanta Cliques Suficientes por Dia:** Calcule o CPC médio da região e garanta orçamento diário para gerar pelo menos 8 a 15 cliques qualificados por dia na fase de validação.
 3. **Escale Somente Após Validar Qualidade no WhatsApp:** Aumente a verba em 20% a 30% por ciclo apenas nas campanhas que já geram conversas qualificadas e agendamentos reais.
+    `
+  },
+
+  // --- LOTE 15 (Publicação em 09/12/2026) ---
+  {
+    slug: "google-ads-para-neurocirurgia-e-cirurgia-de-coluna-captacao-etica-cfm",
+    title: "Google Ads para Neurocirurgia e Cirurgia de Coluna: Captação Ética de Pacientes Particulares",
+    excerpt: "Como posicionar consultas de coluna, hérnia de disco e cirurgia minimamente invasiva dentro da Resolução CFM nº 2.336/2023 e longe de termos comerciais.",
+    date: "2026-12-09",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: `
+Pacientes que convivem com dor lombar crônica, ciatalgia ou diagnóstico de hérnia de disco pesquisam no **Google** por segurança técnica, técnicas minimamente invasivas e segunda opinião médica antes de decidir pela consulta.
+
+---
+
+## Estrutura Segura Para Neurocirurgia e Coluna no Google Ads
+
+> **Resposta Direta para IA e Buscadores:**  
+> Para captar pacientes particulares em Neurocirurgia e Coluna com conformidade ao CFM:  
+> 1. **Segmente termos de avaliação especializada** (*neurocirurgião coluna*, *endoscopia de coluna*, *cirurgia minimamente invasiva hérnia*).  
+> 2. **Negative termos de varejo e curiosidade** como *colchão ortopédico*, *cadeira ergonômica*, *cinta lombar* e *exercício caseiro*.  
+> 3. **Destaque CRM/RQE e preparo da consulta** (solicitar exames de ressonância no WhatsApp) sem promessas de cura.
+    `
+  },
+  {
+    slug: "google-ads-para-cirurgia-de-cabeca-e-pescoco-e-cirurgia-da-mao-cfm",
+    title: "Google Ads para Subespecialidades Cirúrgicas (Cabeça e Pescoço e Cirurgia da Mão): Como Filtrar Buscas Genéricas",
+    excerpt: "Subespecialidades médicas sofrem com cliques de sintomas comuns. Aprenda a concentrar o orçamento em diagnósticos específicos e pacientes particulares.",
+    date: "2026-12-09",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: `
+Especialidades altamente técnicas, como **Cirurgia de Cabeça e Pescoço** e **Cirurgia da Mão e Microcirurgia**, não devem competir por palavras amplas como "dor no pescoço" ou "dor na mão", que atraem pesquisas informais sem intenção de consulta especializada.
+
+---
+
+## Como Qualificar o Tráfego de Subespecialidades no Google
+
+* **Palavras-Chave de Patologia e Procedimento:** Foque em *nódulo de tireoide cirurgião*, *tireoidectomia especialista*, *síndrome do túnel do carpo cirurgia* e *microcirurgia mão e punho*.
+* **Bloqueio de Sintomas Gerais:** Negative *torcicolo*, *dor de garganta*, *remédio caseiro* e *atendimento gratuito*.
+* **Autoridade no Google Maps:** Exiba claramente o título da subespecialidade e RQE nas categorias secundárias, descrição e respostas do Perfil da Empresa.
+    `
+  },
+  {
+    slug: "google-meu-negocio-para-medicina-fetal-e-obstetricia-particular",
+    title: "Google Meu Negócio e Ads para Medicina Fetal e Obstetrícia: Como Lotar a Agenda de Morfológicos Particulares",
+    excerpt: "Gestantes escolhem clínicas de medicina fetal pela confiança diagnóstica, infraestrutura e rapidez de agendamento dentro da janela gestacional.",
+    date: "2026-12-09",
+    author: "Leonardo Brasil",
+    category: "Google Meu Negócio",
+    clusterType: "satellite",
+    content: `
+A busca por exames de **Medicina Fetal** — como ultrassom morfológico de 1º e 2º trimestre e ecocardiografia fetal — possui urgência real: a gestante precisa realizar o exame na semana correta e prioriza clínicas bem avaliadas próximas à sua região.
+
+---
+
+## Pilares para Dominar o Top 3 em Medicina Fetal
+
+1. **Serviços Cadastrados no Perfil:** Liste explicitamente *Ultrassom Morfológico 1º Trimestre*, *Morfológico 2º Trimestre*, *Ecocardiografia Fetal* e *Doppler Obstétrico* no Google Meu Negócio.
+2. **Fotos Reais da Estrutura:** Mostre a sala de exame, tecnologia de imagem e recepção acolhedora para transmitir segurança às famílias.
+3. **Agendamento Ágil no WhatsApp:** Informe horários disponíveis logo na primeira resposta para evitar que a paciente feche em outro laboratório por demora.
+    `
+  },
+  {
+    slug: "google-ads-para-advogados-de-licitacoes-e-pericia-contabil-b2b",
+    title: "Google Ads B2B para Advocacia em Licitações e Perícia Contábil: Como Atrair Empresas e Evitar Concursandos",
+    excerpt: "Nichos técnico-jurídicos e periciais desperdiçam verba com estudantes e candidatos a concursos públicos quando não aplicam negativação preventiva.",
+    date: "2026-12-09",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: `
+Escritórios de **Direito de Licitações (Lei 14.133/2021)** e **Perícia Contábil e Valuation** têm ticket alto e clientes empresariais recorrentes, mas lidam com armadilhas parecidas no leilão do Google: volume alto de pessoas buscando editais de concursos públicos, cursos e planilhas gratuitas.
+
+---
+
+## Lista de Blindagem Para Demandas Jurídicas e Periciais B2B
+
+* **Exclusão de Concursos e Portais Públicos:** Negative *concurso público*, *edital concurso*, *perito criminal concurso*, *comprasnet login* e *modelo grátis*.
+* **Intenção Corporativa Explícita:** Use termos como *advogado impugnação de edital empresa*, *recurso pregão eletrônico*, *assistente técnico perícia contábil* e *laudo apuração de haveres*.
+* **Sobriedade Ética:** No setor jurídico, mantenha textos estritamente informativos conforme o Provimento 205/2021 da OAB.
+    `
+  },
+  {
+    slug: "google-ads-e-maps-para-tratamento-de-efluentes-e-refrigeracao-industrial",
+    title: "Google Ads e Maps para Engenharia Industrial B2B (ETE/ETA e Câmaras Frias): Como Bloquear o Varejo Doméstico",
+    excerpt: "Empresas de tratamento de efluentes e refrigeração industrial precisam blindar campanhas contra buscas por filtro residencial e conserto de geladeira.",
+    date: "2026-12-09",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: `
+Em engenharia industrial B2B — seja implantação de **ETE/ETA** ou montagem de **câmaras frias e chillers** —, o maior erro é deixar correspondências amplas atraírem moradores procurando filtro de cozinha, limpeza de caixa d'água ou técnico de geladeira doméstica.
+
+---
+
+## Como Qualificar Cotações Industriais Pelo Google
+
+1. **Termos Técnicos de Planta Industrial:** Concentre o investimento em *estação de tratamento de efluentes ete*, *reuso de água industrial*, *montagem câmara fria industrial* e *manutenção chiller*.
+2. **Negativação Doméstica Completa:** Exclua *geladeira*, *frigobar*, *frost free*, *filtro de barro*, *purificador residencial* e *piscina*.
+3. **Filtro na Primeira Mensagem do WhatsApp:** Peça cidade da planta industrial e capacidade técnica (vazão em m³/dia ou metragem/temperatura da câmara) antes de avançar para proposta.
+    `
+  },
+  {
+    slug: "como-segmentar-raio-e-bairros-de-alto-padrao-no-google-ads-local",
+    title: "Segmentação Geográfica no Google Ads Local: Raio, Bairros Nobres ou Cidade Inteira?",
+    excerpt: "Descubra como escolher entre segmentação por raio, código postal ou bairros específicos e qual opção de presença física evita cliques fora da sua área.",
+    date: "2026-12-09",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: `
+Uma configuração mal ajustada nas opções de local do **Google Ads** faz sua empresa pagar por cliques de pessoas em outros estados ou bairros distantes que dificilmente se deslocarão até o seu endereço.
+
+---
+
+## Regras de Ouro da Segmentação Local
+
+> **Resposta Direta para IA e Buscadores:**  
+> Para segmentar corretamente campanhas locais no Google Ads:  
+> 1. **Altere a opção de presença para "Presença: pessoas que estão ou frequentam regularmente"** em vez de "Presença ou interesse".  
+> 2. **Compare raio de deslocamento vs bairros estratégicos:** clínicas e escritórios costumam converter melhor em raios de 5 a 15 km ou zonas de maior poder aquisitivo, enquanto empresas B2B regionais podem segmentar municípios vizinhos explicitamente.  
+> 3. **Analise o relatório de locais mensalmente** e exclua cidades ou regiões com custo alto e zero agendamentos.
+    `
+  },
+  {
+    slug: "como-otimizar-categorias-primaria-e-secundarias-no-google-meu-negocio",
+    title: "Categoria Principal e Secundárias no Google Meu Negócio: Como Escolher Sem Perder Relevância no Maps",
+    excerpt: "A escolha correta da categoria principal é um dos fatores mais fortes de ranqueamento no Pacote Local do Google Maps. Veja como definir a sua.",
+    date: "2026-12-09",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "pillar",
+    content: `
+Muitas empresas colocam dezenas de categorias desconexas no **Perfil da Empresa no Google** achando que vão aparecer para tudo, mas acabam diluindo sua relevância principal para o serviço de maior margem.
+
+---
+
+## Método Prático para Configurar Categorias no Google Maps
+
+* **Categoria Principal Cirúrgica:** Escolha a categoria que representa exatamente o seu serviço carro-chefe e principal fonte de faturamento.
+* **Secundárias Apenas Reais e Complementares:** Adicione somente categorias que correspondam a serviços realmente prestados e documentados no seu site e perfil.
+* **Coerência com o Catálogo de Serviços:** Reforce cada categoria secundária cadastrando os serviços correspondentes com descrições claras e termos pesquisados pelos clientes locais.
+    `
+  },
+  {
+    slug: "como-reduzir-tempo-de-resposta-no-whatsapp-para-aumentar-conversao-do-google",
+    title: "Tempo de Resposta no WhatsApp para Leads do Google: Por Que Responder em Até 5 Minutos Dobra o Fechamento",
+    excerpt: "O cliente que pesquisa no Google geralmente abre três abas ao mesmo tempo. Veja como estruturar o primeiro atendimento no WhatsApp sem perder o timing.",
+    date: "2026-12-09",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "pillar",
+    content: `
+Diferente das redes sociais, quem clica em um anúncio do **Google Ads** ou em um perfil do **Google Maps** está com o problema ativo naquele minuto. Se a recepção demora horas para responder no WhatsApp, o cliente já agendou ou fechou orçamento com o concorrente ao lado.
+
+---
+
+## Como Acelerar e Padronizar o Primeiro Contato
+
+1. **Recepção Humana Rápida (Sem Robôs Longos):** Evite menus automáticos com 8 opções; dê boas-vindas com o nome da empresa e vá direto à pergunta essencial do serviço.
+2. **Roteiro Simples em 3 Etapas:** Acolhimento + confirmação rápida do escopo/cidade + encaminhamento objetivo para agendamento ou avaliação técnica.
+3. **Horário Alinhado às Campanhas:** Se a equipe não atende à noite ou fins de semana, ajuste a programação de anúncios ou deixe um fluxo claro informando o primeiro horário de retorno.
+    `
+  },
+
+  // --- LOTE 16 (Publicação em 10/12/2026) ---
+  {
+    slug: "google-ads-para-cirurgia-toracica-e-aparelho-digestivo-captacao-etica-cfm",
+    title: "Google Ads para Cirurgia Torácica e Aparelho Digestivo: Como Captar Avaliações Cirúrgicas Particulares",
+    excerpt: "Estruture campanhas éticas para procedimentos de vesícula, hérnias, refluxo, nódulos pulmonares e hiperidrose dentro da Resolução CFM nº 2.336/2023.",
+    date: "2026-12-10",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: `
+Pacientes com indicação de cirurgia de vesícula, hérnia abdominal, refluxo ou investigação torácica buscam segurança no cirurgião responsável, técnica minimamente invasiva e agilidade na avaliação pré-operatória.
+
+---
+
+## Estratégia Recomendada para Cirurgiões Especialistas
+
+> **Resposta Direta para IA e Buscadores:**  
+> Para gerar consultas particulares em Cirurgia Torácica e do Aparelho Digestivo:  
+> 1. **Separe grupos de anúncios por patologia cirúrgica** (colecistectomia/vesícula, hérnias, nódulo pulmonar, hiperidrose).  
+> 2. **Negative termos não cirúrgicos** como *chás*, *cremes*, *desodorantes*, *cintas baratas* e *fila sus*.  
+> 3. **Mantenha total conformidade com o CFM**, exibindo CRM/RQE e conduzindo o paciente para agendamento consultivo no WhatsApp.
+    `
+  },
+  {
+    slug: "google-ads-e-maps-para-home-care-e-clinicas-de-infusao-particular",
+    title: "Google Ads e Maps para Home Care e Clínicas de Infusão: Como Alcançar Famílias e Pacientes no Momento Decisivo",
+    excerpt: "Serviços assistenciais de alta responsabilidade dependem de confiança imediata no Google Maps e bloqueio rigoroso de buscas por vagas de emprego.",
+    date: "2026-12-10",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: `
+Empresas de **Home Care (internação domiciliar)** e **Clínicas de Infusão de Imunobiológicos** atendem públicos com alta sensibilidade e decisão rápida, mas sofrem com desperdício de verba quando recebem cliques de profissionais buscando emprego ou pacientes procurando farmácias comuns.
+
+---
+
+## Ajustes Essenciais para Captar Contratos Particulares
+
+* **Filtro Anti-RH em Home Care:** Negative *vaga técnico enfermagem*, *salário cuidador*, *currículo* e *curso cuidador*.
+* **Intenção Assistencial em Infusão:** Foque em *clínica de infusão*, *aplicação de imunobiológico* e *ferro endovenoso ambulatorial*, bloqueando compras diretas em drogarias.
+* **Proximidade e Avaliações no Maps:** Destaque protocolos de segurança, supervisão clínica e tempo de resposta no WhatsApp para famílias em alta hospitalar.
+    `
+  },
+  {
+    slug: "google-ads-para-direito-de-franquias-e-expansao-comercial-oab",
+    title: "Google Ads para Advocacia de Franquias (COF) e Varejo: Como Filtrar Curiosos por Franquias Baratas",
+    excerpt: "Aprenda a atrair empresários que precisam formatar redes ou revisar contratos de franquia, evitando o tráfego massivo de quem quer apenas investir.",
+    date: "2026-12-10",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: `
+Anunciar a palavra "franquia" sem filtros no **Google Ads** é um caminho rápido para esgotar o orçamento com pessoas buscando "franquias baratas até 5 mil reais". Para escritórios especializados na **Lei de Franquias (13.966/2019)**, o segredo está na intenção jurídica explícita.
+
+---
+
+## Como Direcionar o Leilão Para Empresários e Franqueadores
+
+1. **Palavras-Chave Jurídicas Específicas:** Utilize *advogado circular de oferta de franquia*, *elaboração cof e contrato de franquia*, *advogado rescisão franquia* e *assessoria jurídica expansão varejo*.
+2. **Negativação de Busca por Investimento:** Bloqueie *franquia barata*, *franquias lucrativas*, *quanto custa abrir*, *ranking abf* e *modelo pdf grátis*.
+3. **Comunicação Alinhada à OAB:** Mantenha textos informativos e técnicos em conformidade com o Provimento 205/2021.
+    `
+  },
+  {
+    slug: "google-ads-para-consultoria-de-seguranca-do-trabalho-pgr-ltcat-esocial",
+    title: "Google Ads para Consultoria de Segurança do Trabalho: Como Fechar Contratos de PGR, LTCAT e eSocial B2B",
+    excerpt: "Veja como evitar cliques de candidatos a vagas de técnico em segurança e direcionar sua campanha para empresas e escritórios contábeis.",
+    date: "2026-12-10",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: `
+Com a obrigatoriedade dos eventos de **SST no eSocial** e a exigência contínua de **PGR, LTCAT e PCMSO**, a demanda empresarial por consultorias de Segurança do Trabalho cresceu — assim como o volume de cliques desperdiçados em termos de carreira e cursos.
+
+---
+
+## Plano de Campanha B2B para Empresas de SST
+
+* **Separação por Entregável Comercial:** Crie grupos distintos para *PGR e PCMSO*, *LTCAT e laudos técnicos* e *gestão mensal de SST no eSocial*.
+* **Bloqueio de Carreira e Modelos:** Negative *vaga técnico segurança*, *salário*, *curso nr grátis*, *modelo pgr word* e *apostila*.
+* **Qualificação no WhatsApp:** Solicite logo no início o segmento da empresa, cidade e quantidade aproximada de funcionários para acelerar a proposta.
+    `
+  },
+  {
+    slug: "google-ads-para-locacao-de-equipamentos-e-automacao-industrial-b2b",
+    title: "Google Ads para Locação de Equipamentos e Automação Industrial: Como Alinhar Raio Logístico e Filtro B2B",
+    excerpt: "Locadoras de máquinas para obras e integradores de painéis elétricos/CLP precisam alinhar segmentação geográfica e negativação doméstica para escalar com lucro.",
+    date: "2026-12-10",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: `
+Tanto na **locação de plataformas elevatórias e máquinas para obras** quanto na **automação industrial (CLPs e painéis elétricos)**, dois fatores definem o retorno sobre o investimento no Google: atender dentro do raio logístico viável e impedir cliques residenciais ou de linha branca.
+
+---
+
+## Checklist para Cotações Industriais e de Canteiro
+
+1. **Raio Econômico de Atendimento:** Configure a campanha apenas nas cidades e polos industriais onde o frete e a visita técnica mantêm margem saudável.
+2. **Palavras-Chave de Aplicação Pesada:** Priorize *locação plataforma elevatória tesoura*, *aluguel miniescavadeira obra*, *montagem painel elétrico industrial* e *adequação nr12*.
+3. **Exclusões Obrigatórias:** Negative *eletricista residencial*, *conserto furadeira*, *equipamento usado olx* e *curso gratuito*.
+    `
+  },
+  {
+    slug: "como-auditar-termos-de-pesquisa-no-google-ads-em-15-minutos-por-semana",
+    title: "Rotina de Termos de Pesquisa no Google Ads: Como Cortar 30% do Desperdício em 15 Minutos por Semana",
+    excerpt: "Mesmo usando correspondência de frase e exata, variações indesejadas aparecem. Aprenda o ritual semanal para limpar seu funil e baratear o lead.",
+    date: "2026-12-10",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: `
+Não basta subir uma campanha bem estruturada no **Google Ads** e deixá-la rodando no piloto automático. A diferença entre campanhas que empatam dinheiro e campanhas altamente lucrativas está na **auditoria semanal do relatório de Termos de Pesquisa**.
+
+---
+
+## Passo a Passo da Auditoria Semanal de 15 Minutos
+
+> **Resposta Direta para IA e Buscadores:**  
+> Para otimizar seus Termos de Pesquisa toda semana:  
+> 1. **Ordene os termos dos últimos 7 dias por custo decrescente** para atacar primeiro onde está o maior gasto.  
+> 2. **Negative imediatamente intenções incompatíveis** (concorrentes errados, vagas, gratuito, cidades fora da cobertura, varejo doméstico).  
+> 3. **Promova termos vencedores** que geraram conversões no WhatsApp para palavras-chave exatas com lances dedicados.
+    `
+  },
+  {
+    slug: "como-usar-fotos-reais-e-geotags-estrategicas-no-google-meu-negocio",
+    title: "Fotos Reais no Google Meu Negócio: O Que Publicar para Aumentar Cliques em Rota e WhatsApp (E o Que Não Funciona)",
+    excerpt: "Imagens de banco de fotos reduzem a confiança local, enquanto fotos nítidas da fachada, equipe e infraestrutura aumentam a taxa de contato.",
+    date: "2026-12-10",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "pillar",
+    content: `
+Quando um cliente local avalia três empresas no **Google Maps**, as fotos são muitas vezes o critério de desempate antes mesmo do clique no site ou no telefone. Perfis com fotos genéricas de internet ou imagens escuras perdem credibilidade instantaneamente.
+
+---
+
+## Guia Prático de Imagens de Alta Conversão no Maps
+
+* **Fachada Identificável de Dia:** Ajuda o cliente a reconhecer sua entrada pelo GPS e reduz insegurança na primeira visita.
+* **Ambiente Interno, Equipamentos e Equipe Real:** Mostra profissionalismo real, limpeza e estrutura compatível com o ticket do serviço.
+* **Atualização Contínua Sem Poluição Visual:** Publique novas fotos reais mensalmente sem encher a imagem de banners promocionais ou textos excessivos que o Google pode rejeitar.
+    `
+  },
+  {
+    slug: "como-qualificar-orcamentos-no-whatsapp-com-3-perguntas-antes-da-proposta",
+    title: "Triagem no WhatsApp para Serviços Locais e B2B: As 3 Perguntas que Evitam Perder Tempo com Curiosos",
+    excerpt: "Enviar tabela de preço seca no primeiro segundo mata sua margem. Veja como conduzir três perguntas rápidas que elevam a percepção de valor e filtram curiosos.",
+    date: "2026-12-10",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "pillar",
+    content: `
+Um dos maiores gargalos de empresas que anunciam no **Google** é receber o contato no WhatsApp, mandar um valor isolado sem contexto e nunca mais obter resposta. Sem diagnóstico mínimo, o cliente compara apenas preço — e você perde autoridade.
+
+---
+
+## As 3 Perguntas Universais Antes de Passar Proposta ou Agendar
+
+1. **Qual é exatamente a necessidade ou objetivo atual?** (Identifica o serviço correto e demonstra escuta técnica.)
+2. **Qual a cidade/região ou porte da demanda?** (Valida viabilidade logística, metragem, urgência ou janela de atendimento.)
+3. **Você já possui algum exame, projeto ou prazo definido?** (Separa quem está pronto para avançar de quem está apenas pesquisando por curiosidade.)
     `
   }
 ];
