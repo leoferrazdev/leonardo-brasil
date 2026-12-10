@@ -57,7 +57,7 @@ export function AboutPage() {
     <div className="min-h-screen bg-ink text-text flex flex-col font-sans">
       <SeoHead
         title="Sobre Leonardo Brasil — Especialista em Google para Negócios Locais"
-        description="Conheça Leonardo Brasil (CNPJ 65.993.728/0001-07), especialista em Google Ads para oficinas mecânicas e alto ticket, otimização do Perfil da Empresa no Google (R$ 497 com site incluso) e recuperação de perfis suspensos (R$ 500)."
+        description="Conheça Leonardo Brasil (CNPJ 65.993.728/0001-07), especialista em Google Ads para oficinas mecânicas e alto ticket, otimização do Perfil da Empresa no Google (R$ 497 com site incluso) e recuperação de perfis suspensos (R$ 797)."
         canonicalUrl="https://leobrasil.com.br/about"
         schema={aboutSchema}
       />
@@ -84,7 +84,7 @@ export function AboutPage() {
             Na <strong className="text-text">gestão mensal de Google Ads</strong> (a partir de R$ 997/mês; oficinas mecânicas a partir de R$ 1.500/mês; ticket alto em média R$ 2.000/mês, incluindo site e Placa NFC de brinde), atuo com experiência prática no setor automotivo e prestadores locais — planejando campanhas, ajustando lances e acompanhando contatos gerados (além de orçamentos e fechamentos quando o cliente fornece os dados).
           </p>
           <p>
-            Na <strong className="text-text">otimização do Perfil da Empresa no Google</strong> (R$ 497 único, com site incluso para quem não tem + Placa NFC opcional por R$ 120) e na <strong className="text-text">recuperação de perfis suspensos</strong> (R$ 500 pontual por caso, com decisão final do Google), já atuei inclusive com clínicas da área odontológica e psicológica (preservando sigilo sem identificar clientes), além de médicos (CFM 2.336), advogados (Provimento 205 OAB) e dentistas (CFO).
+            Na <strong className="text-text">otimização do Perfil da Empresa no Google</strong> (R$ 497 único, com site incluso para quem não tem + Placa NFC opcional por R$ 120) e na <strong className="text-text">recuperação de perfis suspensos</strong> (R$ 797 pontual por caso, com decisão final do Google), já atuei inclusive com clínicas da área odontológica e psicológica (preservando sigilo sem identificar clientes), além de médicos (CFM 2.336), advogados (Provimento 205 OAB) e dentistas (CFO).
           </p>
         </SectionCard>
 

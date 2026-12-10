@@ -61,7 +61,7 @@ const FAQ = [
   },
   {
     q: "Como funciona a recuperação de perfil suspenso no Google Maps e quanto custa?",
-    a: "O atendimento começa pela análise técnica da suspensão, com investimento pontual de R$ 500 por caso (sem mensalidade). Inclui diagnóstico da diretriz violada, orientação sobre correções ou documentação (CNPJ, fachada, contas) e apoio completo na solicitação de revisão ao suporte — sempre com clareza de que a decisão final sobre a reativação cabe ao Google.",
+    a: "O atendimento começa pela análise técnica da suspensão, com investimento pontual de R$ 797 por caso (sem mensalidade). Inclui diagnóstico da diretriz violada, orientação sobre correções ou documentação (CNPJ, fachada, contas) e apoio completo na solicitação de revisão ao suporte — sempre com clareza de que a decisão final sobre a reativação cabe ao Google.",
   },
   {
     q: "Na gestão de Google Ads, você também atende os clientes ou faz os orçamentos?",
@@ -124,7 +124,7 @@ export default function App() {
     <div className="min-h-screen bg-ink text-text overflow-x-clip selection:bg-accent selection:text-white">
       <SeoHead
         title="Leonardo Brasil — Especialista em Google para Negócios Locais (Google Ads, Perfil no Google e Suspensão)"
-        description="Leonardo Brasil: gestão mensal de Google Ads para oficinas mecânicas e alto ticket (a partir de R$ 997/mês com site e placa NFC de brinde), otimização do Perfil da Empresa no Google (R$ 497 único com site incluso) e recuperação de perfis suspensos (R$ 500)."
+        description="Leonardo Brasil: gestão mensal de Google Ads para oficinas mecânicas e alto ticket (a partir de R$ 997/mês com site e placa NFC de brinde), otimização do Perfil da Empresa no Google (R$ 497 único com site incluso) e recuperação de perfis suspensos (R$ 797)."
         keywords="especialista em google para negócios locais, gestão de google ads para oficinas mecânicas, perfil da empresa no google, otimização google meu negócio 497, recuperar perfil suspenso google maps, placa nfc avaliações google"
         canonicalUrl="https://leobrasil.com.br"
         schema={[webPageSchema, faqSchema]}
@@ -184,7 +184,7 @@ export default function App() {
             <Link to="/otimizacao-google-meu-negocio" onClick={() => setMenu(false)} className="text-base font-semibold text-text hover:text-accent transition-colors">
               Otimização Perfil Google (R$ 497 único)
             </Link>
-            <Link to="/recuperar-perfil-suspenso-google" onClick={() => setMenu(false)} className="text-base font-medium text-red-500">Perfil Suspenso no Google? (R$ 500)</Link>
+            <Link to="/recuperar-perfil-suspenso-google" onClick={() => setMenu(false)} className="text-base font-medium text-red-500">Perfil Suspenso no Google? (R$ 797)</Link>
             <Link to="/auditoria-perfil-google" onClick={() => setMenu(false)} className="text-base font-bold text-accent flex items-center justify-between py-1">
               <span>Fazer Raio-X do Perfil</span>
               <span className="text-[10px] uppercase tracking-wider bg-accent/15 px-2 py-0.5 rounded text-accent font-extrabold">Grátis</span>
@@ -274,7 +274,7 @@ export default function App() {
                   </li>
                   <li className="flex items-center gap-2">
                     <ShieldAlert className="h-4 w-4 shrink-0 text-red-500" aria-hidden="true" />
-                    Suspensão Maps R$ 500
+                    Suspensão Maps R$ 797
                   </li>
                   <li className="flex items-center gap-2">
                     <Nfc className="h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
@@ -298,7 +298,7 @@ export default function App() {
               <p className="text-xs text-muted mt-1">Google Ads/mês (+ Site e NFC de brinde)</p>
             </div>
             <div>
-              <p className="text-3xl font-black text-red-500">R$ 500</p>
+              <p className="text-3xl font-black text-red-500">R$ 797</p>
               <p className="text-xs text-muted mt-1">Recuperação de perfil suspenso/travado</p>
             </div>
             <div>
@@ -317,7 +317,7 @@ export default function App() {
                   Resposta Direta · O que Leonardo Brasil faz e quanto custa
                 </p>
                 <p className="text-sm sm:text-base text-text leading-relaxed">
-                  <strong>Leonardo Brasil</strong> atua em todo o Brasil pelo WhatsApp <strong>(51) 99673-7359</strong> em três frentes para negócios locais: <strong>(1) Gestão Mensal de Google Ads</strong> a partir de <strong>R$ 997/mês</strong> (<strong>oficinas mecânicas a partir de R$ 1.500/mês</strong>; alto ticket média de <strong>R$ 2.000/mês</strong>, mídia paga à parte), com <strong>site profissional e placa NFC de avaliações de brinde</strong>; <strong>(2) Otimização do Perfil da Empresa no Google</strong> (antigo Google Meu Negócio) por <strong>R$ 497 pagamento único</strong> com <strong>site incluso</strong> para quem não tem e placa NFC opcional por <strong>R$ 120</strong>; e <strong>(3) Recuperação de Perfil Suspenso ou Verificação Travada</strong> por <strong>R$ 500</strong> por caso.
+                  <strong>Leonardo Brasil</strong> atua em todo o Brasil pelo WhatsApp <strong>(51) 99673-7359</strong> em três frentes para negócios locais: <strong>(1) Gestão Mensal de Google Ads</strong> a partir de <strong>R$ 997/mês</strong> (<strong>oficinas mecânicas a partir de R$ 1.500/mês</strong>; alto ticket média de <strong>R$ 2.000/mês</strong>, mídia paga à parte), com <strong>site profissional e placa NFC de avaliações de brinde</strong>; <strong>(2) Otimização do Perfil da Empresa no Google</strong> (antigo Google Meu Negócio) por <strong>R$ 497 pagamento único</strong> com <strong>site incluso</strong> para quem não tem e placa NFC opcional por <strong>R$ 120</strong>; e <strong>(3) Recuperação de Perfil Suspenso ou Verificação Travada</strong> por <strong>R$ 797</strong> por caso.
                 </p>
               </div>
               <div className="flex flex-wrap lg:flex-col gap-2 shrink-0 text-xs font-bold">
@@ -439,7 +439,7 @@ export default function App() {
                 </div>
               </div>
 
-              {/* CARD 3: RECUPERAÇÃO DE PERFIL SUSPENSO R$ 500 */}
+              {/* CARD 3: RECUPERAÇÃO DE PERFIL SUSPENSO R$ 797 */}
               <div className="rounded-3xl border border-red-500/30 bg-ink p-7 sm:p-8 shadow-lg flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-4">
@@ -455,7 +455,7 @@ export default function App() {
 
                   <div className="mt-5 rounded-2xl border border-line bg-panel p-4">
                     <p className="text-xs font-bold uppercase tracking-wider text-muted">Análise e regularização por caso</p>
-                    <p className="text-3xl font-black text-red-500 mt-1">R$ 500</p>
+                    <p className="text-3xl font-black text-red-500 mt-1">R$ 797</p>
                     <p className="text-xs text-muted mt-1.5">
                       Inclui diagnóstico inicial da causa raiz e orientação prévia de conformidade.
                     </p>
@@ -802,7 +802,7 @@ export default function App() {
 
               <Link to="/recuperar-perfil-suspenso-google" className="rounded-2xl border border-red-500/30 bg-red-500/5 p-6 hover:border-red-500 transition-all group flex flex-col justify-between">
                 <div>
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-red-500">Pontual por Caso · R$ 500</span>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-red-500">Pontual por Caso · R$ 797</span>
                   <h3 className="text-lg font-bold text-text mt-1 group-hover:text-red-500 transition-colors">Recuperação de Perfil Suspenso</h3>
                   <p className="mt-2 text-xs text-muted leading-relaxed">Análise da suspensão, adequação documental e apoio na revisão para empresas e clínicas (odonto e psico).</p>
                 </div>
@@ -811,7 +811,7 @@ export default function App() {
 
               <Link to="/nao-consigo-verificar-google-meu-negocio" className="rounded-2xl border border-line bg-panel p-6 hover:border-accent transition-all group flex flex-col justify-between">
                 <div>
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-accent">Resgate · R$ 500</span>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-accent">Resgate · R$ 797</span>
                   <h3 className="text-lg font-bold text-text mt-1 group-hover:text-accent transition-colors">Erro na Verificação / Localização e Foto</h3>
                   <p className="mt-2 text-xs text-muted leading-relaxed">Destravamento de vídeo reprovado, processamento travado, pino deslocado e conflito de Street View no Maps.</p>
                 </div>
@@ -961,7 +961,7 @@ export default function App() {
               <div>
                 <h3 className="text-xl sm:text-2xl font-black text-text">Seu Perfil da Empresa no Google foi Suspenso ou Desativado?</h3>
                 <p className="mt-1 text-sm sm:text-base text-muted max-w-2xl">
-                  O atendimento começa pela análise técnica da suspensão (<strong className="text-text">R$ 500</strong> pontual por caso, sem mensalidade), incluindo orientação de correções/documentação e apoio na solicitação de revisão (o Google decide sobre a reativação). Experiência prática em empresas locais e clínicas odontológicas e psicológicas.
+                  O atendimento começa pela análise técnica da suspensão (<strong className="text-text">R$ 797</strong> pontual por caso, sem mensalidade), incluindo orientação de correções/documentação e apoio na solicitação de revisão (o Google decide sobre a reativação). Experiência prática em empresas locais e clínicas odontológicas e psicológicas.
                 </p>
               </div>
             </div>

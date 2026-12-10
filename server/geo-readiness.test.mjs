@@ -215,7 +215,7 @@ test('P5 official pricing, Google Light/Dark dual theme and core commercial posi
     ['public/llms.txt', llms],
     ['public/llms-full.txt', llmsFull],
   ]) {
-    for (const token of ['497', '120', '500', '997', '1.500', 'NFC']) {
+    for (const token of ['497', '120', '797', '997', '1.500', 'NFC']) {
       assert.ok(content.includes(token), `${label} must include official pricing token ${token}`);
     }
   }

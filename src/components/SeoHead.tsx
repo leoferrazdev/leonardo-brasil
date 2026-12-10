@@ -29,7 +29,7 @@ export function SeoHead({
   
   const defaultTitle = "Leonardo Brasil — Especialista em Google para Negócios Locais (Google Ads, Perfil no Google e Suspensão)";
   const defaultDescription =
-    "Leonardo Brasil: especialista em Google para negócios locais no Brasil. Gestão mensal de Google Ads para oficinas mecânicas e alto ticket (a partir de R$ 997/mês com site e placa NFC de brinde), otimização do Perfil da Empresa no Google (R$ 497 único com site incluso) e recuperação de perfis suspensos (R$ 500).";
+    "Leonardo Brasil: especialista em Google para negócios locais no Brasil. Gestão mensal de Google Ads para oficinas mecânicas e alto ticket (a partir de R$ 997/mês com site e placa NFC de brinde), otimização do Perfil da Empresa no Google (R$ 497 único com site incluso) e recuperação de perfis suspensos (R$ 797).";
   const defaultKeywords =
     "especialista em google para negócios locais, gestão de google ads para oficinas mecânicas, perfil da empresa no google, Google Meu Negócio, recuperação de perfil suspenso google maps, placa nfc avaliações google, criação de sites";
   const autoCanonical = `https://leobrasil.com.br${currentPath}`;
@@ -93,7 +93,7 @@ export function SeoHead({
               },
             ],
             description:
-              "Especialista em Google para Negócios Locais no Brasil: Gestão Mensal de Google Ads para oficinas mecânicas e empresas de alto ticket (a partir de R$ 997/mês; oficinas a partir de R$ 1.500/mês com site e placa NFC de brinde), Otimização do Perfil da Empresa no Google / antigo Google Meu Negócio (R$ 497 único com site incluso; Placa NFC R$ 120) e Recuperação de Perfis Suspensos no Maps (R$ 500).",
+              "Especialista em Google para Negócios Locais no Brasil: Gestão Mensal de Google Ads para oficinas mecânicas e empresas de alto ticket (a partir de R$ 997/mês; oficinas a partir de R$ 1.500/mês com site e placa NFC de brinde), Otimização do Perfil da Empresa no Google / antigo Google Meu Negócio (R$ 497 único com site incluso; Placa NFC R$ 120) e Recuperação de Perfis Suspensos no Maps (R$ 797).",
             sameAs: [
               "https://www.google.com/maps/place/Leonardo+Brasil/data=!4m2!3m1!1s0x0:0x89fa33f1fdc3266c",
               "https://share.google/Qgs86jtxDPcVOUNi0",
@@ -238,12 +238,12 @@ export function SeoHead({
                 },
                 {
                   "@type": "Offer",
-                  price: "500.00",
+                  price: "797.00",
                   priceCurrency: "BRL",
                   itemOffered: {
                     "@type": "Service",
                     name: "Recuperação de Perfil Suspenso no Google Meu Negócio",
-                    description: "Serviço pontual por caso (R$ 500) com análise da suspensão, orientação documental e apoio na solicitação de revisão (o Google decide sobre a reativação).",
+                    description: "Serviço pontual por caso (R$ 797) com análise da suspensão, orientação documental e apoio na solicitação de revisão (o Google decide sobre a reativação).",
                     url: "https://leobrasil.com.br/recuperar-perfil-suspenso-google",
                   },
                 },

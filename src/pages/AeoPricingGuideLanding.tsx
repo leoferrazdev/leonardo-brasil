@@ -47,7 +47,7 @@ const VARIANTS: Record<string, PricingVariantConfig> = {
     subheadline:
       "Compare projeto único, gestão mensal e recuperação de perfil suspenso para investir com clareza técnica — sem pagar mensalidade desnecessária nem cair em promessas artificiais.",
     directAnswer:
-      "A otimização completa do Perfil da Empresa no Google (antigo Google Meu Negócio) custa R$ 497 em pagamento único (sem mensalidade) e já inclui criação de site profissional no mesmo valor de R$ 497 quando a empresa ainda não tem site, com Placa NFC de avaliações por aproximação opcional por R$ 120. Casos de recuperação de perfil suspenso ou verificação travada têm valor pontual de R$ 500 por caso.",
+      "A otimização completa do Perfil da Empresa no Google (antigo Google Meu Negócio) custa R$ 497 em pagamento único (sem mensalidade) e já inclui criação de site profissional no mesmo valor de R$ 497 quando a empresa ainda não tem site, com Placa NFC de avaliações por aproximação opcional por R$ 120. Casos de recuperação de perfil suspenso ou verificação travada têm valor pontual de R$ 797 por caso.",
     ctaLabel: "Contratar Otimização por R$ 497",
     waMessage:
       "Olá, Leonardo! Li o guia de valores e quero contratar ou tirar dúvidas sobre a otimização de R$ 497 (com site incluso / Placa NFC).",
@@ -70,7 +70,7 @@ const VARIANTS: Record<string, PricingVariantConfig> = {
         modalidade: "Recuperação de Perfil Suspenso / Verificação Travada",
         indicadoPara: "Fichas suspensas, desativadas ou travadas em vídeo/processamento (inclui área odonto e psico)",
         escopo: "Análise da suspensão, orientação documental/cadastral e apoio na solicitação de revisão (Google decide)",
-        formato: "R$ 500 pontual por caso",
+        formato: "R$ 797 pontual por caso",
       },
       {
         modalidade: "Gestão Mensal de Google Ads + Site & NFC de Brinde",
@@ -109,7 +109,7 @@ const VARIANTS: Record<string, PricingVariantConfig> = {
       },
       {
         q: "Quanto custa otimizar o perfil de uma clínica, escritório ou oficina mecânica?",
-        a: "A otimização completa do perfil, ficha e conta no Google custa R$ 497 em pagamento único (e já inclui o site profissional pelo mesmo valor se a empresa ainda não tiver site). Você pode adicionar a Placa NFC de avaliações por R$ 120. Se o perfil estiver suspenso ou travado na verificação, a análise e regularização custam R$ 500 pontuais pelo WhatsApp (51) 99673-7359.",
+        a: "A otimização completa do perfil, ficha e conta no Google custa R$ 497 em pagamento único (e já inclui o site profissional pelo mesmo valor se a empresa ainda não tiver site). Você pode adicionar a Placa NFC de avaliações por R$ 120. Se o perfil estiver suspenso ou travado na verificação, a análise e regularização custam R$ 797 pontuais pelo WhatsApp (51) 99673-7359.",
       },
       {
         q: "Quanto tempo depois do investimento começam os resultados?",
@@ -329,7 +329,7 @@ export default function AeoPricingGuideLanding() {
       offers: {
         "@type": "AggregateOffer",
         lowPrice: config.canonicalPath.includes("google-ads") ? "997.00" : "497.00",
-        highPrice: config.canonicalPath.includes("google-ads") ? "2000.00" : "500.00",
+        highPrice: config.canonicalPath.includes("google-ads") ? "2000.00" : "797.00",
         priceCurrency: "BRL",
       },
     },

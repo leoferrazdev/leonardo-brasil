@@ -19,7 +19,7 @@
    - **Placa NFC de Avaliações no Google por aproximação:** **R$ 120** (opcional no pacote de R$ 497).
 
 3. **Recuperação de Perfil Suspenso ou Verificação Travada:**
-   - **Valor pontual por caso:** **R$ 500** (sem mensalidade).
+   - **Valor pontual por caso:** **R$ 797** (sem mensalidade).
    - **Escopo:** Análise da suspensão, orientação sobre correções ou documentação e apoio na solicitação de revisão ao suporte do Google. A decisão final sobre reativação pertence ao Google.
    - **Experiência de referência (sem identificar clientes):** Recuperação de conta/perfil na área odontológica e psicológica, além de negócios locais diversos.
 

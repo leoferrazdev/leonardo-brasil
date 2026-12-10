@@ -94,7 +94,7 @@ const FAQ = [
   },
   {
     q: "Qual o valor para recuperar um perfil suspenso ou restrito?",
-    a: "Investimento único de R$ 500,00, sem mensalidade nem fidelidade, com atendimento direto pelo WhatsApp (51) 99673-7359."
+    a: "Investimento único de R$ 797,00, sem mensalidade nem fidelidade, com atendimento direto pelo WhatsApp (51) 99673-7359."
   }
 ];
 
@@ -156,7 +156,7 @@ export default function RecuperarPerfilSuspenso() {
     description: "Análise técnica da suspensão, orientação de correções e documentação e apoio na solicitação de revisão para empresas e clínicas (odontológicas e psicológicas) no Google Maps.",
     offers: {
       "@type": "Offer",
-      price: "500.00",
+      price: "797.00",
       priceCurrency: "BRL"
     }
   };
@@ -210,10 +210,10 @@ export default function RecuperarPerfilSuspenso() {
             </p>
             <div id="aeo-direct-answer" className="mt-8 rounded-2xl border border-red-500/30 bg-panel p-5 text-left max-w-2xl mx-auto shadow-lg">
               <p className="text-xs font-bold uppercase tracking-widest text-gold mb-1.5">
-                Resposta Direta · Serviço Pontual por Caso (R$ 500)
+                Resposta Direta · Serviço Pontual por Caso (R$ 797)
               </p>
               <p className="text-sm text-text leading-relaxed">
-                A recuperação de Perfil da Empresa no Google suspenso ou restrito tem investimento pontual de <strong>R$ 500,00</strong> por caso (sem mensalidade), conduzida por <strong>Leonardo Brasil</strong> pelo WhatsApp <strong>(51) 99673-7359</strong>. Inclui análise da suspensão, orientação cadastral/documental (CNPJ, fachada, comprovantes) e apoio na solicitação de revisão — com transparência de que <strong>o Google decide sobre a reativação</strong>. Atuação prática em empresas locais e clínicas da área odontológica e psicológica (com sigilo total).
+                A recuperação de Perfil da Empresa no Google suspenso ou restrito tem investimento pontual de <strong>R$ 797,00</strong> por caso (sem mensalidade), conduzida por <strong>Leonardo Brasil</strong> pelo WhatsApp <strong>(51) 99673-7359</strong>. Inclui análise da suspensão, orientação cadastral/documental (CNPJ, fachada, comprovantes) e apoio na solicitação de revisão — com transparência de que <strong>o Google decide sobre a reativação</strong>. Atuação prática em empresas locais e clínicas da área odontológica e psicológica (com sigilo total).
               </p>
             </div>
             <div className="mt-8 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
@@ -342,7 +342,7 @@ export default function RecuperarPerfilSuspenso() {
               Me envie uma mensagem no WhatsApp com o nome da sua empresa e o print da notificação de suspensão para iniciarmos a avaliação técnica imediata.
             </p>
             <div className="mt-6 inline-flex flex-col sm:flex-row items-center gap-2 rounded-2xl border border-emerald-500/30 bg-panel px-6 py-3.5 text-sm text-text">
-              <span className="font-bold text-emerald-400">Investimento único de R$ 500,00</span>
+              <span className="font-bold text-emerald-400">Investimento único de R$ 797,00</span>
               <span className="hidden sm:inline text-muted">•</span>
               <span className="text-muted">Serviço pontual, sem mensalidade • WhatsApp (51) 99673-7359</span>
             </div>
