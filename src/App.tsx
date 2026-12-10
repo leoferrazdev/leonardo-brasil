@@ -205,16 +205,22 @@ export default function App() {
             {/* Foto e Card de Autoridade */}
             <div className="relative mx-auto w-full max-w-sm">
               <div className="absolute -inset-4 rounded-[2rem] bg-accent/20 blur-3xl" />
-              <div className="relative rounded-[1.75rem] overflow-hidden border border-line-strong bg-panel aspect-[4/5] shadow-2xl">
-                <img
-                  src="/leonardo.jpg"
-                  alt="Leonardo Brasil — Especialista em Google Meu Negócio"
-                  className="w-full h-full object-cover"
-                  onError={(e) => { (e.currentTarget.style.display = "none"); }}
-                />
-                <div className="absolute bottom-0 left-0 right-0 p-5 bg-gradient-to-t from-ink via-ink/80 to-transparent">
+              <div className="relative rounded-[1.75rem] overflow-hidden border border-line-strong bg-panel shadow-2xl">
+                <div className="aspect-square w-full bg-white overflow-hidden">
+                  <img
+                    src="/leonardo-hero.jpg"
+                    alt="Leonardo Brasil — Especialista em Google Meu Negócio, Criação de Sites e Google Ads"
+                    width={800}
+                    height={800}
+                    loading="eager"
+                    fetchPriority="high"
+                    className="w-full h-full object-cover object-center"
+                    onError={(e) => { (e.currentTarget.style.display = "none"); }}
+                  />
+                </div>
+                <div className="border-t border-line bg-panel px-5 py-4">
                   <p className="font-bold text-lg text-text">Leonardo Brasil</p>
-                  <p className="text-xs text-accent-300 font-semibold">Consultor em Google Meu Negócio & Presença Local</p>
+                  <p className="text-xs text-accent-300 font-semibold">Consultor em Google Meu Negócio, Sites &amp; Google Ads</p>
                 </div>
               </div>
               <div className="relative mt-4 rounded-2xl border border-accent/20 bg-panel p-5 shadow-xl">
