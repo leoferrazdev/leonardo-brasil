@@ -15,7 +15,8 @@ import {
   FileText,
   PhoneOff,
   RotateCcw,
-  Users
+  Users,
+  Video
 } from "lucide-react";
 import { toast } from "react-hot-toast";
 import { resolveLeadScore } from "../utils/deterministicScoring";
@@ -55,6 +56,7 @@ export const KanbanCard: React.FC<KanbanCardProps> = ({
 }) => {
   const navigate = useNavigate();
   const [copied, setCopied] = React.useState(false);
+  const [copiedVideo, setCopiedVideo] = React.useState(false);
   const { attributes, listeners, setNodeRef, transform, isDragging } = useDraggable({
     id: lead.id,
     data: lead
@@ -90,6 +92,16 @@ export const KanbanCard: React.FC<KanbanCardProps> = ({
     setCopied(true);
     toast.success("Mensagem copiada para o WhatsApp!");
     setTimeout(() => setCopied(false), 2000);
+  };
+
+  const handleCopyVideoPath = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    const target = lead.videoPath || lead.videoFilename || "";
+    if (!target) return;
+    navigator.clipboard.writeText(target);
+    setCopiedVideo(true);
+    toast.success("Caminho do vídeo copiado! Cole no anexo do WhatsApp Web.");
+    setTimeout(() => setCopiedVideo(false), 2000);
   };
 
   const scoreResult = resolveLeadScore(lead);
@@ -149,6 +161,12 @@ export const KanbanCard: React.FC<KanbanCardProps> = ({
             {lead.claimStatus === "nao_reivindicado" && (
               <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-rose-500/15 text-rose-300 border border-rose-500/35 shrink-0">
                 Não reivindicado
+              </span>
+            )}
+            {(lead.videoPath || lead.videoFilename) && (
+              <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-rose-500/15 text-rose-300 border border-rose-500/35 shrink-0 inline-flex items-center gap-1">
+                <Video className="w-2.5 h-2.5" />
+                Vídeo ✓
               </span>
             )}
           </div>
@@ -282,6 +300,20 @@ export const KanbanCard: React.FC<KanbanCardProps> = ({
           <span className="truncate">Ver Roteiro</span>
         </button>
       </div>
+
+      {(lead.videoPath || lead.videoFilename) && (
+        <button
+          type="button"
+          onClick={handleCopyVideoPath}
+          title={lead.videoPath || lead.videoFilename}
+          className="mt-2 w-full inline-flex items-center justify-center gap-1.5 py-1.5 px-2.5 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/35 text-rose-300 text-[11px] font-bold transition-all min-w-0"
+        >
+          {copiedVideo ? <Check className="w-3.5 h-3.5 shrink-0 text-emerald-400" /> : <Video className="w-3.5 h-3.5 shrink-0" />}
+          <span className="truncate">
+            {copiedVideo ? "Caminho copiado!" : `Copiar vídeo (${lead.videoFilename || "MP4"})`}
+          </span>
+        </button>
+      )}
 
       {lead.stage === "em_conversa" && (
         <button

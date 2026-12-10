@@ -80,5 +80,7 @@ export interface ProspectLead {
   bloco4: string; // Proposta comercial pontual (R$ 497 à vista ou 2x de R$ 250 — sem mensalidade)
   blocoFollowUp?: string; // Follow-up de conversão para coluna 3. Em Conversa (Pix CNPJ, vídeo, visita presencial)
   notes?: string;
+  videoFilename?: string;
+  videoPath?: string;
   updatedAt: string;
 }

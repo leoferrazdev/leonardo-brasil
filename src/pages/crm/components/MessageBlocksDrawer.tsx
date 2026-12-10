@@ -14,7 +14,8 @@ import {
   ChevronRight,
   Sparkles,
   RotateCcw,
-  Users
+  Users,
+  Video
 } from "lucide-react";
 import { toast } from "react-hot-toast";
 import { resolveLeadScore } from "../utils/deterministicScoring";
@@ -43,6 +44,7 @@ export const MessageBlocksDrawer: React.FC<MessageBlocksDrawerProps> = ({
   const [bloco1Mode, setBloco1Mode] = useState<"volume" | "falha">("volume");
   const [copiedBlock, setCopiedBlock] = useState<DrawerBlockTab | null>(null);
   const [copiedChunkIndex, setCopiedChunkIndex] = useState<number | null>(null);
+  const [copiedVideo, setCopiedVideo] = useState(false);
   const [notes, setNotes] = useState("");
   const [customText, setCustomText] = useState("");
 
@@ -59,6 +61,15 @@ export const MessageBlocksDrawer: React.FC<MessageBlocksDrawerProps> = ({
     setCopiedChunkIndex(index);
     toast.success(`Mensagem ${index + 1} copiada para o WhatsApp!`);
     setTimeout(() => setCopiedChunkIndex(null), 2500);
+  };
+
+  const handleCopyVideoPath = () => {
+    const target = lead?.videoPath || lead?.videoFilename || "";
+    if (!target) return;
+    navigator.clipboard.writeText(target);
+    setCopiedVideo(true);
+    toast.success("Caminho do vídeo copiado! Cole no anexo do WhatsApp Web.");
+    setTimeout(() => setCopiedVideo(false), 2500);
   };
 
   useEffect(() => {
@@ -220,6 +231,12 @@ export const MessageBlocksDrawer: React.FC<MessageBlocksDrawerProps> = ({
                   Perfil Não Reivindicado
                 </span>
               )}
+              {(lead.videoPath || lead.videoFilename) && (
+                <span className="text-xs px-2.5 py-0.5 rounded-full border border-rose-500/40 bg-rose-500/15 text-rose-300 font-bold inline-flex items-center gap-1">
+                  <Video className="w-3.5 h-3.5" />
+                  Vídeo ✓
+                </span>
+              )}
               {lead.observedPosition && (
                 <span className="text-xs px-2.5 py-0.5 rounded-full border border-amber-500/40 bg-amber-500/20 text-amber-300 font-bold inline-flex items-center gap-1">
                   📍 {lead.observedPosition}º lugar no Maps (Fora do Top 3)
@@ -307,6 +324,23 @@ export const MessageBlocksDrawer: React.FC<MessageBlocksDrawerProps> = ({
             )}
           </div>
         </div>
+
+        {(lead.videoPath || lead.videoFilename) && (
+          <div className="px-5 py-2.5 bg-rose-500/10 border-b border-rose-500/25 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div className="flex items-center gap-2 text-rose-300 font-semibold min-w-0">
+              <Video className="w-4 h-4 shrink-0" />
+              <span className="truncate font-mono">{lead.videoFilename || lead.videoPath}</span>
+            </div>
+            <button
+              type="button"
+              onClick={handleCopyVideoPath}
+              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-rose-600 hover:bg-rose-500 text-white font-bold transition-colors shrink-0"
+            >
+              {copiedVideo ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
+              <span>{copiedVideo ? "Caminho copiado!" : "Copiar caminho do vídeo"}</span>
+            </button>
+          </div>
+        )}
 
         {/* Alerta de Diagnóstico Observado + Pontuação Determinística */}
         <div className="px-5 py-3 bg-amber-500/10 border-b border-amber-500/25 space-y-2 text-xs text-amber-200">
