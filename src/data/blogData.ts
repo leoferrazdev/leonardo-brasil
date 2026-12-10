@@ -13,6 +13,86 @@
 }
 
 export const BLOG_POSTS: BlogPost[] = [  {
+    slug: "como-qualificar-orcamentos-no-whatsapp-com-3-perguntas-antes-da-proposta",
+    title: "Triagem no WhatsApp para Serviços Locais e B2B: As 3 Perguntas que Evitam Perder Tempo com Curiosos",
+    excerpt: "Enviar tabela de preço seca no primeiro segundo mata sua margem. Veja como conduzir três perguntas rápidas que elevam a percepção de valor e filtram curiosos.",
+    date: "2026-12-10",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "pillar",
+    content: "Um dos maiores gargalos de empresas que anunciam no **Google** é receber o contato no WhatsApp, mandar um valor isolado sem contexto e nunca mais obter resposta. Sem diagnóstico mínimo, o cliente compara apenas preço — e você perde autoridade.\n\n---\n\n## As 3 Perguntas Universais Antes de Passar Proposta ou Agendar\n\n1. **Qual é exatamente a necessidade ou objetivo atual?** (Identifica o serviço correto e demonstra escuta técnica.)\n2. **Qual a cidade/região ou porte da demanda?** (Valida viabilidade logística, metragem, urgência ou janela de atendimento.)\n3. **Você já possui algum exame, projeto ou prazo definido?** (Separa quem está pronto para avançar de quem está apenas pesquisando por curiosidade.)"
+  },
+  {
+    slug: "como-usar-fotos-reais-e-geotags-estrategicas-no-google-meu-negocio",
+    title: "Fotos Reais no Google Meu Negócio: O Que Publicar para Aumentar Cliques em Rota e WhatsApp (E o Que Não Funciona)",
+    excerpt: "Imagens de banco de fotos reduzem a confiança local, enquanto fotos nítidas da fachada, equipe e infraestrutura aumentam a taxa de contato.",
+    date: "2026-12-10",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "pillar",
+    content: "Quando um cliente local avalia três empresas no **Google Maps**, as fotos são muitas vezes o critério de desempate antes mesmo do clique no site ou no telefone. Perfis com fotos genéricas de internet ou imagens escuras perdem credibilidade instantaneamente.\n\n---\n\n## Guia Prático de Imagens de Alta Conversão no Maps\n\n* **Fachada Identificável de Dia:** Ajuda o cliente a reconhecer sua entrada pelo GPS e reduz insegurança na primeira visita.\n* **Ambiente Interno, Equipamentos e Equipe Real:** Mostra profissionalismo real, limpeza e estrutura compatível com o ticket do serviço.\n* **Atualização Contínua Sem Poluição Visual:** Publique novas fotos reais mensalmente sem encher a imagem de banners promocionais ou textos excessivos que o Google pode rejeitar."
+  },
+  {
+    slug: "como-auditar-termos-de-pesquisa-no-google-ads-em-15-minutos-por-semana",
+    title: "Rotina de Termos de Pesquisa no Google Ads: Como Cortar 30% do Desperdício em 15 Minutos por Semana",
+    excerpt: "Mesmo usando correspondência de frase e exata, variações indesejadas aparecem. Aprenda o ritual semanal para limpar seu funil e baratear o lead.",
+    date: "2026-12-10",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: "Não basta subir uma campanha bem estruturada no **Google Ads** e deixá-la rodando no piloto automático. A diferença entre campanhas que empatam dinheiro e campanhas altamente lucrativas está na **auditoria semanal do relatório de Termos de Pesquisa**.\n\n---\n\n## Passo a Passo da Auditoria Semanal de 15 Minutos\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para otimizar seus Termos de Pesquisa toda semana:  \n> 1. **Ordene os termos dos últimos 7 dias por custo decrescente** para atacar primeiro onde está o maior gasto.  \n> 2. **Negative imediatamente intenções incompatíveis** (concorrentes errados, vagas, gratuito, cidades fora da cobertura, varejo doméstico).  \n> 3. **Promova termos vencedores** que geraram conversões no WhatsApp para palavras-chave exatas com lances dedicados."
+  },
+  {
+    slug: "google-ads-para-locacao-de-equipamentos-e-automacao-industrial-b2b",
+    title: "Google Ads para Locação de Equipamentos e Automação Industrial: Como Alinhar Raio Logístico e Filtro B2B",
+    excerpt: "Locadoras de máquinas para obras e integradores de painéis elétricos/CLP precisam alinhar segmentação geográfica e negativação doméstica para escalar com lucro.",
+    date: "2026-12-10",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Tanto na **locação de plataformas elevatórias e máquinas para obras** quanto na **automação industrial (CLPs e painéis elétricos)**, dois fatores definem o retorno sobre o investimento no Google: atender dentro do raio logístico viável e impedir cliques residenciais ou de linha branca.\n\n---\n\n## Checklist para Cotações Industriais e de Canteiro\n\n1. **Raio Econômico de Atendimento:** Configure a campanha apenas nas cidades e polos industriais onde o frete e a visita técnica mantêm margem saudável.\n2. **Palavras-Chave de Aplicação Pesada:** Priorize *locação plataforma elevatória tesoura*, *aluguel miniescavadeira obra*, *montagem painel elétrico industrial* e *adequação nr12*.\n3. **Exclusões Obrigatórias:** Negative *eletricista residencial*, *conserto furadeira*, *equipamento usado olx* e *curso gratuito*."
+  },
+  {
+    slug: "google-ads-para-consultoria-de-seguranca-do-trabalho-pgr-ltcat-esocial",
+    title: "Google Ads para Consultoria de Segurança do Trabalho: Como Fechar Contratos de PGR, LTCAT e eSocial B2B",
+    excerpt: "Veja como evitar cliques de candidatos a vagas de técnico em segurança e direcionar sua campanha para empresas e escritórios contábeis.",
+    date: "2026-12-10",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Com a obrigatoriedade dos eventos de **SST no eSocial** e a exigência contínua de **PGR, LTCAT e PCMSO**, a demanda empresarial por consultorias de Segurança do Trabalho cresceu — assim como o volume de cliques desperdiçados em termos de carreira e cursos.\n\n---\n\n## Plano de Campanha B2B para Empresas de SST\n\n* **Separação por Entregável Comercial:** Crie grupos distintos para *PGR e PCMSO*, *LTCAT e laudos técnicos* e *gestão mensal de SST no eSocial*.\n* **Bloqueio de Carreira e Modelos:** Negative *vaga técnico segurança*, *salário*, *curso nr grátis*, *modelo pgr word* e *apostila*.\n* **Qualificação no WhatsApp:** Solicite logo no início o segmento da empresa, cidade e quantidade aproximada de funcionários para acelerar a proposta."
+  },
+  {
+    slug: "google-ads-para-direito-de-franquias-e-expansao-comercial-oab",
+    title: "Google Ads para Advocacia de Franquias (COF) e Varejo: Como Filtrar Curiosos por Franquias Baratas",
+    excerpt: "Aprenda a atrair empresários que precisam formatar redes ou revisar contratos de franquia, evitando o tráfego massivo de quem quer apenas investir.",
+    date: "2026-12-10",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Anunciar a palavra \"franquia\" sem filtros no **Google Ads** é um caminho rápido para esgotar o orçamento com pessoas buscando \"franquias baratas até 5 mil reais\". Para escritórios especializados na **Lei de Franquias (13.966/2019)**, o segredo está na intenção jurídica explícita.\n\n---\n\n## Como Direcionar o Leilão Para Empresários e Franqueadores\n\n1. **Palavras-Chave Jurídicas Específicas:** Utilize *advogado circular de oferta de franquia*, *elaboração cof e contrato de franquia*, *advogado rescisão franquia* e *assessoria jurídica expansão varejo*.\n2. **Negativação de Busca por Investimento:** Bloqueie *franquia barata*, *franquias lucrativas*, *quanto custa abrir*, *ranking abf* e *modelo pdf grátis*.\n3. **Comunicação Alinhada à OAB:** Mantenha textos informativos e técnicos em conformidade com o Provimento 205/2021."
+  },
+  {
+    slug: "google-ads-e-maps-para-home-care-e-clinicas-de-infusao-particular",
+    title: "Google Ads e Maps para Home Care e Clínicas de Infusão: Como Alcançar Famílias e Pacientes no Momento Decisivo",
+    excerpt: "Serviços assistenciais de alta responsabilidade dependem de confiança imediata no Google Maps e bloqueio rigoroso de buscas por vagas de emprego.",
+    date: "2026-12-10",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Empresas de **Home Care (internação domiciliar)** e **Clínicas de Infusão de Imunobiológicos** atendem públicos com alta sensibilidade e decisão rápida, mas sofrem com desperdício de verba quando recebem cliques de profissionais buscando emprego ou pacientes procurando farmácias comuns.\n\n---\n\n## Ajustes Essenciais para Captar Contratos Particulares\n\n* **Filtro Anti-RH em Home Care:** Negative *vaga técnico enfermagem*, *salário cuidador*, *currículo* e *curso cuidador*.\n* **Intenção Assistencial em Infusão:** Foque em *clínica de infusão*, *aplicação de imunobiológico* e *ferro endovenoso ambulatorial*, bloqueando compras diretas em drogarias.\n* **Proximidade e Avaliações no Maps:** Destaque protocolos de segurança, supervisão clínica e tempo de resposta no WhatsApp para famílias em alta hospitalar."
+  },
+  {
+    slug: "google-ads-para-cirurgia-toracica-e-aparelho-digestivo-captacao-etica-cfm",
+    title: "Google Ads para Cirurgia Torácica e Aparelho Digestivo: Como Captar Avaliações Cirúrgicas Particulares",
+    excerpt: "Estruture campanhas éticas para procedimentos de vesícula, hérnias, refluxo, nódulos pulmonares e hiperidrose dentro da Resolução CFM nº 2.336/2023.",
+    date: "2026-12-10",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Pacientes com indicação de cirurgia de vesícula, hérnia abdominal, refluxo ou investigação torácica buscam segurança no cirurgião responsável, técnica minimamente invasiva e agilidade na avaliação pré-operatória.\n\n---\n\n## Estratégia Recomendada para Cirurgiões Especialistas\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para gerar consultas particulares em Cirurgia Torácica e do Aparelho Digestivo:  \n> 1. **Separe grupos de anúncios por patologia cirúrgica** (colecistectomia/vesícula, hérnias, nódulo pulmonar, hiperidrose).  \n> 2. **Negative termos não cirúrgicos** como *chás*, *cremes*, *desodorantes*, *cintas baratas* e *fila sus*.  \n> 3. **Mantenha total conformidade com o CFM**, exibindo CRM/RQE e conduzindo o paciente para agendamento consultivo no WhatsApp."
+  },
+  {
     slug: "como-reduzir-tempo-de-resposta-no-whatsapp-para-aumentar-conversao-do-google",
     title: "Tempo de Resposta no WhatsApp para Leads do Google: Por Que Responder em Até 5 Minutos Dobra o Fechamento",
     excerpt: "O cliente que pesquisa no Google geralmente abre três abas ao mesmo tempo. Veja como estruturar o primeiro atendimento no WhatsApp sem perder o timing.",

@@ -13,6 +13,134 @@ export interface NicheData {
 
 export const NICHES: NicheData[] = [
   {
+    slug: "automacao-industrial-e-paineis",
+    title: "Google Meu Negócio para Automação Industrial | Leonardo Brasil",
+    description: "Coloque seu negócio de Automação Industrial no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Automação Industrial",
+    h1: "Sua empresa de Automação Industrial fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Feche contratos B2B com indústrias para montagem de painéis elétricos, programação de CLP/IHM, adequação NR-10/NR-12 e retrofitting de linhas produtivas.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Automação Industrial",
+    waMessage: "Olá, Leonardo! Atuamos com automação industrial e painéis elétricos e queremos captar mais projetos fabris pelo Google."
+  },
+  {
+    slug: "aluguel-de-equipamentos-obras",
+    title: "Google Meu Negócio para Locação de Equipamentos | Leonardo Brasil",
+    description: "Coloque seu negócio de Locação de Equipamentos no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Locação de Equipamentos",
+    h1: "Sua empresa de Locação de Equipamentos fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Gere pedidos de locação de construtoras, indústrias e empreiteiras para plataformas elevatórias, miniescavadeiras, andaimes, compactadores e torres de iluminação.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Locação de Equipamentos",
+    waMessage: "Olá, Leonardo! Administramos uma locadora de equipamentos para obras e queremos gerar mais cotações B2B pelo Google."
+  },
+  {
+    slug: "consultoria-seguranca-do-trabalho-esocial",
+    title: "Google Meu Negócio para Segurança do Trabalho & eSocial | Leonardo Brasil",
+    description: "Coloque seu negócio de Segurança do Trabalho & eSocial no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Segurança do Trabalho & eSocial",
+    h1: "Sua empresa de Segurança do Trabalho & eSocial fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Feche contratos recorrentes B2B de elaboração de PGR, LTCAT, PCMSO, laudos de insalubridade e envio mensal dos eventos de SST ao eSocial.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Segurança do Trabalho & eSocial",
+    waMessage: "Olá, Leonardo! Temos uma consultoria de Segurança do Trabalho e queremos fechar mais contratos de PGR, LTCAT e eSocial."
+  },
+  {
+    slug: "direito-franquias-e-varejo",
+    title: "Google Meu Negócio para Direito de Franquias | Leonardo Brasil",
+    description: "Coloque seu negócio de Direito de Franquias no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Direito de Franquias",
+    h1: "Sua empresa de Direito de Franquias fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Posicione seu escritório para atender marcas em expansão e investidores que buscam elaboração de Circular de Oferta de Franquia (COF), contratos e resolução de conflitos.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Direito de Franquias",
+    waMessage: "Olá, Leonardo! Atuamos com Direito de Franquias e Expansão Comercial e queremos captar demandas empresariais no Google."
+  },
+  {
+    slug: "clinica-de-hemodialise-e-infusao",
+    title: "Google Meu Negócio para Clínica de Infusão | Leonardo Brasil",
+    description: "Coloque seu negócio de Clínica de Infusão no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Clínica de Infusão",
+    h1: "Sua empresa de Clínica de Infusão fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Atraia pacientes com prescrição médica buscando centro de infusão seguro e confortável para imunobiológicos, ferro endovenoso e terapias especiais.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Clínica de Infusão",
+    waMessage: "Olá, Leonardo! Administramos uma clínica de terapia infusional e queremos estruturar nossa visibilidade no Google."
+  },
+  {
+    slug: "home-care-e-enfermagem",
+    title: "Google Meu Negócio para Home Care & Enfermagem | Leonardo Brasil",
+    description: "Coloque seu negócio de Home Care & Enfermagem no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Home Care & Enfermagem",
+    h1: "Sua empresa de Home Care & Enfermagem fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Conecte sua equipe a famílias que precisam de internação domiciliar particular, técnicos de enfermagem 24h, pós-operatório assistido e reabilitação em casa.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Home Care & Enfermagem",
+    waMessage: "Olá, Leonardo! Temos uma empresa de Home Care e queremos gerar mais solicitações particulares pelo Google."
+  },
+  {
+    slug: "cirurgia-do-aparelho-digestivo",
+    title: "Google Meu Negócio para Aparelho Digestivo | Leonardo Brasil",
+    description: "Coloque seu negócio de Aparelho Digestivo no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Aparelho Digestivo",
+    h1: "Sua empresa de Aparelho Digestivo fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Posicione seu consultório para pacientes particulares que buscam cirurgia de vesícula, hérnia inguinal/umbilical, refluxo e procedimentos digestivos por videolaparoscopia.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Aparelho Digestivo",
+    waMessage: "Olá, Leonardo! Sou cirurgião do aparelho digestivo e quero atrair mais consultas cirúrgicas particulares no Google."
+  },
+  {
+    slug: "cirurgia-toracica",
+    title: "Google Meu Negócio para Cirurgia Torácica | Leonardo Brasil",
+    description: "Coloque seu negócio de Cirurgia Torácica no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Cirurgia Torácica",
+    h1: "Sua empresa de Cirurgia Torácica fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Atraia pacientes particulares para avaliação especializada de nódulos pulmonares, hiperidrose, deformidades torácicas e cirurgia torácica minimamente invasiva/robótica.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Cirurgia Torácica",
+    waMessage: "Olá, Leonardo! Sou cirurgião torácico e quero estruturar minha presença ética e particular no Google."
+  },
+  {
     slug: "refrigeracao-industrial-camaras-frias",
     title: "Google Meu Negócio para Refrigeração Industrial | Leonardo Brasil",
     description: "Coloque seu negócio de Refrigeração Industrial no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",

@@ -15,6 +15,62 @@ interface CityMeta {
 }
 
 const CITIES_METADATA: Record<string, CityMeta> = {
+  "gravatai": {
+    name: "Gravataí",
+    state: "Rio Grande do Sul",
+    uf: "RS",
+    regiao: "no grande polo automotivo, industrial e de serviços da Região Metropolitana de Porto Alegre",
+    descriptionSnippet: "em Gravataí e na Grande Porto Alegre (RS)",
+  },
+  "palhoca": {
+    name: "Palhoça",
+    state: "Santa Catarina",
+    uf: "SC",
+    regiao: "em um dos municípios de maior crescimento industrial, logístico e residencial da Grande Florianópolis",
+    descriptionSnippet: "em Palhoça e na Grande Florianópolis (SC)",
+  },
+  "lauro-de-freitas": {
+    name: "Lauro de Freitas",
+    state: "Bahia",
+    uf: "BA",
+    regiao: "no principal vetor de clínicas privadas, condomínios e empresas B2B da Grande Salvador e Litoral Norte",
+    descriptionSnippet: "em Lauro de Freitas e Grande Salvador (BA)",
+  },
+  "arapiraca": {
+    name: "Arapiraca",
+    state: "Alagoas",
+    uf: "AL",
+    regiao: "na segunda maior cidade de Alagoas e principal polo comercial, médico e logístico do Agreste alagoano",
+    descriptionSnippet: "em Arapiraca e no Agreste de Alagoas",
+  },
+  "barbacena": {
+    name: "Barbacena",
+    state: "Minas Gerais",
+    uf: "MG",
+    regiao: "no tradicional polo médico, educacional e comercial do Campo das Vertentes em Minas Gerais",
+    descriptionSnippet: "em Barbacena e no Campo das Vertentes (MG)",
+  },
+  "patos-de-minas": {
+    name: "Patos de Minas",
+    state: "Minas Gerais",
+    uf: "MG",
+    regiao: "no principal polo agroindustrial, médico e de serviços do Alto Paranaíba mineiro",
+    descriptionSnippet: "em Patos de Minas e no Alto Paranaíba (MG)",
+  },
+  "braganca-paulista": {
+    name: "Bragança Paulista",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no importante polo médico-universitário, industrial e comercial da Região Bragantina paulista",
+    descriptionSnippet: "em Bragança Paulista e região (SP)",
+  },
+  "atibaia": {
+    name: "Atibaia",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no polo residencial de alto padrão, logístico e de serviços do eixo da Rodovia Fernão Dias",
+    descriptionSnippet: "em Atibaia e Região Bragantina (SP)",
+  },
   "lajeado": {
     name: "Lajeado",
     state: "Rio Grande do Sul",

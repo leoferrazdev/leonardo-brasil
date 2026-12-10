@@ -28440,6 +28440,38 @@
     {
       "slug": "refrigeracao-industrial-camaras-frias",
       "nome": "Refrigeração Industrial"
+    },
+    {
+      "slug": "cirurgia-toracica",
+      "nome": "Cirurgia Torácica"
+    },
+    {
+      "slug": "cirurgia-do-aparelho-digestivo",
+      "nome": "Aparelho Digestivo"
+    },
+    {
+      "slug": "home-care-e-enfermagem",
+      "nome": "Home Care & Enfermagem"
+    },
+    {
+      "slug": "clinica-de-hemodialise-e-infusao",
+      "nome": "Clínica de Infusão"
+    },
+    {
+      "slug": "direito-franquias-e-varejo",
+      "nome": "Direito de Franquias"
+    },
+    {
+      "slug": "consultoria-seguranca-do-trabalho-esocial",
+      "nome": "Segurança do Trabalho & eSocial"
+    },
+    {
+      "slug": "aluguel-de-equipamentos-obras",
+      "nome": "Locação de Equipamentos"
+    },
+    {
+      "slug": "automacao-industrial-e-paineis",
+      "nome": "Automação Industrial"
     }
   ]
 }

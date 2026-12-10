@@ -116,6 +116,14 @@ function buildRoutes() {
   const blogRoutes = blogSlugs.map((slug) => `/blog/${slug}`);
 
   const priorityCities = [
+    "gravatai",
+    "palhoca",
+    "lauro-de-freitas",
+    "arapiraca",
+    "barbacena",
+    "patos-de-minas",
+    "braganca-paulista",
+    "atibaia",
     "lajeado",
     "tubarao",
     "umuarama",

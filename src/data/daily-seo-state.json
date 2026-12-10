@@ -119,7 +119,15 @@
     "direito-licitacoes-e-contratos",
     "pericia-contabil-e-financeira",
     "tratamento-de-agua-e-efluentes",
-    "refrigeracao-industrial-camaras-frias"
+    "refrigeracao-industrial-camaras-frias",
+    "cirurgia-toracica",
+    "cirurgia-do-aparelho-digestivo",
+    "home-care-e-enfermagem",
+    "clinica-de-hemodialise-e-infusao",
+    "direito-franquias-e-varejo",
+    "consultoria-seguranca-do-trabalho-esocial",
+    "aluguel-de-equipamentos-obras",
+    "automacao-industrial-e-paineis"
   ],
   "publishedCityHubs": [
     "campinas",
@@ -241,7 +249,15 @@
     "cachoeiro-de-itapemirim",
     "umuarama",
     "tubarao",
-    "lajeado"
+    "lajeado",
+    "atibaia",
+    "braganca-paulista",
+    "patos-de-minas",
+    "barbacena",
+    "arapiraca",
+    "lauro-de-freitas",
+    "palhoca",
+    "gravatai"
   ],
   "publishedBlogSlugs": [
     "como-funciona-o-leilao-do-google-ads-para-negocios-locais",
@@ -363,7 +379,15 @@
     "google-ads-e-maps-para-tratamento-de-efluentes-e-refrigeracao-industrial",
     "como-segmentar-raio-e-bairros-de-alto-padrao-no-google-ads-local",
     "como-otimizar-categorias-primaria-e-secundarias-no-google-meu-negocio",
-    "como-reduzir-tempo-de-resposta-no-whatsapp-para-aumentar-conversao-do-google"
+    "como-reduzir-tempo-de-resposta-no-whatsapp-para-aumentar-conversao-do-google",
+    "google-ads-para-cirurgia-toracica-e-aparelho-digestivo-captacao-etica-cfm",
+    "google-ads-e-maps-para-home-care-e-clinicas-de-infusao-particular",
+    "google-ads-para-direito-de-franquias-e-expansao-comercial-oab",
+    "google-ads-para-consultoria-de-seguranca-do-trabalho-pgr-ltcat-esocial",
+    "google-ads-para-locacao-de-equipamentos-e-automacao-industrial-b2b",
+    "como-auditar-termos-de-pesquisa-no-google-ads-em-15-minutos-por-semana",
+    "como-usar-fotos-reais-e-geotags-estrategicas-no-google-meu-negocio",
+    "como-qualificar-orcamentos-no-whatsapp-com-3-perguntas-antes-da-proposta"
   ],
   "runs": [
     {
@@ -859,6 +883,39 @@
         "como-segmentar-raio-e-bairros-de-alto-padrao-no-google-ads-local",
         "como-otimizar-categorias-primaria-e-secundarias-no-google-meu-negocio",
         "como-reduzir-tempo-de-resposta-no-whatsapp-para-aumentar-conversao-do-google"
+      ]
+    },
+    {
+      "timestamp": "2026-12-10T12:03:18.493Z",
+      "batchNiches": [
+        "cirurgia-toracica",
+        "cirurgia-do-aparelho-digestivo",
+        "home-care-e-enfermagem",
+        "clinica-de-hemodialise-e-infusao",
+        "direito-franquias-e-varejo",
+        "consultoria-seguranca-do-trabalho-esocial",
+        "aluguel-de-equipamentos-obras",
+        "automacao-industrial-e-paineis"
+      ],
+      "batchCities": [
+        "atibaia",
+        "braganca-paulista",
+        "patos-de-minas",
+        "barbacena",
+        "arapiraca",
+        "lauro-de-freitas",
+        "palhoca",
+        "gravatai"
+      ],
+      "batchBlog": [
+        "google-ads-para-cirurgia-toracica-e-aparelho-digestivo-captacao-etica-cfm",
+        "google-ads-e-maps-para-home-care-e-clinicas-de-infusao-particular",
+        "google-ads-para-direito-de-franquias-e-expansao-comercial-oab",
+        "google-ads-para-consultoria-de-seguranca-do-trabalho-pgr-ltcat-esocial",
+        "google-ads-para-locacao-de-equipamentos-e-automacao-industrial-b2b",
+        "como-auditar-termos-de-pesquisa-no-google-ads-em-15-minutos-por-semana",
+        "como-usar-fotos-reais-e-geotags-estrategicas-no-google-meu-negocio",
+        "como-qualificar-orcamentos-no-whatsapp-com-3-perguntas-antes-da-proposta"
       ]
     }
   ]

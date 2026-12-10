@@ -165,6 +165,14 @@ function generateSitemap() {
 
   // City Hubs das Capitais e Polos Prioritários
   const priorityCities = [
+    "gravatai",
+    "palhoca",
+    "lauro-de-freitas",
+    "arapiraca",
+    "barbacena",
+    "patos-de-minas",
+    "braganca-paulista",
+    "atibaia",
     "lajeado",
     "tubarao",
     "umuarama",
