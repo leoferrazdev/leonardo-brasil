@@ -519,6 +519,31 @@ export default function GoogleAdsLanding() {
                 </div>
               </Link>
             </div>
+            <div className="mt-6 rounded-2xl border border-accent/30 bg-accent/10 p-6 sm:p-7">
+              <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
+                <div className="space-y-2">
+                  <span className="text-[11px] font-bold uppercase tracking-widest text-accent-300">
+                    Alta Margem & Retorno Direto
+                  </span>
+                  <h3 className="text-lg sm:text-xl font-black text-text">
+                    Segmentos de Alta Margem que Mais Escalam no Google Ads Local
+                  </h3>
+                  <p className="text-xs sm:text-sm text-muted leading-relaxed max-w-3xl">
+                    Em negócios onde poucos contratos já pagam o investimento, campanhas de intenção local geram caixa previsível no WhatsApp: <strong className="text-text">Odontologia (Implantes e Reabilitação)</strong>, <strong className="text-text">Oficinas Especializadas (Câmbio Automático e Importados)</strong>, <strong className="text-text">Envidraçamento de Sacadas e Esquadrias</strong>, <strong className="text-text">Clínicas Médicas Particulares</strong> e <strong className="text-text">Serviços Técnicos de Ticket Alto</strong>.
+                  </p>
+                </div>
+                <a
+                  href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+                    "Olá, Leonardo! Quero estruturar ou melhorar minhas campanhas locais no Google Ads para atrair clientes de alta margem pelo WhatsApp."
+                  )}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center rounded-full bg-accent px-6 py-3 text-xs sm:text-sm font-black text-white hover:bg-accent-600 transition-all shrink-0"
+                >
+                  Falar no WhatsApp (51) 99673-7359 →
+                </a>
+              </div>
+            </div>
           </div>
         </section>
 

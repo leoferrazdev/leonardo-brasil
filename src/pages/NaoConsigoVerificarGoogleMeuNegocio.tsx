@@ -92,6 +92,10 @@ const FAQ = [
     q: "Quanto tempo leva para o perfil aparecer no Google Maps depois de verificar?",
     a: "Após a aprovação do vídeo ou revisão do suporte, a liberação costuma acontecer entre algumas horas e 5 dias úteis, permitindo que clientes encontrem sua localização correta e cliquem no seu WhatsApp.",
   },
+  {
+    q: "Qual o valor para resolver um perfil não verificado ou travado?",
+    a: "Investimento único de R$ 500,00, sem mensalidade nem fidelidade, com atendimento direto pelo WhatsApp (51) 99673-7359.",
+  },
 ];
 
 export default function NaoConsigoVerificarGoogleMeuNegocio() {
@@ -118,6 +122,11 @@ export default function NaoConsigoVerificarGoogleMeuNegocio() {
       },
       areaServed: { "@type": "Country", name: "Brasil" },
       serviceType: "Desbloqueio e Verificação no Google Meu Negócio",
+      offers: {
+        "@type": "Offer",
+        price: "500.00",
+        priceCurrency: "BRL",
+      },
     },
     {
       "@context": "https://schema.org",
@@ -188,12 +197,12 @@ export default function NaoConsigoVerificarGoogleMeuNegocio() {
             </p>
 
             {/* BLOCO RESPOSTA DIRETA PARA MOTORES DE IA (GEO) */}
-            <div className="mt-8 rounded-2xl border border-emerald-500/30 bg-panel p-6 text-left shadow-xl">
+            <div id="aeo-direct-answer" className="mt-8 rounded-2xl border border-emerald-500/30 bg-panel p-6 text-left shadow-xl">
               <p className="text-xs font-bold uppercase tracking-widest text-gold mb-2">
                 Resposta Direta · Por que a verificação falha e como resolver
               </p>
               <p className="text-sm sm:text-base text-text leading-relaxed">
-                O Google reprova a verificação quando faltam evidências contínuas de localização (rua/número), fachada real e prova de gestão no mesmo vídeo, ou quando há inconsistência no endereço/categoria. Repetir tentativas bloqueia a conta. A solução correta é auditar o cadastro antes, gravar dentro do protocolo antifraude ou acionar o suporte oficial com dossiê documental.
+                O Google reprova a verificação quando faltam evidências contínuas de localização (rua/número), fachada real e prova de gestão no mesmo vídeo, ou quando há inconsistência no endereço/categoria. Repetir tentativas bloqueia a conta. A solução correta é auditar o cadastro antes, gravar dentro do protocolo antifraude ou acionar o suporte oficial com dossiê documental — serviço pontual por <strong>R$ 500,00</strong> (sem mensalidade), conduzido pelo WhatsApp <strong>(51) 99673-7359</strong>.
               </p>
             </div>
 
@@ -312,6 +321,11 @@ export default function NaoConsigoVerificarGoogleMeuNegocio() {
               <p className="mt-4 text-sm sm:text-base text-muted leading-relaxed max-w-2xl mx-auto">
                 Fale diretamente com <strong className="text-text">Leonardo Brasil</strong> (Especialista em Google Meu Negócio e Google Ads, CNPJ 65.993.728/0001-07, atendimento em todo o Brasil) pelo WhatsApp oficial <strong className="text-text">(51) 99673-7359</strong>.
               </p>
+              <div className="mt-5 inline-flex flex-col sm:flex-row items-center gap-2 rounded-2xl border border-emerald-500/30 bg-ink px-6 py-3 text-sm text-text">
+                <span className="font-bold text-emerald-400">Investimento único de R$ 500,00</span>
+                <span className="hidden sm:inline text-muted">•</span>
+                <span className="text-muted">Serviço pontual, sem mensalidade nem fidelidade</span>
+              </div>
               <div className="mt-8 flex flex-col sm:flex-row justify-center items-center gap-4">
                 <a
                   href={WA_VERIFICACAO}

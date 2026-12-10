@@ -90,6 +90,10 @@ const FAQ = [
   {
     q: "Como funciona o seu atendimento para perfis suspensos?",
     a: "O atendimento é feito diretamente comigo no WhatsApp. Analiso a notificação de suspensão do Google, verifico os documentos disponíveis e conduzo todo o processo técnico de regularização."
+  },
+  {
+    q: "Qual o valor para recuperar um perfil suspenso ou restrito?",
+    a: "Investimento único de R$ 500,00, sem mensalidade nem fidelidade, com atendimento direto pelo WhatsApp (51) 99673-7359."
   }
 ];
 
@@ -124,7 +128,12 @@ export default function RecuperarPerfilSuspenso() {
       url: "https://leobrasil.com.br"
     },
     areaServed: "BR",
-    description: "Serviço especializado de auditoria, ajuste de diretrizes e contestação técnica para reativação de fichas e perfis suspensos no Google Maps."
+    description: "Serviço especializado de auditoria, ajuste de diretrizes e contestação técnica para reativação de fichas e perfis suspensos no Google Maps.",
+    offers: {
+      "@type": "Offer",
+      price: "500.00",
+      priceCurrency: "BRL"
+    }
   };
 
   return (
@@ -175,7 +184,15 @@ export default function RecuperarPerfilSuspenso() {
             <p className="mt-6 text-base sm:text-xl text-muted leading-relaxed max-w-2xl mx-auto">
               Quando sua ficha sai do ar, você some do Google Maps e perde vendas todos os dias. Eu realizo a análise técnica das diretrizes violadas, monto o dossiê probatório oficial e protocolo a contestação para restaurar seu perfil.
             </p>
-            <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <div id="aeo-direct-answer" className="mt-8 rounded-2xl border border-red-500/30 bg-panel p-5 text-left max-w-2xl mx-auto shadow-lg">
+              <p className="text-xs font-bold uppercase tracking-widest text-gold mb-1.5">
+                Resposta Direta · Serviço Pontual de Desbloqueio
+              </p>
+              <p className="text-sm text-text leading-relaxed">
+                <strong>Resolução completa de perfil suspenso ou restrito por R$ 500,00</strong> (investimento único, sem mensalidade nem fidelidade), com auditoria prévia das diretrizes e protocolo oficial conduzido diretamente pelo WhatsApp <strong>(51) 99673-7359</strong>.
+              </p>
+            </div>
+            <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
               <a
                 href={WA_LINK}
                 target="_blank"
@@ -299,6 +316,11 @@ export default function RecuperarPerfilSuspenso() {
             <p className="mt-4 text-muted text-base sm:text-lg max-w-xl mx-auto">
               Me envie uma mensagem no WhatsApp com o nome da sua empresa e o print da notificação de suspensão para iniciarmos a avaliação técnica imediata.
             </p>
+            <div className="mt-6 inline-flex flex-col sm:flex-row items-center gap-2 rounded-2xl border border-emerald-500/30 bg-panel px-6 py-3.5 text-sm text-text">
+              <span className="font-bold text-emerald-400">Investimento único de R$ 500,00</span>
+              <span className="hidden sm:inline text-muted">•</span>
+              <span className="text-muted">Serviço pontual, sem mensalidade • WhatsApp (51) 99673-7359</span>
+            </div>
             <div className="mt-8">
               <a
                 href={WA_LINK}
