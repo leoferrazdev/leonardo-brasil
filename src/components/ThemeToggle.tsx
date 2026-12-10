@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Moon, Sun } from "lucide-react";
 
 const THEME_STORAGE_KEY = "lb_theme";
+const THEME_EVENT = "lb-theme-change";
 
 type ThemeMode = "light" | "dark";
 
@@ -36,6 +37,11 @@ function syncDocumentTheme(mode: ThemeMode) {
   } catch {
     // localStorage indisponível
   }
+  try {
+    window.dispatchEvent(new CustomEvent<ThemeMode>(THEME_EVENT, { detail: mode }));
+  } catch {
+    // ignore
+  }
 }
 
 interface ThemeToggleProps {
@@ -50,6 +56,17 @@ export function ThemeToggle({ compact = false, className = "" }: ThemeToggleProp
     const initial = readInitialTheme();
     setTheme(initial);
     syncDocumentTheme(initial);
+
+    const onThemeChange = (e: Event) => {
+      const detail = (e as CustomEvent<ThemeMode>).detail;
+      if (detail === "light" || detail === "dark") {
+        setTheme(detail);
+      } else {
+        setTheme(readInitialTheme());
+      }
+    };
+    window.addEventListener(THEME_EVENT, onThemeChange);
+    return () => window.removeEventListener(THEME_EVENT, onThemeChange);
   }, []);
 
   const toggleTheme = () => {

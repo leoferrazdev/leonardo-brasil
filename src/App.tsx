@@ -74,9 +74,9 @@ const FAQ = [
 ];
 
 const NAV = [
-  { id: "planos", label: "Planos e Preços", mobileLabel: "Planos e Preços" },
-  { id: "pilares", label: "O que faço", mobileLabel: "O que faço no seu Perfil" },
-  { id: "especialidades", label: "Especialidades", mobileLabel: "Especialidades" },
+  { id: "planos", label: "Planos", mobileLabel: "Planos e Preços" },
+  { id: "pilares", label: "Método", mobileLabel: "O que faço no seu Perfil" },
+  { id: "especialidades", label: "Segmentos", mobileLabel: "Especialidades" },
   { id: "faq", label: "FAQ", mobileLabel: "FAQ" },
 ];
 
@@ -121,7 +121,7 @@ export default function App() {
   );
 
   return (
-    <div className="min-h-screen bg-ink text-text overflow-x-hidden selection:bg-accent selection:text-white">
+    <div className="min-h-screen bg-ink text-text overflow-x-clip selection:bg-accent selection:text-white">
       <SeoHead
         title="Leonardo Brasil — Especialista em Google para Negócios Locais (Google Ads, Perfil no Google e Suspensão)"
         description="Leonardo Brasil: gestão mensal de Google Ads para oficinas mecânicas e alto ticket (a partir de R$ 997/mês com site e placa NFC de brinde), otimização do Perfil da Empresa no Google (R$ 497 único com site incluso) e recuperação de perfis suspensos (R$ 500)."
@@ -140,20 +140,19 @@ export default function App() {
             Leonardo Brasil
           </Link>
 
-          <nav className="hidden lg:flex items-center gap-3 xl:gap-4">
+          <nav className="hidden lg:flex items-center gap-3 xl:gap-4 min-w-0">
             {NAV.map((n) => (
               <a key={n.id} href={`#${n.id}`} onClick={(e) => scrollTo(e, n.id)} className="whitespace-nowrap text-xs xl:text-sm font-medium text-muted hover:text-text transition-colors">{n.label}</a>
             ))}
             <Link to="/google-ads/oficinas-mecanicas" className="whitespace-nowrap text-xs xl:text-sm font-bold text-gold hover:opacity-80 transition-colors">
-              Google Ads Oficinas
+              Oficinas
             </Link>
-            <Link to="/recuperar-perfil-suspenso-google" className="whitespace-nowrap text-xs xl:text-sm font-semibold text-red-500 hover:text-red-400 transition-colors">Perfil Suspenso?</Link>
-            <Link to="/auditoria-perfil-google" className="whitespace-nowrap text-xs xl:text-sm font-bold text-accent hover:opacity-80 transition-colors flex items-center gap-1.5">
+            <Link to="/recuperar-perfil-suspenso-google" className="whitespace-nowrap text-xs xl:text-sm font-semibold text-red-500 hover:text-red-400 transition-colors">Suspensão</Link>
+            <Link to="/auditoria-perfil-google" className="whitespace-nowrap text-xs xl:text-sm font-bold text-accent hover:opacity-80 transition-colors flex items-center gap-1">
               <span>Raio-X</span>
               <span className="text-[10px] uppercase tracking-wider bg-accent/15 px-1.5 py-0.5 rounded text-accent font-extrabold">Grátis</span>
             </Link>
             <Link to="/blog" className="whitespace-nowrap text-xs xl:text-sm font-medium text-muted hover:text-text transition-colors">Blog</Link>
-            <Link to="/about" className="whitespace-nowrap text-xs xl:text-sm font-medium text-muted hover:text-text transition-colors">Sobre</Link>
           </nav>
 
           <div className="hidden lg:flex items-center gap-2.5 flex-shrink-0">
