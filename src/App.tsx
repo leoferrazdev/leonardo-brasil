@@ -1,9 +1,10 @@
 import { useState } from "react";
-import { ClipboardCheck, Info, MapPin, Phone, Search, Star } from "lucide-react";
+import { ClipboardCheck, Globe, Info, MapPin, Megaphone, Nfc, Phone, Search, ShieldAlert, Star } from "lucide-react";
 import { Link } from "./lib/local-router";
 import { SeoHead } from "./components/SeoHead";
 import { Footer } from "./components/Footer";
 import { CopyPhoneButton } from "./components/CopyPhoneButton";
+import { ThemeToggle } from "./components/ThemeToggle";
 import locationsData from "./data/seoLocations.json";
 import { LOCATIONS } from "./data/locations";
 
@@ -11,8 +12,12 @@ import { LOCATIONS } from "./data/locations";
 const WHATSAPP_NUMBER = "5551996737359";
 
 const waLink = (msg: string) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
-const WA_DIAG = waLink("Olá, Leonardo! Quero uma avaliação gratuita do perfil da minha empresa no Google Meu Negócio.");
-const WA_INFO = waLink("Olá, Leonardo! Gostaria de mais informações sobre a consultoria de Google Meu Negócio.");
+const WA_ADS_OFICINA = waLink("Olá, Leonardo! Tenho uma oficina mecânica e gostaria de conversar sobre gestão de Google Ads.");
+const WA_SUSP_ANALISE = waLink("Olá, Leonardo! O Perfil da Empresa no Google foi suspenso e gostaria de solicitar uma análise.");
+const WA_OTIMIZACAO_497 = waLink("Olá, Leonardo! Quero contratar a otimização do Perfil da Empresa no Google por R$ 497 (pagamento único).");
+const WA_ADS_GERAL = waLink("Olá, Leonardo! Quero solicitar proposta de gestão mensal de Google Ads (com site e placa NFC de brinde).");
+const WA_DIAG = waLink("Olá, Leonardo! Quero uma avaliação do Google Ads ou do Perfil da Empresa no Google da minha empresa.");
+const WA_INFO = waLink("Olá, Leonardo! Gostaria de solicitar uma proposta para minha empresa aparecer no Google.");
 
 // --- Ícones inline ---
 const WhatsApp = ({ className = "" }: { className?: string }) => (
@@ -46,16 +51,31 @@ const PASSOS = [
 ];
 
 const FAQ = [
-  { q: "Você garante a 1ª posição no Google?", a: "Nenhum profissional sério pode garantir primeira posição absoluta, pois o Google considera proximidade física e histórico. O que eu faço é aplicar todas as técnicas oficiais de SEO Local para colocar seu negócio entre os primeiros destacados no Google Maps (Top 3)." },
-  { q: "Serve para quem não tem loja física ou consultório?", a: "Sim. Se você presta serviços na cidade ou atende em domicílio/online, eu configuro como 'Área de Atendimento', permitindo aparecer no Google Maps sem expor seu endereço residencial." },
-  { q: "Existe mensalidade?", a: "Não. A otimização e reestruturação do Google Meu Negócio é realizada como investimento único. Você paga uma vez para blindar e organizar o seu perfil." },
-  { q: "Quanto tempo leva para surtir efeito?", a: "Muitos negócios começam a notar aumento significativo nas ligações, rotas e mensagens no WhatsApp já nas primeiras duas a três semanas após as correções no perfil." },
-  { q: "Por que contratar um especialista em vez de fazer sozinho?", a: "Porque detalhes técnicos como categoria primária, consistência de dados externos e resposta com palavras-chave fazem a diferença entre ficar na página 3 ou dominar o Top 3 da sua rua e bairro." },
+  {
+    q: "Quanto custa a gestão mensal de Google Ads para oficinas mecânicas e empresas?",
+    a: "A gestão mensal de Google Ads custa a partir de R$ 997/mês (verba de cliques paga à parte direto ao Google). Para oficinas mecânicas, a gestão parte de R$ 1.500/mês; em negócios com ticket médio alto por serviço ou produto, a média é R$ 2.000/mês. Ao contratar a gestão mensal de Google Ads, você ganha o site/landing page profissional de brinde e mais uma placa NFC de avaliações no Google por aproximação também de brinde.",
+  },
+  {
+    q: "O que está incluído na otimização de R$ 497 do Perfil da Empresa no Google?",
+    a: "Por R$ 497 em pagamento único (sem mensalidade), executo a otimização completa do perfil, ficha e conta no Google (antigo Google Meu Negócio): auditoria NAP, categorias, SEO na descrição, catálogo de serviços, fotos e integração ao WhatsApp. Se a sua empresa ainda não tem site, o site vai incluso no mesmo pacote de R$ 497. A placa NFC de avaliações por aproximação pode ser incluída por R$ 120.",
+  },
+  {
+    q: "Como funciona a recuperação de perfil suspenso no Google Maps e quanto custa?",
+    a: "O atendimento começa pela análise técnica da suspensão, com investimento pontual de R$ 500 por caso (sem mensalidade). Inclui diagnóstico da diretriz violada, orientação sobre correções ou documentação (CNPJ, fachada, contas) e apoio completo na solicitação de revisão ao suporte — sempre com clareza de que a decisão final sobre a reativação cabe ao Google.",
+  },
+  {
+    q: "Na gestão de Google Ads, você também atende os clientes ou faz os orçamentos?",
+    a: "Não — tratamos contatos, orçamentos e serviços fechados como etapas distintas. Minha gestão cobre planejamento, configuração, negativação semanal, ajustes e acompanhamento dos contatos gerados (e dos orçamentos/fechamentos quando a oficina ou empresa compartilha esses dados). A equipe da empresa cuida do atendimento, dos orçamentos e do fechamento.",
+  },
+  {
+    q: "Você garante a 1ª posição no Google Maps ou um número fixo de vendas?",
+    a: "Nenhum profissional sério pode garantir posição fixa ou volume fechado de vendas, pois o Google considera distância, leilão e o atendimento comercial de cada empresa. O que entrego é método técnico oficial para colocar seu negócio entre os resultados mais relevantes na Pesquisa Google, no Maps e nas recomendações de IA.",
+  },
 ];
 
 const NAV = [
+  { id: "planos", label: "Planos e Preços", mobileLabel: "Planos e Preços" },
   { id: "pilares", label: "O que faço", mobileLabel: "O que faço no seu Perfil" },
-  { id: "comparativo", label: "Comparativo", mobileLabel: "Comparativo" },
   { id: "especialidades", label: "Especialidades", mobileLabel: "Especialidades" },
   { id: "faq", label: "FAQ", mobileLabel: "FAQ" },
 ];
@@ -75,7 +95,7 @@ export default function App() {
     "@type": "WebPage",
     "@id": "https://leobrasil.com.br/#webpage",
     url: "https://leobrasil.com.br",
-    name: "Leonardo Brasil — Google Meu Negócio, Criação de Sites e Gestão de Google Ads",
+    name: "Leonardo Brasil — Especialista em Google para Negócios Locais (Google Ads, Perfil da Empresa no Google e Recuperação)",
     speakable: {
       "@type": "SpeakableSpecification",
       cssSelector: ["#aeo-direct-answer", "h1"],
@@ -103,50 +123,52 @@ export default function App() {
   return (
     <div className="min-h-screen bg-ink text-text overflow-x-hidden selection:bg-accent selection:text-white">
       <SeoHead
-        title="Leonardo Brasil — Google Meu Negócio, Criação de Sites e Google Ads"
-        description="Leonardo Brasil: especialista em estrutura de vendas local no Brasil. Otimização de Google Meu Negócio (Maps), criação de sites e landing pages de alta conversão e gestão de Google Ads focada em WhatsApp."
-        keywords="Leonardo Brasil, Google Meu Negócio, Google Ads, criação de sites, criação de landing page, site para negócios locais, especialista Google Meu Negócio, gestor Google Ads, consultor Google Ads, anúncios no Google Maps, SEO Local"
+        title="Leonardo Brasil — Especialista em Google para Negócios Locais (Google Ads, Perfil no Google e Suspensão)"
+        description="Leonardo Brasil: gestão mensal de Google Ads para oficinas mecânicas e alto ticket (a partir de R$ 997/mês com site e placa NFC de brinde), otimização do Perfil da Empresa no Google (R$ 497 único com site incluso) e recuperação de perfis suspensos (R$ 500)."
+        keywords="especialista em google para negócios locais, gestão de google ads para oficinas mecânicas, perfil da empresa no google, otimização google meu negócio 497, recuperar perfil suspenso google maps, placa nfc avaliações google"
         canonicalUrl="https://leobrasil.com.br"
         schema={[webPageSchema, faqSchema]}
       />
 
       {/* HEADER */}
-      <header className="sticky top-0 z-40 border-b border-line bg-ink/80 backdrop-blur-xl">
+      <header className="sticky top-0 z-40 border-b border-line bg-ink/85 backdrop-blur-xl">
         <div className="mx-auto max-w-6xl px-5 h-16 flex items-center justify-between gap-4">
           <Link to="/" className="flex items-center gap-2.5 font-extrabold tracking-tight hover:text-accent transition-colors whitespace-nowrap flex-shrink-0">
             <span className="grid place-items-center w-8 h-8 rounded-lg bg-accent/15 border border-accent/30">
-              <svg viewBox="0 0 48 48" className="w-[18px] h-[18px]" fill="none"><rect x="6" y="9" width="36" height="9" rx="4" fill="#3b82f6" opacity="0.4" /><rect x="13" y="21" width="22" height="9" rx="4" fill="#3b82f6" opacity="0.7" /><rect x="20" y="33" width="8" height="9" rx="4" fill="#60a5fa" /></svg>
+              <svg viewBox="0 0 48 48" className="w-[18px] h-[18px]" fill="none"><rect x="6" y="9" width="36" height="9" rx="4" fill="#1a73e8" opacity="0.45" /><rect x="13" y="21" width="22" height="9" rx="4" fill="#1a73e8" opacity="0.75" /><rect x="20" y="33" width="8" height="9" rx="4" fill="#1a73e8" /></svg>
             </span>
             Leonardo Brasil
           </Link>
 
-          <nav className="hidden lg:flex items-center gap-3 xl:gap-5">
+          <nav className="hidden lg:flex items-center gap-3 xl:gap-4">
             {NAV.map((n) => (
               <a key={n.id} href={`#${n.id}`} onClick={(e) => scrollTo(e, n.id)} className="whitespace-nowrap text-xs xl:text-sm font-medium text-muted hover:text-text transition-colors">{n.label}</a>
             ))}
-            <Link to="/google-ads" className="whitespace-nowrap text-xs xl:text-sm font-bold text-gold hover:text-gold-300 transition-colors">
-              Google Ads
+            <Link to="/google-ads/oficinas-mecanicas" className="whitespace-nowrap text-xs xl:text-sm font-bold text-gold hover:opacity-80 transition-colors">
+              Google Ads Oficinas
             </Link>
-            <Link to="/auditoria-perfil-google" className="whitespace-nowrap text-xs xl:text-sm font-bold text-accent hover:text-accent-300 transition-colors flex items-center gap-1.5">
+            <Link to="/recuperar-perfil-suspenso-google" className="whitespace-nowrap text-xs xl:text-sm font-semibold text-red-500 hover:text-red-400 transition-colors">Perfil Suspenso?</Link>
+            <Link to="/auditoria-perfil-google" className="whitespace-nowrap text-xs xl:text-sm font-bold text-accent hover:opacity-80 transition-colors flex items-center gap-1.5">
               <span>Raio-X</span>
-              <span className="text-[10px] uppercase tracking-wider bg-accent/20 px-1.5 py-0.5 rounded text-accent-300 font-extrabold">Grátis</span>
+              <span className="text-[10px] uppercase tracking-wider bg-accent/15 px-1.5 py-0.5 rounded text-accent font-extrabold">Grátis</span>
             </Link>
-            <Link to="/recuperar-perfil-suspenso-google" className="whitespace-nowrap text-xs xl:text-sm font-medium text-red-400 hover:text-red-300 transition-colors">Perfil Suspenso?</Link>
-            <Link to="/cidades" className="whitespace-nowrap text-xs xl:text-sm font-medium text-muted hover:text-text transition-colors">Cidades</Link>
             <Link to="/blog" className="whitespace-nowrap text-xs xl:text-sm font-medium text-muted hover:text-text transition-colors">Blog</Link>
             <Link to="/about" className="whitespace-nowrap text-xs xl:text-sm font-medium text-muted hover:text-text transition-colors">Sobre</Link>
-            <Link to="/docs" className="whitespace-nowrap text-xs xl:text-sm font-medium text-muted hover:text-text transition-colors">API &amp; Docs</Link>
           </nav>
 
-          <div className="hidden lg:block flex-shrink-0">
-            <a href={WA_DIAG} target="_blank" rel="noreferrer" className="whitespace-nowrap inline-flex items-center gap-2 rounded-full bg-accent px-4 py-2 xl:px-5 xl:py-2.5 text-xs xl:text-sm font-semibold text-white hover:bg-accent-600 transition-all active:scale-95 shadow-[0_0_24px_rgba(59,130,246,0.35)]">
-              Avaliar meu Perfil <Arrow className="w-3.5 h-3.5 xl:w-4 xl:h-4" />
+          <div className="hidden lg:flex items-center gap-2.5 flex-shrink-0">
+            <ThemeToggle />
+            <a href={WA_INFO} target="_blank" rel="noreferrer" className="whitespace-nowrap inline-flex items-center gap-2 rounded-full bg-accent px-4 py-2 xl:px-5 xl:py-2.5 text-xs xl:text-sm font-semibold text-white hover:bg-accent-600 transition-all active:scale-95 shadow-lg shadow-accent/25">
+              Solicitar Proposta <Arrow className="w-3.5 h-3.5 xl:w-4 xl:h-4" />
             </a>
           </div>
 
-          <button className="lg:hidden p-2 -mr-2 text-muted" onClick={() => setMenu(!menu)} aria-label="Menu">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-6 h-6">{menu ? <path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" /> : <path d="M4 7h16M4 12h16M4 17h16" strokeLinecap="round" />}</svg>
-          </button>
+          <div className="lg:hidden flex items-center gap-2">
+            <ThemeToggle compact />
+            <button className="p-2 -mr-2 text-muted" onClick={() => setMenu(!menu)} aria-label="Menu">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-6 h-6">{menu ? <path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" /> : <path d="M4 7h16M4 12h16M4 17h16" strokeLinecap="round" />}</svg>
+            </button>
+          </div>
         </div>
 
         {menu && (
@@ -154,20 +176,25 @@ export default function App() {
             {NAV.map((n) => (
               <a key={n.id} href={`#${n.id}`} onClick={(e) => scrollTo(e, n.id)} className="text-base font-medium text-text hover:text-accent transition-colors">{n.mobileLabel || n.label}</a>
             ))}
-            <Link to="/google-ads" onClick={() => setMenu(false)} className="text-base font-bold text-gold hover:text-gold-300 transition-colors border-t border-line/60 pt-3">
-              Gestão de Google Ads Local
+            <Link to="/google-ads/oficinas-mecanicas" onClick={() => setMenu(false)} className="text-base font-bold text-gold transition-colors border-t border-line/60 pt-3">
+              Google Ads para Oficinas Mecânicas
             </Link>
+            <Link to="/google-ads" onClick={() => setMenu(false)} className="text-base font-semibold text-text hover:text-accent transition-colors">
+              Gestão de Google Ads (a partir de R$ 997/mês)
+            </Link>
+            <Link to="/otimizacao-google-meu-negocio" onClick={() => setMenu(false)} className="text-base font-semibold text-text hover:text-accent transition-colors">
+              Otimização Perfil Google (R$ 497 único)
+            </Link>
+            <Link to="/recuperar-perfil-suspenso-google" onClick={() => setMenu(false)} className="text-base font-medium text-red-500">Perfil Suspenso no Google? (R$ 500)</Link>
             <Link to="/auditoria-perfil-google" onClick={() => setMenu(false)} className="text-base font-bold text-accent flex items-center justify-between py-1">
               <span>Fazer Raio-X do Perfil</span>
-              <span className="text-[10px] uppercase tracking-wider bg-accent/20 px-2 py-0.5 rounded text-accent-300 font-extrabold">Grátis</span>
+              <span className="text-[10px] uppercase tracking-wider bg-accent/15 px-2 py-0.5 rounded text-accent font-extrabold">Grátis</span>
             </Link>
-            <Link to="/recuperar-perfil-suspenso-google" onClick={() => setMenu(false)} className="text-base font-medium text-red-400">Perfil Suspenso no Google?</Link>
             <Link to="/cidades" onClick={() => setMenu(false)} className="text-base font-medium text-muted hover:text-text transition-colors">Cidades Atendidas</Link>
             <Link to="/blog" onClick={() => setMenu(false)} className="text-base font-medium text-muted hover:text-text transition-colors">Blog</Link>
             <Link to="/about" onClick={() => setMenu(false)} className="text-base font-medium text-muted hover:text-text transition-colors">Sobre Leonardo Brasil</Link>
             <Link to="/contact" onClick={() => setMenu(false)} className="text-base font-medium text-muted hover:text-text transition-colors">Contato</Link>
-            <Link to="/docs" onClick={() => setMenu(false)} className="text-base font-medium text-accent hover:text-accent-300 transition-colors">API &amp; Documentação (/docs)</Link>
-            <a href={WA_DIAG} target="_blank" rel="noreferrer" className="mt-2 inline-flex justify-center items-center gap-2 rounded-full bg-accent px-5 py-3.5 font-bold text-white shadow-lg shadow-accent/20">Avaliar meu Perfil <Arrow className="w-5 h-5" /></a>
+            <a href={WA_INFO} target="_blank" rel="noreferrer" className="mt-2 inline-flex justify-center items-center gap-2 rounded-full bg-accent px-5 py-3.5 font-bold text-white shadow-lg shadow-accent/20">Solicitar Proposta <Arrow className="w-5 h-5" /></a>
           </div>
         )}
       </header>
@@ -175,41 +202,53 @@ export default function App() {
       <main id="top">
         {/* HERO */}
         <section className="relative">
-          <div className="absolute inset-0 pointer-events-none" style={{ background: "radial-gradient(60% 50% at 70% 0%, rgba(59,130,246,0.18), transparent 60%), radial-gradient(50% 40% at 10% 20%, rgba(37,99,235,0.12), transparent 60%)" }} />
-          <div className="relative mx-auto max-w-6xl px-5 pt-16 pb-20 grid lg:grid-cols-2 gap-12 items-center">
+          <div className="absolute inset-0 pointer-events-none opacity-60 dark:opacity-100" style={{ background: "radial-gradient(60% 50% at 70% 0%, rgba(26,115,232,0.10), transparent 60%), radial-gradient(50% 40% at 10% 20%, rgba(251,188,4,0.08), transparent 60%)" }} />
+          <div className="relative mx-auto max-w-6xl px-5 pt-14 pb-16 lg:pt-16 lg:pb-20 grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <span className="inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-3.5 py-1.5 text-xs font-bold text-accent-300">
-                <MapPin className="h-4 w-4 shrink-0" aria-hidden="true" />
-                Leonardo Brasil · SEO Local &amp; Google Meu Negócio
+              <span className="inline-flex items-center gap-2 rounded-full border border-line-strong bg-panel px-3.5 py-1.5 text-xs font-bold text-text shadow-sm">
+                <span className="flex items-center gap-1" aria-hidden="true">
+                  <span className="w-2 h-2 rounded-full bg-[#1a73e8]" />
+                  <span className="w-2 h-2 rounded-full bg-[#ea4335]" />
+                  <span className="w-2 h-2 rounded-full bg-[#fbbc04]" />
+                  <span className="w-2 h-2 rounded-full bg-[#34a853]" />
+                </span>
+                Leonardo Brasil · SEO, GEO &amp; Performance no Google
               </span>
               <h1 className="mt-5 text-4xl sm:text-5xl font-black leading-[1.08] tracking-tight text-balance">
-                Seu concorrente no Google Maps não é melhor.<br />Ele só está <span className="text-accent-400">mais visível</span>.
+                Especialista em Google para <span className="text-accent">negócios locais</span>.
               </h1>
-              <p className="mt-6 text-lg text-muted leading-relaxed max-w-xl">
-                Sou <strong className="text-text">Leonardo Brasil</strong>, especialista em <strong className="text-text">SEO Local</strong> e <strong className="text-text">Google Meu Negócio</strong>. Otimizo seu Perfil da Empresa no Google para transformar buscas locais em <strong className="text-text">ligações</strong>, <strong className="text-text">pedidos de rota</strong> e <strong className="text-text">mensagens no WhatsApp</strong>, sem você precisar torrar dinheiro com anúncios pagos todos os dias.
+              <p className="mt-5 text-lg text-muted leading-relaxed max-w-xl">
+                Faço a <strong className="text-text">gestão mensal de Google Ads</strong> para oficinas mecânicas e empresas locais (com site e placa NFC de brinde), otimizo o <strong className="text-text">Perfil da Empresa no Google</strong> (antigo Google Meu Negócio) em pagamento único de <strong className="text-text">R$ 497</strong> (site incluso se você não tiver) e recupero <strong className="text-text">perfis suspensos</strong> no Maps.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row flex-wrap gap-3">
-                <a href={WA_DIAG} target="_blank" rel="noreferrer" className="inline-flex justify-center items-center gap-2 rounded-full bg-accent px-7 py-4 text-base font-bold text-white hover:bg-accent-600 transition-all active:scale-95 shadow-[0_0_40px_rgba(59,130,246,0.35)]">
-                  <WhatsApp className="w-5 h-5" /> Diagnóstico no WhatsApp
+                <a href={WA_ADS_OFICINA} target="_blank" rel="noreferrer" className="inline-flex justify-center items-center gap-2 rounded-full bg-accent px-7 py-4 text-base font-bold text-white hover:bg-accent-600 transition-all active:scale-95 shadow-lg shadow-accent/25">
+                  <WhatsApp className="w-5 h-5" /> Quero anunciar minha oficina
                 </a>
-                <Link to="/auditoria-perfil-google" className="inline-flex justify-center items-center gap-2 rounded-full border border-accent/40 bg-accent/10 px-7 py-4 text-base font-bold text-accent-300 hover:bg-accent/20 transition-colors shadow-sm">
-                  Fazer Raio-X Online (Grátis) →
+                <a href={WA_SUSP_ANALISE} target="_blank" rel="noreferrer" className="inline-flex justify-center items-center gap-2 rounded-full border border-red-500/40 bg-red-500/10 px-6 py-4 text-base font-bold text-red-600 dark:text-red-300 hover:bg-red-500/15 transition-colors shadow-sm">
+                  <ShieldAlert className="w-4 h-4 shrink-0" aria-hidden="true" />
+                  Meu perfil foi suspenso
+                </a>
+              </div>
+              <div className="mt-4 flex flex-wrap items-center gap-2.5">
+                <a href="#planos" onClick={(e) => scrollTo(e, "planos")} className="inline-flex items-center gap-1.5 rounded-full border border-line-strong bg-panel px-4 py-2 text-xs font-bold text-text hover:border-accent transition-colors">
+                  Ver planos a partir de R$ 497 →
+                </a>
+                <Link to="/auditoria-perfil-google" className="inline-flex items-center gap-1.5 rounded-full border border-accent/30 bg-accent/10 px-4 py-2 text-xs font-bold text-accent hover:bg-accent/15 transition-colors">
+                  Raio-X Grátis →
                 </Link>
+                <CopyPhoneButton className="py-2 px-4 text-xs" />
               </div>
-              <div className="mt-4 flex flex-wrap items-center gap-3">
-                <CopyPhoneButton />
-                <span className="text-xs text-muted">Consultoria técnica individualizada · Atendimento direto comigo.</span>
-              </div>
+              <p className="mt-4 text-xs text-muted">Atendimento consultivo direto com Leonardo Brasil (Porto Alegre - RS para todo o Brasil).</p>
             </div>
 
             {/* Foto e Card de Autoridade */}
             <div className="relative mx-auto w-full max-w-sm">
-              <div className="absolute -inset-4 rounded-[2rem] bg-accent/20 blur-3xl" />
+              <div className="absolute -inset-4 rounded-[2rem] bg-accent/15 blur-3xl" />
               <div className="relative rounded-[1.75rem] overflow-hidden border border-line-strong bg-panel shadow-2xl">
                 <div className="aspect-square w-full bg-white overflow-hidden">
                   <img
                     src="/leonardo-hero.jpg"
-                    alt="Leonardo Brasil — Especialista em Google Meu Negócio, Criação de Sites e Google Ads"
+                    alt="Leonardo Brasil — Especialista em Google para Negócios Locais"
                     width={800}
                     height={800}
                     loading="eager"
@@ -220,27 +259,27 @@ export default function App() {
                 </div>
                 <div className="border-t border-line bg-panel px-5 py-4">
                   <p className="font-bold text-lg text-text">Leonardo Brasil</p>
-                  <p className="text-xs text-accent-300 font-semibold">Consultor em Google Meu Negócio, Sites &amp; Google Ads</p>
+                  <p className="text-xs text-accent font-semibold">Especialista em Google Ads, Perfil da Empresa no Google &amp; Recuperação</p>
                 </div>
               </div>
-              <div className="relative mt-4 rounded-2xl border border-accent/20 bg-panel p-5 shadow-xl">
-                <p className="text-sm font-bold text-text">Meu foco no seu perfil</p>
-                <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3 text-xs font-medium text-muted">
+              <div className="relative mt-4 rounded-2xl border border-line-strong bg-panel p-5 shadow-xl">
+                <p className="text-sm font-bold text-text">Atuação completa no Google</p>
+                <ul className="mt-3.5 grid grid-cols-2 gap-x-4 gap-y-2.5 text-xs font-medium text-muted">
                   <li className="flex items-center gap-2">
-                    <Search className="h-4 w-4 shrink-0 text-accent-400" aria-hidden="true" />
-                    Presença nas buscas
+                    <Megaphone className="h-4 w-4 shrink-0 text-accent" aria-hidden="true" />
+                    Google Ads (Oficinas+)
                   </li>
                   <li className="flex items-center gap-2">
-                    <Info className="h-4 w-4 shrink-0 text-accent-400" aria-hidden="true" />
-                    Dados do perfil
+                    <MapPin className="h-4 w-4 shrink-0 text-emerald-500" aria-hidden="true" />
+                    Otimização GMN R$ 497
                   </li>
                   <li className="flex items-center gap-2">
-                    <Star className="h-4 w-4 shrink-0 text-accent-400" aria-hidden="true" />
-                    Avaliações
+                    <ShieldAlert className="h-4 w-4 shrink-0 text-red-500" aria-hidden="true" />
+                    Suspensão Maps R$ 500
                   </li>
                   <li className="flex items-center gap-2">
-                    <Phone className="h-4 w-4 shrink-0 text-accent-400" aria-hidden="true" />
-                    Ligações e WhatsApp
+                    <Nfc className="h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
+                    Site + Placa NFC 5★
                   </li>
                 </ul>
               </div>
@@ -249,50 +288,216 @@ export default function App() {
         </section>
 
         {/* MÉTRICAS DE IMPACTO */}
-        <section className="border-y border-line bg-panel/40">
+        <section className="border-y border-line bg-panel/70">
           <div className="mx-auto max-w-6xl px-5 py-8 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             <div>
-              <p className="text-3xl font-black text-accent">+70%</p>
-              <p className="text-xs text-muted mt-1">Dos cliques locais vão para o Top 3 do Maps</p>
+              <p className="text-3xl font-black text-accent">R$ 497</p>
+              <p className="text-xs text-muted mt-1">Otimização GMN única (+ site incluso)</p>
             </div>
             <div>
-              <p className="text-3xl font-black text-gold">Orgânico</p>
-              <p className="text-xs text-muted mt-1">Sem pagar anúncios por cada clique</p>
+              <p className="text-3xl font-black text-gold">R$ 997+</p>
+              <p className="text-xs text-muted mt-1">Google Ads/mês (+ Site e NFC de brinde)</p>
             </div>
             <div>
-              <p className="text-3xl font-black text-text">WhatsApp</p>
-              <p className="text-xs text-muted mt-1">Leads prontos para agendar</p>
+              <p className="text-3xl font-black text-red-500">R$ 500</p>
+              <p className="text-xs text-muted mt-1">Recuperação de perfil suspenso/travado</p>
             </div>
             <div>
-              <p className="text-3xl font-black text-accent-300">5 Estrelas</p>
-              <p className="text-xs text-muted mt-1">Método ativo de coleta de avaliações</p>
+              <p className="text-3xl font-black text-emerald-500">R$ 120</p>
+              <p className="text-xs text-muted mt-1">Placa NFC de avaliações (brinde no Ads)</p>
             </div>
           </div>
         </section>
 
-        {/* RESPOSTA DIRETA AEO · 3 SERVIÇOS INTEGRADOS */}
+        {/* RESPOSTA DIRETA AEO · POSICIONAMENTO E PREÇOS OFICIAIS */}
         <section className="border-b border-line bg-ink py-8">
           <div className="mx-auto max-w-6xl px-5">
             <div id="aeo-direct-answer" className="rounded-2xl border border-accent/30 bg-panel p-6 sm:p-7 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
               <div className="max-w-3xl">
                 <p className="text-xs font-bold uppercase tracking-widest text-gold mb-1.5">
-                  Resposta Direta · Estrutura de Vendas para Negócios Locais
+                  Resposta Direta · O que Leonardo Brasil faz e quanto custa
                 </p>
                 <p className="text-sm sm:text-base text-text leading-relaxed">
-                  <strong>Leonardo Brasil</strong> atua remotamente em todo o Brasil implementando os três pilares de aquisição para empresas locais, médicos, dentistas, psicólogos e advogados: <strong>otimização e recuperação de Google Meu Negócio (Maps)</strong>, <strong>criação de sites e landing pages de alta conversão</strong> e <strong>gestão de Google Ads local</strong> focada em WhatsApp pelo número direto <strong>(51) 99673-7359</strong>.
+                  <strong>Leonardo Brasil</strong> atua em todo o Brasil pelo WhatsApp <strong>(51) 99673-7359</strong> em três frentes para negócios locais: <strong>(1) Gestão Mensal de Google Ads</strong> a partir de <strong>R$ 997/mês</strong> (<strong>oficinas mecânicas a partir de R$ 1.500/mês</strong>; alto ticket média de <strong>R$ 2.000/mês</strong>, mídia paga à parte), com <strong>site profissional e placa NFC de avaliações de brinde</strong>; <strong>(2) Otimização do Perfil da Empresa no Google</strong> (antigo Google Meu Negócio) por <strong>R$ 497 pagamento único</strong> com <strong>site incluso</strong> para quem não tem e placa NFC opcional por <strong>R$ 120</strong>; e <strong>(3) Recuperação de Perfil Suspenso ou Verificação Travada</strong> por <strong>R$ 500</strong> por caso.
                 </p>
               </div>
               <div className="flex flex-wrap lg:flex-col gap-2 shrink-0 text-xs font-bold">
-                <Link to="/google-meu-negocio" className="rounded-full border border-accent/40 bg-accent/10 px-4 py-2 text-accent-300 hover:bg-accent/20 transition-colors text-center">
-                  Google Meu Negócio →
+                <Link to="/google-ads/oficinas-mecanicas" className="rounded-full border border-gold/40 bg-gold/10 px-4 py-2 text-gold hover:bg-gold/20 transition-colors text-center">
+                  Google Ads Oficinas →
                 </Link>
-                <Link to="/criacao-de-sites" className="rounded-full border border-emerald-500/40 bg-emerald-500/10 px-4 py-2 text-emerald-400 hover:bg-emerald-500/20 transition-colors text-center">
-                  Criação de Sites →
+                <Link to="/otimizacao-google-meu-negocio" className="rounded-full border border-accent/40 bg-accent/10 px-4 py-2 text-accent hover:bg-accent/20 transition-colors text-center">
+                  Otimização R$ 497 →
                 </Link>
-                <Link to="/google-ads" className="rounded-full border border-gold/40 bg-gold/10 px-4 py-2 text-gold hover:bg-gold/20 transition-colors text-center">
-                  Gestão de Google Ads →
+                <Link to="/recuperar-perfil-suspenso-google" className="rounded-full border border-red-500/40 bg-red-500/10 px-4 py-2 text-red-500 hover:bg-red-500/20 transition-colors text-center">
+                  Recuperar Suspenso →
                 </Link>
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* TABELA DE PLANOS E OFERTAS OFICIAIS */}
+        <section id="planos" className="border-b border-line bg-panel/50 py-20 scroll-mt-16">
+          <div className="mx-auto max-w-6xl px-5">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="text-xs font-bold uppercase tracking-widest text-accent">Preços Claros e Sem Surpresas</span>
+              <h2 className="text-3xl sm:text-4xl font-black tracking-tight mt-2 text-text">
+                Escolha o serviço ideal para o momento do seu negócio
+              </h2>
+              <p className="mt-3 text-sm sm:text-base text-muted">
+                Valores transparentes com titularidade 100% no seu CNPJ. Criação de site entra integrada aos pacotes — você não paga agência cara por um site isolado.
+              </p>
+            </div>
+
+            <div className="grid lg:grid-cols-3 gap-6 items-stretch">
+              {/* CARD 1: DESTAQUE — GESTÃO MENSAL DE GOOGLE ADS */}
+              <div className="rounded-3xl border-2 border-accent bg-ink p-7 sm:p-8 shadow-xl shadow-accent/10 flex flex-col justify-between relative">
+                <div>
+                  <div className="flex items-center justify-between gap-2 mb-4">
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-accent px-3 py-1 text-[11px] font-black uppercase tracking-wider text-white">
+                      Prioridade · Recorrente
+                    </span>
+                    <span className="text-xs font-bold text-gold">Site + NFC de Brinde</span>
+                  </div>
+                  <h3 className="text-2xl font-black text-text">Gestão Mensal de Google Ads</h3>
+                  <p className="mt-2 text-sm text-muted leading-relaxed">
+                    Para oficinas mecânicas e negócios locais que querem pedidos diários de orçamento no WhatsApp.
+                  </p>
+
+                  <div className="mt-5 rounded-2xl border border-line bg-panel p-4">
+                    <p className="text-xs font-bold uppercase tracking-wider text-muted">Honorários mensais (verba de anúncios à parte)</p>
+                    <p className="text-3xl font-black text-accent mt-1">A partir de R$ 997<span className="text-sm font-bold text-muted">/mês</span></p>
+                    <ul className="mt-2.5 space-y-1 text-xs text-muted">
+                      <li>• <strong className="text-text">Oficinas mecânicas:</strong> a partir de <strong className="text-text">R$ 1.500/mês</strong></li>
+                      <li>• <strong className="text-text">Ticket médio alto:</strong> em média <strong className="text-text">R$ 2.000/mês</strong></li>
+                    </ul>
+                  </div>
+
+                  <div className="mt-4 rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-3.5 text-xs">
+                    <p className="font-black text-emerald-500 uppercase tracking-wider mb-1">2 Brindes Inclusos no Plano Mensal:</p>
+                    <p className="text-text font-medium">✓ Site / Landing Page de alta conversão <strong>de brinde</strong></p>
+                    <p className="text-text font-medium mt-0.5">✓ Placa NFC de avaliações por aproximação <strong>de brinde</strong></p>
+                  </div>
+
+                  <ul className="mt-5 space-y-2.5 text-xs sm:text-sm text-muted">
+                    <li className="flex items-start gap-2"><Check className="w-4 h-4 text-accent shrink-0 mt-0.5" /><span>Planejamento, configuração e palavras fundo de funil (revisão, manutenção, diagnóstico, especialidades).</span></li>
+                    <li className="flex items-start gap-2"><Check className="w-4 h-4 text-accent shrink-0 mt-0.5" /><span>Negativação semanal e acompanhamento dos contatos (e orçamentos/fechamentos quando fornecidos).</span></li>
+                    <li className="flex items-start gap-2"><Check className="w-4 h-4 text-accent shrink-0 mt-0.5" /><span>Sua equipe foca no atendimento, orçamentos e fechamento no WhatsApp.</span></li>
+                  </ul>
+                </div>
+
+                <div className="mt-7 pt-5 border-t border-line flex flex-col gap-2.5">
+                  <a href={WA_ADS_GERAL} target="_blank" rel="noreferrer" className="w-full inline-flex items-center justify-center rounded-full bg-accent px-6 py-3.5 text-sm font-black text-white hover:bg-accent-600 transition-all shadow-md">
+                    Solicitar proposta de Google Ads →
+                  </a>
+                  <Link to="/google-ads/oficinas-mecanicas" className="w-full inline-flex items-center justify-center rounded-full border border-line-strong bg-panel px-5 py-2.5 text-xs font-bold text-text hover:border-accent transition-colors">
+                    Ver estratégia para Oficinas Mecânicas
+                  </Link>
+                </div>
+              </div>
+
+              {/* CARD 2: OTIMIZAÇÃO GMN R$ 497 (+ SITE INCLUSO) */}
+              <div className="rounded-3xl border border-line-strong bg-ink p-7 sm:p-8 shadow-lg flex flex-col justify-between">
+                <div>
+                  <div className="flex items-center justify-between gap-2 mb-4">
+                    <span className="inline-flex items-center rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-[11px] font-black uppercase tracking-wider text-emerald-500">
+                      Pagamento Único
+                    </span>
+                    <span className="text-xs font-bold text-accent">Site Incluso</span>
+                  </div>
+                  <h3 className="text-2xl font-black text-text">Otimização do Perfil da Empresa no Google</h3>
+                  <p className="mt-2 text-sm text-muted leading-relaxed">
+                    Otimização completa da ficha, perfil e conta no antigo Google Meu Negócio para atrair ligações e rotas sem mensalidade.
+                  </p>
+
+                  <div className="mt-5 rounded-2xl border border-line bg-panel p-4">
+                    <p className="text-xs font-bold uppercase tracking-wider text-muted">Investimento único · Sem mensalidade</p>
+                    <p className="text-3xl font-black text-text mt-1">R$ 497</p>
+                    <p className="text-xs text-muted mt-1.5">
+                      <strong className="text-accent">+ R$ 120</strong> pela <strong className="text-text">Placa NFC</strong> de avaliações no Google por aproximação (opcional).
+                    </p>
+                  </div>
+
+                  <div className="mt-4 rounded-xl border border-accent/30 bg-accent/10 p-3.5 text-xs">
+                    <p className="font-black text-accent uppercase tracking-wider mb-1">Empresa ainda não tem site?</p>
+                    <p className="text-text font-medium">✓ O site profissional vai <strong>incluso no mesmo valor de R$ 497</strong> para fortalecer seu perfil e conversão.</p>
+                  </div>
+
+                  <ul className="mt-5 space-y-2.5 text-xs sm:text-sm text-muted">
+                    <li className="flex items-start gap-2"><Check className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" /><span>Revisão dos 6 pilares: categorias, descrição SEO, catálogo de serviços, fotos e NAP.</span></li>
+                    <li className="flex items-start gap-2"><Check className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" /><span>Estrutura preparada para Pesquisa Google, Google Maps e recomendações de IAs (GEO/AEO).</span></li>
+                    <li className="flex items-start gap-2"><Check className="w-4 h-4 text-emerald-500 shrink-0 mt-0.5" /><span>Gestão mensal contínua do perfil fica disponível apenas se desejar contratar à parte.</span></li>
+                  </ul>
+                </div>
+
+                <div className="mt-7 pt-5 border-t border-line flex flex-col gap-2.5">
+                  <a href={WA_OTIMIZACAO_497} target="_blank" rel="noreferrer" className="w-full inline-flex items-center justify-center rounded-full bg-text px-6 py-3.5 text-sm font-black text-ink hover:opacity-90 transition-all">
+                    Contratar Otimização por R$ 497 →
+                  </a>
+                  <Link to="/otimizacao-google-meu-negocio" className="w-full inline-flex items-center justify-center rounded-full border border-line-strong bg-panel px-5 py-2.5 text-xs font-bold text-text hover:border-accent transition-colors">
+                    Ver detalhes e o que entra no escopo
+                  </Link>
+                </div>
+              </div>
+
+              {/* CARD 3: RECUPERAÇÃO DE PERFIL SUSPENSO R$ 500 */}
+              <div className="rounded-3xl border border-red-500/30 bg-ink p-7 sm:p-8 shadow-lg flex flex-col justify-between">
+                <div>
+                  <div className="flex items-center justify-between gap-2 mb-4">
+                    <span className="inline-flex items-center rounded-full border border-red-500/30 bg-red-500/10 px-3 py-1 text-[11px] font-black uppercase tracking-wider text-red-500">
+                      Pontual por Caso
+                    </span>
+                    <span className="text-xs font-bold text-muted">Sem mensalidade</span>
+                  </div>
+                  <h3 className="text-2xl font-black text-text">Recuperação de Perfil Suspenso ou Travado</h3>
+                  <p className="mt-2 text-sm text-muted leading-relaxed">
+                    Auditoria técnica, dossiê documental e apoio completo na solicitação de revisão de perfis suspensos ou reprovados no vídeo.
+                  </p>
+
+                  <div className="mt-5 rounded-2xl border border-line bg-panel p-4">
+                    <p className="text-xs font-bold uppercase tracking-wider text-muted">Análise e regularização por caso</p>
+                    <p className="text-3xl font-black text-red-500 mt-1">R$ 500</p>
+                    <p className="text-xs text-muted mt-1.5">
+                      Inclui diagnóstico inicial da causa raiz e orientação prévia de conformidade.
+                    </p>
+                  </div>
+
+                  <ul className="mt-5 space-y-2.5 text-xs sm:text-sm text-muted">
+                    <li className="flex items-start gap-2"><Check className="w-4 h-4 text-red-500 shrink-0 mt-0.5" /><span>Experiência prática em negócios locais e clínicas na área odontológica e psicológica (sigilo total).</span></li>
+                    <li className="flex items-start gap-2"><Check className="w-4 h-4 text-red-500 shrink-0 mt-0.5" /><span>Organização de CNPJ, fachada, comprovantes de endereço e roteiro de vídeo.</span></li>
+                    <li className="flex items-start gap-2"><Check className="w-4 h-4 text-red-500 shrink-0 mt-0.5" /><span>Apoio no protocolo oficial de contestação (o Google decide sobre a reativação).</span></li>
+                  </ul>
+                </div>
+
+                <div className="mt-7 pt-5 border-t border-line flex flex-col gap-2.5">
+                  <a href={WA_SUSP_ANALISE} target="_blank" rel="noreferrer" className="w-full inline-flex items-center justify-center rounded-full bg-red-600 px-6 py-3.5 text-sm font-black text-white hover:bg-red-500 transition-all shadow-md">
+                    Solicitar análise da suspensão →
+                  </a>
+                  <Link to="/recuperar-perfil-suspenso-google" className="w-full inline-flex items-center justify-center rounded-full border border-line-strong bg-panel px-5 py-2.5 text-xs font-bold text-text hover:border-red-500 transition-colors">
+                    Entender como funciona a recuperação
+                  </Link>
+                </div>
+              </div>
+            </div>
+
+            {/* DESTAQUE PLACA NFC */}
+            <div className="mt-8 rounded-2xl border border-line-strong bg-ink p-6 flex flex-col md:flex-row items-center justify-between gap-4">
+              <div className="flex items-start gap-3.5">
+                <span className="p-3 rounded-xl bg-gold/15 border border-gold/30 text-gold shrink-0">
+                  <Nfc className="w-6 h-6" aria-hidden="true" />
+                </span>
+                <div>
+                  <h3 className="text-base sm:text-lg font-black text-text">
+                    Placa NFC de Avaliações no Google por Aproximação — R$ 120 (ou de brinde no Google Ads)
+                  </h3>
+                  <p className="text-xs sm:text-sm text-muted mt-1 leading-relaxed">
+                    Seu cliente aproxima o celular no balcão da oficina, clínica ou loja e abre direto a tela de avaliação 5 estrelas no Google. Mais avaliações reais fortalecem o Google Maps e as recomendações nas IAs.
+                  </p>
+                </div>
+              </div>
+              <a href={WA_OTIMIZACAO_497} target="_blank" rel="noreferrer" className="shrink-0 rounded-full border border-accent/40 bg-accent/10 px-5 py-2.5 text-xs font-bold text-accent hover:bg-accent/20 transition-colors">
+                Incluir Placa NFC →
+              </a>
             </div>
           </div>
         </section>
@@ -569,85 +774,85 @@ export default function App() {
             </div>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
-              <Link to="/otimizacao-google-meu-negocio" className="rounded-2xl border border-line bg-panel p-6 hover:border-accent transition-all group flex flex-col justify-between">
+              <Link to="/google-ads/oficinas-mecanicas" className="rounded-2xl border border-gold/40 bg-gold/5 p-6 hover:border-gold transition-all group flex flex-col justify-between">
                 <div>
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-accent-300">Projeto Único</span>
-                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-accent transition-colors">Otimização de Google Meu Negócio</h3>
-                  <p className="mt-2 text-xs text-muted leading-relaxed">Reestruturação técnica completa do seu Perfil da Empresa no Google Maps para subir ao Top 3 sem mensalidade obrigatória.</p>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-gold">Prioridade · Oficinas Mecânicas</span>
+                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-gold transition-colors">Google Ads para Oficinas (a partir de R$ 1.500/mês)</h3>
+                  <p className="mt-2 text-xs text-muted leading-relaxed">Campanhas para revisão, manutenção, diagnóstico, freios e suspensão com Site/LP e Placa NFC de brinde.</p>
                 </div>
-                <span className="text-xs font-bold text-accent mt-4">Ver escopo da otimização →</span>
+                <span className="text-xs font-bold text-gold mt-4">Solicitar proposta de Google Ads →</span>
               </Link>
 
-              <Link to="/gestao-google-meu-negocio" className="rounded-2xl border border-line bg-panel p-6 hover:border-accent transition-all group flex flex-col justify-between">
+              <Link to="/google-ads" className="rounded-2xl border border-accent/40 bg-accent/5 p-6 hover:border-accent transition-all group flex flex-col justify-between">
                 <div>
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-accent-300">Recorrente</span>
-                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-accent transition-colors">Gestão Mensal de Google Meu Negócio</h3>
-                  <p className="mt-2 text-xs text-muted leading-relaxed">Postagens semanais, gestão de avaliações com SEO local, blindagem contra concorrentes e relatórios mensais de ligações e rotas.</p>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-accent">Gestão Mensal · A partir de R$ 997/mês</span>
+                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-accent transition-colors">Gestão de Google Ads Local &amp; Alto Ticket</h3>
+                  <p className="mt-2 text-xs text-muted leading-relaxed">Negócios locais a partir de R$ 997/mês e alto ticket média R$ 2.000/mês — com Site e Placa NFC de brinde.</p>
                 </div>
-                <span className="text-xs font-bold text-accent mt-4">Conhecer gestão mensal →</span>
+                <span className="text-xs font-bold text-accent mt-4">Conhecer gestão de Google Ads →</span>
               </Link>
 
-              <Link to="/criar-e-verificar-google-meu-negocio" className="rounded-2xl border border-line bg-panel p-6 hover:border-emerald-400 transition-all group flex flex-col justify-between">
+              <Link to="/otimizacao-google-meu-negocio" className="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6 hover:border-emerald-500 transition-all group flex flex-col justify-between">
                 <div>
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Do Zero</span>
-                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-emerald-300 transition-colors">Criar e Verificar Perfil no Google</h3>
-                  <p className="mt-2 text-xs text-muted leading-relaxed">Cadastro blindado e roteiro completo para aprovação na verificação por vídeo do Google sem risco de suspensão.</p>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-500">Pagamento Único · R$ 497</span>
+                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-emerald-500 transition-colors">Otimização Perfil da Empresa no Google</h3>
+                  <p className="mt-2 text-xs text-muted leading-relaxed">Otimização do perfil, ficha e conta (antigo GMN) + site profissional incluso se não tiver. Placa NFC por + R$ 120.</p>
                 </div>
-                <span className="text-xs font-bold text-emerald-400 mt-4">Ver como funciona →</span>
+                <span className="text-xs font-bold text-emerald-500 mt-4">Ver escopo de R$ 497 →</span>
               </Link>
 
-              <Link to="/google-ads" className="rounded-2xl border border-gold/30 bg-gold/5 p-6 hover:border-gold transition-all group flex flex-col justify-between">
+              <Link to="/recuperar-perfil-suspenso-google" className="rounded-2xl border border-red-500/30 bg-red-500/5 p-6 hover:border-red-500 transition-all group flex flex-col justify-between">
                 <div>
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-gold">Tráfego Pago Local</span>
-                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-gold transition-colors">Gestão de Google Ads para Negócios Locais</h3>
-                  <p className="mt-2 text-xs text-muted leading-relaxed">Campanhas na Rede de Pesquisa e Google Maps focadas em palavras fundo de funil, negativação semanal e leads no WhatsApp.</p>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-red-500">Pontual por Caso · R$ 500</span>
+                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-red-500 transition-colors">Recuperação de Perfil Suspenso</h3>
+                  <p className="mt-2 text-xs text-muted leading-relaxed">Análise da suspensão, adequação documental e apoio na revisão para empresas e clínicas (odonto e psico).</p>
                 </div>
-                <span className="text-xs font-bold text-gold mt-4">Conhecer gestão de Google Ads →</span>
+                <span className="text-xs font-bold text-red-500 mt-4">Solicitar análise da suspensão →</span>
+              </Link>
+
+              <Link to="/nao-consigo-verificar-google-meu-negocio" className="rounded-2xl border border-line bg-panel p-6 hover:border-accent transition-all group flex flex-col justify-between">
+                <div>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-accent">Resgate · R$ 500</span>
+                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-accent transition-colors">Erro na Verificação / Localização e Foto</h3>
+                  <p className="mt-2 text-xs text-muted leading-relaxed">Destravamento de vídeo reprovado, processamento travado, pino deslocado e conflito de Street View no Maps.</p>
+                </div>
+                <span className="text-xs font-bold text-accent mt-4">Resolver trava no Maps →</span>
               </Link>
 
               <Link to="/auditoria-google-ads" className="rounded-2xl border border-line bg-panel p-6 hover:border-gold transition-all group flex flex-col justify-between">
                 <div>
                   <span className="text-[11px] font-bold uppercase tracking-wider text-gold">Diagnóstico Técnico</span>
                   <h3 className="text-lg font-bold text-text mt-1 group-hover:text-gold transition-colors">Auditoria de Conta Google Ads</h3>
-                  <p className="mt-2 text-xs text-muted leading-relaxed">Já anuncia e sente que está queimando dinheiro? Faça o teste de vazamento de verba e agende uma auditoria sênior.</p>
+                  <p className="mt-2 text-xs text-muted leading-relaxed">Já anuncia e sente que está queimando verba? Faça o teste de vazamento de orçamento em 30 segundos.</p>
                 </div>
                 <span className="text-xs font-bold text-gold mt-4">Fazer diagnóstico de verba →</span>
               </Link>
 
-              <Link to="/google-ads-e-google-meu-negocio" className="rounded-2xl border border-accent/40 bg-accent/10 p-6 hover:border-accent transition-all group flex flex-col justify-between">
-                <div>
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-accent-300">Dominação Dupla</span>
-                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-accent-300 transition-colors">Google Ads + Google Meu Negócio</h3>
-                  <p className="mt-2 text-xs text-muted leading-relaxed">Ocupe dois espaços na 1ª tela: anúncio patrocinado com Extensão de Local + Top 3 orgânico do Google Maps.</p>
-                </div>
-                <span className="text-xs font-bold text-accent-300 mt-4">Ver estratégia híbrida →</span>
-              </Link>
-
               <Link to="/criacao-de-sites" className="rounded-2xl border border-line bg-panel p-6 hover:border-accent transition-all group flex flex-col justify-between">
                 <div>
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-accent-300">Site Oficial</span>
-                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-accent transition-colors">Criação de Sites Profissionais</h3>
-                  <p className="mt-2 text-xs text-muted leading-relaxed">Sites rápidos, código próprio, SEO Local com Schema.org e integração direta ao Google Meu Negócio e WhatsApp.</p>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-accent">Incluso nos Pacotes</span>
+                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-accent transition-colors">Site Profissional Integrado ao Perfil</h3>
+                  <p className="mt-2 text-xs text-muted leading-relaxed">Não tem site? Ele entra incluso no pacote GMN de R$ 497 ou vai de brinde ao fechar a gestão de Google Ads.</p>
                 </div>
-                <span className="text-xs font-bold text-accent mt-4">Ver criação de sites →</span>
+                <span className="text-xs font-bold text-accent mt-4">Ver como funciona o site incluso →</span>
               </Link>
 
-              <Link to="/criacao-de-landing-page" className="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-6 hover:border-emerald-400 transition-all group flex flex-col justify-between">
+              <Link to="/criacao-de-landing-page" className="rounded-2xl border border-line bg-panel p-6 hover:border-emerald-500 transition-all group flex flex-col justify-between">
                 <div>
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-400">Alta Conversão</span>
-                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-emerald-300 transition-colors">Landing Page para Google Ads</h3>
-                  <p className="mt-2 text-xs text-muted leading-relaxed">Página dedicada para campanhas pagas, reduzindo o custo por clique e multiplicando pedidos de orçamento no WhatsApp.</p>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-500">Brinde no Google Ads</span>
+                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-emerald-500 transition-colors">Landing Page para Google Ads</h3>
+                  <p className="mt-2 text-xs text-muted leading-relaxed">Página rápida focada em orçamento no WhatsApp entregue de brinde dentro da gestão mensal de Google Ads.</p>
                 </div>
-                <span className="text-xs font-bold text-emerald-400 mt-4">Ver landing pages →</span>
+                <span className="text-xs font-bold text-emerald-500 mt-4">Ver landing page de conversão →</span>
               </Link>
 
-              <Link to="/criacao-de-site-e-google-ads" className="rounded-2xl border border-gold/30 bg-panel p-6 hover:border-gold transition-all group flex flex-col justify-between">
+              <Link to="/google-ads-e-google-meu-negocio" className="rounded-2xl border border-line bg-panel p-6 hover:border-accent transition-all group flex flex-col justify-between">
                 <div>
-                  <span className="text-[11px] font-bold uppercase tracking-wider text-gold">Tripé Completo</span>
-                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-gold transition-colors">Site + Google Ads + Google Maps</h3>
-                  <p className="mt-2 text-xs text-muted leading-relaxed">Unifique os 3 pilares sob a mesma engenharia: presença no mapa, página rápida de conversão e tráfego comprador.</p>
+                  <span className="text-[11px] font-bold uppercase tracking-wider text-accent">Dominação Dupla</span>
+                  <h3 className="text-lg font-bold text-text mt-1 group-hover:text-accent transition-colors">Google Ads + Google Maps + Placa NFC</h3>
+                  <p className="mt-2 text-xs text-muted leading-relaxed">Anúncio patrocinado, Perfil da Empresa otimizado e Placa NFC de avaliações funcionando em conjunto.</p>
                 </div>
-                <span className="text-xs font-bold text-gold mt-4">Ver tripé integrado →</span>
+                <span className="text-xs font-bold text-accent mt-4">Ver estratégia híbrida →</span>
               </Link>
             </div>
           </div>
@@ -750,23 +955,25 @@ export default function App() {
         </section>
 
         {/* CALLOUT RECUPERAR PERFIL */}
-        <section className="py-12 bg-red-950/20 border-b border-red-900/30">
+        <section className="py-12 bg-red-500/10 border-b border-red-500/25">
           <div className="mx-auto max-w-6xl px-5 flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="flex items-start gap-4">
-              <span className="p-3 rounded-2xl bg-red-500/10 border border-red-500/20 text-red-400 text-2xl shrink-0">⚠️</span>
+              <span className="p-3 rounded-2xl bg-red-500/15 border border-red-500/25 text-red-500 text-2xl shrink-0">⚠️</span>
               <div>
-                <h3 className="text-xl sm:text-2xl font-black text-white">Seu Perfil no Google foi Suspenso ou Desativado?</h3>
-                <p className="mt-1 text-sm sm:text-base text-zinc-300 max-w-2xl">
-                  Não tente reenviar documentos ou abrir recursos sem adequar o perfil às diretrizes. Eu realizo a auditoria documental e o processo técnico de reativação com o suporte do Google.
+                <h3 className="text-xl sm:text-2xl font-black text-text">Seu Perfil da Empresa no Google foi Suspenso ou Desativado?</h3>
+                <p className="mt-1 text-sm sm:text-base text-muted max-w-2xl">
+                  O atendimento começa pela análise técnica da suspensão (<strong className="text-text">R$ 500</strong> pontual por caso, sem mensalidade), incluindo orientação de correções/documentação e apoio na solicitação de revisão (o Google decide sobre a reativação). Experiência prática em empresas locais e clínicas odontológicas e psicológicas.
                 </p>
               </div>
             </div>
-            <Link
-              to="/recuperar-perfil-suspenso-google"
-              className="shrink-0 px-6 py-3.5 rounded-full bg-red-600 hover:bg-red-500 text-white font-bold text-sm shadow-[0_0_25px_rgba(239,68,68,0.35)] transition-all active:scale-95 text-center"
+            <a
+              href={WA_SUSP_ANALISE}
+              target="_blank"
+              rel="noreferrer"
+              className="shrink-0 px-6 py-3.5 rounded-full bg-red-600 hover:bg-red-500 text-white font-bold text-sm shadow-lg shadow-red-600/25 transition-all active:scale-95 text-center"
             >
-              Recuperar Perfil Suspenso →
-            </Link>
+              Solicitar análise da suspensão →
+            </a>
           </div>
         </section>
 

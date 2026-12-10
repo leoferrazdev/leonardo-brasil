@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "../lib/local-router";
 import { SeoHead } from "../components/SeoHead";
 import { Footer } from "../components/Footer";
+import { CopyPhoneButton } from "../components/CopyPhoneButton";
 
 const WHATSAPP_NUMBER = "5551996737359";
 
@@ -37,18 +38,18 @@ interface SiteVariantConfig {
 const VARIANTS: Record<string, SiteVariantConfig> = {
   "/criacao-de-sites": {
     canonicalPath: "/criacao-de-sites",
-    title: "Criação de Sites Profissionais para Negócios Locais | Leonardo Brasil",
+    title: "Criação de Site Incluso no Pacote Google (R$ 497) ou Brinde no Google Ads | Leonardo Brasil",
     description:
-      "Criação de sites rápidos, responsivos e otimizados para SEO Local, Google Meu Negócio e conversão direta no WhatsApp. Código próprio sem mensalidade abusiva.",
+      "Não tem site? Na Otimização do Perfil da Empresa no Google (R$ 497 único) seu site vai incluso no mesmo valor — e na Gestão Mensal de Google Ads (a partir de R$ 997/mês) você ganha Site + Placa NFC de brinde.",
     keywords:
-      "criação de sites, criação de site profissional, desenvolvimento de sites para empresas, site para negócios locais, site com seo local",
-    badge: "Criação de Sites · Engenharia para Google & WhatsApp",
-    h1: "Criação de Sites Profissionais feitos para ",
-    h1Highlight: "ranquear no Google e converter no WhatsApp",
+      "criação de sites, site incluso google meu negócio 497, site brinde google ads, site para negócios locais, site com seo local",
+    badge: "Site Incluso nos Pacotes · R$ 497 (GMN) ou Brinde no Google Ads",
+    h1: "Site Profissional integrado ao Google — ",
+    h1Highlight: "incluso no pacote de R$ 497 ou de brinde no Google Ads",
     subheadline:
-      "Um site bonito que não carrega rápido no celular nem aparece nas buscas locais é só cartão de visitas parado. Estruturo seu site do zero com código limpo, SEO Local técnico e funil direto para orçamento.",
+      "Criação de site não é vendida aqui como agência isolada e cara: quando sua empresa ainda não tem site, ele entra incluso na Otimização do Perfil da Empresa no Google (R$ 497 único) ou vai de brinde com Placa NFC ao contratar a Gestão Mensal de Google Ads.",
     directAnswer:
-      "A criação de um site profissional para negócios locais exige arquitetura rápida no celular, copy direta com foco em orçamento pelo WhatsApp, dados estruturados (Schema.org) e integração técnica com o Google Meu Negócio e o Google Ads. Assim o domínio ranqueia nas buscas orgânicas e reduz o custo por clique nos anúncios.",
+      "Em vez de pagar caro por um site isolado, você recebe seu site profissional como parte integrada dos pacotes Google de Leonardo Brasil: ele vai INCLUSO no pagamento único de R$ 497 da Otimização do Perfil da Empresa no Google (quando a empresa não tem site) ou 100% DE BRINDE junto com uma Placa NFC de avaliações ao contratar a Gestão Mensal de Google Ads (a partir de R$ 997/mês; oficinas mecânicas a partir de R$ 1.500/mês). WhatsApp: (51) 99673-7359.",
     ctaLabel: "Solicitar Orçamento de Site no WhatsApp",
     waMessage:
       "Olá, Leonardo! Quero criar um site profissional rápido e otimizado para ranquear no Google e gerar clientes no WhatsApp.",
@@ -120,7 +121,7 @@ const VARIANTS: Record<string, SiteVariantConfig> = {
       },
       {
         q: "Vou precisar pagar mensalidade pelo site depois de pronto?",
-        a: "Não há mensalidade obrigatória para manter o site no ar. O investimento de criação é acordado no escopo do projeto e você mantém apenas os custos normais de registro do domínio e hospedagem diretamente em sua conta.",
+        a: "Não há mensalidade obrigatória pelo site: quando sua empresa ainda não tem site, ele vai incluso no pagamento único de R$ 497 da Otimização do Perfil da Empresa no Google, ou vai de brinde ao contratar a Gestão Mensal de Google Ads (a partir de R$ 997/mês; oficinas a partir de R$ 1.500/mês). Você mantém apenas o custo direto do domínio.",
       },
       {
         q: "O site já vem otimizado para aparecer no Google e no ChatGPT?",
@@ -143,9 +144,9 @@ const VARIANTS: Record<string, SiteVariantConfig> = {
     h1: "Criação de Landing Page para ",
     h1Highlight: "transformar cliques do Google Ads em leads no WhatsApp",
     subheadline:
-      "Mandar tráfego pago para a página inicial genérica de um site institucional ou para o Instagram faz você pagar mais caro pelo clique e perder clientes na distração. Crie uma página única com foco cirúrgico em fechamento.",
+      "Mandar tráfego pago para página inicial genérica ou Instagram faz você pagar mais caro no clique. Na Gestão Mensal de Google Ads (a partir de R$ 997/mês; oficinas a partir de R$ 1.500/mês), sua Landing Page de alta conversão e Placa NFC vão de brinde.",
     directAnswer:
-      "Uma landing page para Google Ads é uma página enxuta e ultra-rápida dedicada a um único serviço e intenção de busca. Por alinhar perfeitamente palavra-chave, anúncio, prova social e botão direto de WhatsApp, ela eleva a nota de experiência da página no leilão do Google e aumenta a conversão de cliques em contatos.",
+      "Uma landing page para Google Ads é uma página enxuta e ultra-rápida dedicada a um único serviço e intenção de busca. Na consultoria de Leonardo Brasil (WhatsApp (51) 99673-7359), a Landing Page vai DE BRINDE junto com uma Placa NFC de avaliações quando você contrata a Gestão Mensal de Google Ads (a partir de R$ 997/mês; oficinas mecânicas a partir de R$ 1.500/mês).",
     ctaLabel: "Criar Minha Landing Page de Conversão",
     waMessage:
       "Olá, Leonardo! Preciso criar uma landing page rápida e de alta conversão para minhas campanhas de Google Ads e WhatsApp.",
@@ -542,7 +543,7 @@ export default function CriacaoSitesLanding() {
               </p>
             </div>
 
-            <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <div className="mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
               <a
                 href={waLink}
                 target="_blank"
@@ -551,6 +552,7 @@ export default function CriacaoSitesLanding() {
               >
                 {config.ctaLabel} →
               </a>
+              <CopyPhoneButton className="w-full sm:w-auto py-4" />
               <Link
                 to="/google-ads"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-line bg-panel text-text font-bold text-base px-8 py-4 rounded-full hover:border-gold transition-all"

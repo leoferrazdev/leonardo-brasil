@@ -48,7 +48,7 @@ export function AboutPage() {
   const aboutSchema = {
     "@context": "https://schema.org",
     "@type": "AboutPage",
-    name: "Sobre Leonardo Brasil — Especialista em Google Meu Negócio e Google Ads",
+    name: "Sobre Leonardo Brasil — Especialista em Google para Negócios Locais",
     url: "https://leobrasil.com.br/about",
     mainEntity: { "@id": "https://leobrasil.com.br/#organization" },
   };
@@ -56,8 +56,8 @@ export function AboutPage() {
   return (
     <div className="min-h-screen bg-ink text-text flex flex-col font-sans">
       <SeoHead
-        title="Sobre Leonardo Brasil — Especialista em Google Meu Negócio e Google Ads"
-        description="Conheça Leonardo Brasil (CNPJ 65.993.728/0001-07), especialista em Google Meu Negócio e Google Ads em Porto Alegre - RS com atendimento para todo o Brasil."
+        title="Sobre Leonardo Brasil — Especialista em Google para Negócios Locais"
+        description="Conheça Leonardo Brasil (CNPJ 65.993.728/0001-07), especialista em Google Ads para oficinas mecânicas e alto ticket, otimização do Perfil da Empresa no Google (R$ 497 com site incluso) e recuperação de perfis suspensos (R$ 500)."
         canonicalUrl="https://leobrasil.com.br/about"
         schema={aboutSchema}
       />
@@ -69,19 +69,22 @@ export function AboutPage() {
             Quem somos & Metodologia
           </span>
           <h1 className="mt-4 text-3xl sm:text-5xl font-black tracking-tight text-balance">
-            Sobre <span className="text-accent-400">Leonardo Brasil</span> — SEO Local &amp; Google Meu Negócio
+            Sobre <span className="text-accent-400">Leonardo Brasil</span> — Especialista em Google para Negócios Locais
           </h1>
           <p className="mt-4 text-base sm:text-lg text-muted leading-relaxed">
-            Leonardo Brasil é uma consultoria especializada em posicionamento orgânico no Google Maps, SEO Local e estrutura comercial de conversão via WhatsApp para negócios locais e profissionais liberais em todo o Brasil.
+            Sou especialista em Google para negócios locais, unindo gestão mensal de Google Ads (com forte atuação em oficinas mecânicas e segmentos de alto ticket), otimização do Perfil da Empresa no Google (antigo Google Meu Negócio) com site incluso quando necessário, e recuperação de contas e perfis suspensos no Google Maps.
           </p>
         </div>
 
-        <SectionCard title="Identidade Corporativa e Atuação">
+        <SectionCard title="Identidade Corporativa e Atuação por Segmento">
           <p>
-            A operação é conduzida por <strong className="text-text">LEONARDO FERRAZ DA SILVA BRASIL</strong> (CNPJ <strong className="text-text">65.993.728/0001-07</strong>), sediada em <strong className="text-text">Porto Alegre - RS, Brasil</strong>, com atendimento consultivo direto e remoto para mais de 5.570 municípios brasileiros.
+            A operação é conduzida por <strong className="text-text">LEONARDO FERRAZ DA SILVA BRASIL</strong> (CNPJ <strong className="text-text">65.993.728/0001-07</strong>), sediada em <strong className="text-text">Porto Alegre - RS, Brasil</strong>, com atendimento consultivo direto e remoto para empresas em todo o país.
           </p>
           <p>
-            O foco da consultoria é atender empresas que dependem de intenção de busca imediata na própria cidade — incluindo médicos (em conformidade com a Resolução CFM 2.336), advogados (Provimento 205 da OAB), dentistas (normas do CFO), clínicas veterinárias, oficinas, prestadores de serviços de urgência e estabelecimentos locais.
+            Na <strong className="text-text">gestão mensal de Google Ads</strong> (a partir de R$ 997/mês; oficinas mecânicas a partir de R$ 1.500/mês; ticket alto em média R$ 2.000/mês, incluindo site e Placa NFC de brinde), atuo com experiência prática no setor automotivo e prestadores locais — planejando campanhas, ajustando lances e acompanhando contatos gerados (além de orçamentos e fechamentos quando o cliente fornece os dados).
+          </p>
+          <p>
+            Na <strong className="text-text">otimização do Perfil da Empresa no Google</strong> (R$ 497 único, com site incluso para quem não tem + Placa NFC opcional por R$ 120) e na <strong className="text-text">recuperação de perfis suspensos</strong> (R$ 500 pontual por caso, com decisão final do Google), já atuei inclusive com clínicas da área odontológica e psicológica (preservando sigilo sem identificar clientes), além de médicos (CFM 2.336), advogados (Provimento 205 OAB) e dentistas (CFO).
           </p>
         </SectionCard>
 

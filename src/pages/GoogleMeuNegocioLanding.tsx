@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "../lib/local-router";
 import { SeoHead } from "../components/SeoHead";
 import { Footer } from "../components/Footer";
+import { CopyPhoneButton } from "../components/CopyPhoneButton";
 import locationsData from "../data/seoLocations.json";
 
 const WHATSAPP_NUMBER = "5551996737359";
@@ -315,6 +316,17 @@ export default function GoogleMeuNegocioLanding() {
   const schema = [
     {
       "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: config.title,
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: ["#aeo-direct-answer", "h1"],
+      },
+    },
+    {
+      "@context": "https://schema.org",
       "@type": "Service",
       name: config.serviceName,
       description: config.description,
@@ -328,7 +340,12 @@ export default function GoogleMeuNegocioLanding() {
         "@type": "Country",
         name: "Brasil",
       },
-      serviceType: "SEO Local e Google Meu Negócio",
+      serviceType: "SEO Local e Perfil da Empresa no Google (Google Meu Negócio)",
+      offers: {
+        "@type": "Offer",
+        price: "497.00",
+        priceCurrency: "BRL",
+      },
     },
     {
       "@context": "https://schema.org",
@@ -411,7 +428,15 @@ export default function GoogleMeuNegocioLanding() {
             <p className="mt-6 text-base sm:text-xl text-muted leading-relaxed max-w-2xl mx-auto">
               {config.subheadline}
             </p>
-            <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <div id="aeo-direct-answer" className="mt-8 rounded-2xl border border-accent/30 bg-panel p-5 sm:p-6 text-left shadow-xl">
+              <p className="text-xs font-bold uppercase tracking-widest text-gold mb-1.5">
+                Resposta Direta · Otimização do Perfil da Empresa no Google (antigo Google Meu Negócio)
+              </p>
+              <p className="text-sm sm:text-base text-text leading-relaxed">
+                A otimização completa do Perfil da Empresa no Google (perfil, ficha e conta) tem investimento único de <strong>R$ 497</strong> (sem mensalidade). Quando a empresa ainda não tem site, o <strong>site profissional vai incluso no mesmo pacote de R$ 497</strong>. Também é possível adicionar uma <strong>Placa NFC de avaliações no Google por aproximação</strong> por <strong>R$ 120</strong> (ou ganhá-la de brinde junto ao site ao contratar a Gestão Mensal de Google Ads a partir de R$ 997/mês). WhatsApp: <strong>(51) 99673-7359</strong>.
+              </p>
+            </div>
+            <div className="mt-8 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
               <a
                 href={waLink}
                 target="_blank"
@@ -423,6 +448,7 @@ export default function GoogleMeuNegocioLanding() {
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
                 </svg>
               </a>
+              <CopyPhoneButton className="w-full sm:w-auto py-4" />
               <Link
                 to="/auditoria-perfil-google"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-accent/40 bg-accent/10 px-7 py-4 text-sm sm:text-base font-bold text-accent-300 hover:bg-accent/20 transition-colors"

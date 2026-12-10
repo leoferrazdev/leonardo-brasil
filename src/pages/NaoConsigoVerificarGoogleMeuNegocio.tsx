@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "../lib/local-router";
 import { SeoHead } from "../components/SeoHead";
 import { Footer } from "../components/Footer";
+import { CopyPhoneButton } from "../components/CopyPhoneButton";
 
 const WHATSAPP_NUMBER = "5551996737359";
 const WA_VERIFICACAO = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
@@ -110,6 +111,29 @@ export default function NaoConsigoVerificarGoogleMeuNegocio() {
   const schema = [
     {
       "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      url: canonicalUrl,
+      name: "Não Consigo Verificar o Google Meu Negócio: Solução Para Erro no Vídeo e Código",
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: ["#aeo-direct-answer", "h1"],
+      },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      name: "Como destravar a verificação do Perfil da Empresa no Google",
+      description: "Auditoria cadastral, roteiro de gravação contínua e protocolo documental no suporte do Google.",
+      step: PROTOCOLO_ETAPAS.map((etapa, idx) => ({
+        "@type": "HowToStep",
+        position: idx + 1,
+        name: etapa.titulo,
+        text: etapa.desc,
+      })),
+    },
+    {
+      "@context": "https://schema.org",
       "@type": "Service",
       name: "Resolução de Erro de Verificação no Google Meu Negócio",
       description:
@@ -206,7 +230,7 @@ export default function NaoConsigoVerificarGoogleMeuNegocio() {
               </p>
             </div>
 
-            <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <div className="mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
               <a
                 href={WA_VERIFICACAO}
                 target="_blank"
@@ -215,6 +239,7 @@ export default function NaoConsigoVerificarGoogleMeuNegocio() {
               >
                 Resolver Verificação no WhatsApp →
               </a>
+              <CopyPhoneButton className="w-full sm:w-auto py-4" />
               <Link
                 to="/corrigir-localizacao-e-foto-google-maps"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-line bg-panel text-text font-bold text-base px-8 py-4 rounded-full hover:border-accent transition-all"

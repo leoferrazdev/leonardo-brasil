@@ -5073,32 +5073,37 @@ export const GOOGLE_ADS_NICHES: Record<string, GoogleAdsNicheConfig> = {
   "oficinas-mecanicas": {
     slug: "oficinas-mecanicas",
     nome: "Oficinas Mecânicas e Auto Centers",
-    badge: "Google Ads · Automotivo",
-    headline: "Google Ads para Oficinas Mecânicas: lote o pátio com serviços de maior ticket",
+    badge: "Google Ads · Prioridade Automotiva (A partir de R$ 1.500/mês)",
+    headline: "Gestão Mensal de Google Ads para Oficinas Mecânicas (com Site e Placa NFC de Brinde)",
     subheadline:
-      "Apareça primeiro quando motoristas na sua cidade pesquisam revisão, freios, suspensão, câmbio automático, injeção eletrônica ou mecânico perto de mim.",
-    campaignFocus: "Google Maps Ads + Pesquisa por Serviço/Marca + Ligação Direta",
-    typicalIntent: "Necessidade urgente ou manutenção preventiva imediata",
+      "Receba pedidos de orçamento no WhatsApp para manutenção, revisão, diagnóstico eletrônico, freios, suspensão, injeção e câmbio automático. Gestão mensal a partir de R$ 1.500/mês (verba de anúncios à parte), incluindo Site/Landing Page e Placa NFC de avaliações por aproximação de brinde.",
+    campaignFocus: "Pesquisa por Manutenção, Revisão e Diagnóstico + Google Maps Ads + Orçamentos no WhatsApp",
+    typicalIntent: "Motoristas procurando oficina mecânica confiável para orçamento imediato na sua cidade",
     bottomFunnelKeywords: [
       "oficina mecânica perto de mim",
-      "auto center [seu bairro]",
+      "revisão automotiva e diagnóstico [cidade]",
       "manutenção câmbio automático [cidade]",
-      "mecânico especialista [marca] [cidade]",
+      "mecânico especialista freios e suspensão [bairro]",
     ],
     negativeKeywords: ["curso mecânica", "vaga mecânico", "peça mercado livre", "como trocar em casa", "youtube"],
     deliverables: [
-      "Campanhas focadas nos serviços de maior margem (câmbio, injeção, revisão completa, freios)",
-      "Extensão de Local e Chamada para gerar ligações e rotas diretas pelo celular",
-      "Integração com Google Meu Negócio para exibir estrutura do pátio e avaliações 5 estrelas",
+      "Gestão mensal completa (planejamento, configuração, negativação semanal e ajustes) a partir de R$ 1.500/mês + verba paga direto ao Google",
+      "Site / Landing Page profissional DE BRINDE para transformar cliques em pedidos de orçamento no WhatsApp",
+      "Placa NFC de Avaliações no Google por aproximação DE BRINDE para o balcão da oficina",
+      "Acompanhamento de contatos gerados — e dos orçamentos e serviços fechados quando a oficina compartilha esses dados (atendimento e fechamento ficam com a oficina)",
     ],
     faqs: [
       {
-        q: "Google Ads funciona para oficina especializada em marcas importadas ou câmbio?",
-        a: "Excelentemente! Quanto mais específico o serviço (ex: câmbio automático, BMW/Audi/Jeep, diesel), menor a concorrência no leilão e maior o ticket médio de cada carro que entra na oficina.",
+        q: "Quanto custa a gestão de Google Ads para oficina mecânica e o que vai de brinde?",
+        a: "Para oficinas mecânicas, a gestão mensal parte de R$ 1.500/mês (verba de anúncios paga à parte diretamente ao Google). Ao contratar a gestão mensal, você recebe de brinde a criação do site/landing page e mais uma placa NFC de avaliações no Google por aproximação.",
+      },
+      {
+        q: "Quais serviços da oficina funcionam melhor no Google Ads?",
+        a: "Serviços de maior busca e ticket como manutenção preventiva, revisão completa, diagnóstico de injeção, freios, suspensão, ar-condicionado automotivo e câmbio automático. Acompanhamos os contatos e ajustamos as campanhas com base nos orçamentos e serviços fechados informados pela oficina.",
       },
     ],
     waMessage:
-      "Olá, Leonardo! Tenho uma oficina mecânica / auto center e quero gerar mais serviços pelo Google Ads.",
+      "Olá, Leonardo! Tenho uma oficina mecânica e gostaria de conversar sobre gestão de Google Ads.",
   },
   eletricistas: {
     slug: "eletricistas",

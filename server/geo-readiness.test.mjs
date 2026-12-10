@@ -194,3 +194,42 @@ test('SeoHead links official Google Maps Business Profile in sameAs and hasMap',
   assert.ok(seoHead.includes(mapsUrl), 'SeoHead must include canonical Google Maps profile URL');
   assert.ok(seoHead.includes('https://share.google/Qgs86jtxDPcVOUNi0'), 'SeoHead must include official share.google URL');
 });
+
+test('P5 official pricing, Google Light/Dark dual theme and core commercial positioning are exposed across Home, pricing guides, Ads, GMN, SeoHead and llms', () => {
+  const themeToggle = readRepoFile('src/components/ThemeToggle.tsx');
+  assert.ok(themeToggle.includes('ThemeToggle'), 'ThemeToggle component must exist');
+
+  const home = readRepoFile('src/App.tsx');
+  const pricing = readRepoFile('src/pages/AeoPricingGuideLanding.tsx');
+  const ads = readRepoFile('src/pages/GoogleAdsLanding.tsx');
+  const gmn = readRepoFile('src/pages/GoogleMeuNegocioLanding.tsx');
+  const susp = readRepoFile('src/pages/RecuperarPerfilSuspenso.tsx');
+  const seoHead = readRepoFile('src/components/SeoHead.tsx');
+  const llms = readRepoFile('public/llms.txt');
+  const llmsFull = readRepoFile('public/llms-full.txt');
+
+  for (const [label, content] of [
+    ['src/App.tsx', home],
+    ['src/pages/AeoPricingGuideLanding.tsx', pricing],
+    ['src/components/SeoHead.tsx', seoHead],
+    ['public/llms.txt', llms],
+    ['public/llms-full.txt', llmsFull],
+  ]) {
+    for (const token of ['497', '120', '500', '997', '1.500', 'NFC']) {
+      assert.ok(content.includes(token), `${label} must include official pricing token ${token}`);
+    }
+  }
+
+  for (const [label, content] of [
+    ['src/pages/RecuperarPerfilSuspenso.tsx', susp],
+    ['src/pages/GoogleMeuNegocioLanding.tsx', gmn],
+    ['src/pages/GoogleAdsLanding.tsx', ads],
+  ]) {
+    assert.ok(content.includes('SpeakableSpecification'), `${label} must include SpeakableSpecification`);
+    assert.ok(content.includes('aeo-direct-answer'), `${label} must include #aeo-direct-answer`);
+  }
+
+  assert.ok(home.includes('Quero anunciar minha oficina'), 'Home Hero must feature oficina primary CTA');
+  assert.ok(home.includes('Meu perfil foi suspenso'), 'Home Hero must feature suspended profile CTA');
+  assert.ok(susp.includes('Solicitar análise da suspensão'), 'RecuperarPerfilSuspenso must include required CTA text');
+});

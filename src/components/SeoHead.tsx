@@ -27,11 +27,11 @@ export function SeoHead({
   const location = useLocation();
   const currentPath = location.pathname === "/" ? "" : location.pathname;
   
-  const defaultTitle = "Leonardo Brasil — Google Meu Negócio, Criação de Sites e Google Ads";
+  const defaultTitle = "Leonardo Brasil — Especialista em Google para Negócios Locais (Google Ads, Perfil no Google e Suspensão)";
   const defaultDescription =
-    "Leonardo Brasil: especialista em estrutura de vendas local no Brasil. Otimização de Google Meu Negócio (Maps), criação de sites e landing pages de alta conversão e gestão de Google Ads focada em WhatsApp.";
+    "Leonardo Brasil: especialista em Google para negócios locais no Brasil. Gestão mensal de Google Ads para oficinas mecânicas e alto ticket (a partir de R$ 997/mês com site e placa NFC de brinde), otimização do Perfil da Empresa no Google (R$ 497 único com site incluso) e recuperação de perfis suspensos (R$ 500).";
   const defaultKeywords =
-    "Leonardo Brasil, Google Meu Negócio, Google Ads, criação de sites, criação de landing page, site para negócios locais, especialista Google Meu Negócio, gestor Google Ads, consultor Google Ads, anúncios locais no Google, SEO Local";
+    "especialista em google para negócios locais, gestão de google ads para oficinas mecânicas, perfil da empresa no google, Google Meu Negócio, recuperação de perfil suspenso google maps, placa nfc avaliações google, criação de sites";
   const autoCanonical = `https://leobrasil.com.br${currentPath}`;
   const defaultOgImage = "https://leobrasil.com.br/logo-completo.png";
 
@@ -93,7 +93,7 @@ export function SeoHead({
               },
             ],
             description:
-              "Especialista em SEO Local, Google Meu Negócio, Criação de Sites e Landing Pages de Alta Conversão e Gestão de Google Ads para negócios locais com foco em captação de clientes via WhatsApp em todo o Brasil.",
+              "Especialista em Google para Negócios Locais no Brasil: Gestão Mensal de Google Ads para oficinas mecânicas e empresas de alto ticket (a partir de R$ 997/mês; oficinas a partir de R$ 1.500/mês com site e placa NFC de brinde), Otimização do Perfil da Empresa no Google / antigo Google Meu Negócio (R$ 497 único com site incluso; Placa NFC R$ 120) e Recuperação de Perfis Suspensos no Maps (R$ 500).",
             sameAs: [
               "https://www.google.com/maps/place/Leonardo+Brasil/data=!4m2!3m1!1s0x0:0x89fa33f1fdc3266c",
               "https://share.google/Qgs86jtxDPcVOUNi0",
@@ -131,6 +131,8 @@ export function SeoHead({
               "Criação de Landing Pages de Alta Conversão para Google Ads",
               "Criação de Sites Rápidos (Core Web Vitals)",
               "Gestão de Tráfego Pago Local",
+              "Gestão de Google Ads para Oficinas Mecânicas",
+              "Placa NFC de Avaliações no Google",
               "Sites Otimizados para SEO Local e WhatsApp",
               "Recuperação de Acesso ao Google Meu Negócio",
               "Diagnóstico de Empresa Invisível no Google Maps",
@@ -214,28 +216,50 @@ export function SeoHead({
                 },
                 {
                   "@type": "Offer",
+                  price: "497.00",
+                  priceCurrency: "BRL",
                   itemOffered: {
                     "@type": "Service",
-                    name: "Otimização de Google Meu Negócio",
-                    description: "Organização, melhoria técnica e acompanhamento do Perfil da Empresa no Google para apresentar informações claras e corretas na Pesquisa Google e no Google Maps.",
-                    url: "https://leobrasil.com.br/google-meu-negocio",
+                    name: "Otimização de Perfil da Empresa no Google (antigo Google Meu Negócio)",
+                    description: "Otimização completa em pagamento único de R$ 497 (com site profissional incluso no pacote quando a empresa não tem site).",
+                    url: "https://leobrasil.com.br/otimizacao-google-meu-negocio",
                   },
                 },
                 {
                   "@type": "Offer",
+                  price: "120.00",
+                  priceCurrency: "BRL",
                   itemOffered: {
                     "@type": "Service",
-                    name: "Gestão Mensal de Google Meu Negócio",
-                    description: "Gerenciamento recorrente do Perfil da Empresa no Google com postagens semanais, respostas com SEO local e relatórios mensais.",
-                    url: "https://leobrasil.com.br/gestao-google-meu-negocio",
+                    name: "Placa NFC de Avaliações no Google por Aproximação",
+                    description: "Placa física NFC para coleta prática de avaliações 5 estrelas no Google (R$ 120 adicional no pacote de R$ 497 ou de brinde no Google Ads).",
+                    url: "https://leobrasil.com.br/quanto-custa-otimizacao-google-meu-negocio",
                   },
                 },
                 {
                   "@type": "Offer",
+                  price: "500.00",
+                  priceCurrency: "BRL",
                   itemOffered: {
                     "@type": "Service",
-                    name: "Gestão de Google Ads para Negócios Locais",
-                    description: "Campanhas na Rede de Pesquisa e Google Maps focadas em palavras-chave fundo de funil e leads qualificados no WhatsApp.",
+                    name: "Recuperação de Perfil Suspenso no Google Meu Negócio",
+                    description: "Serviço pontual por caso (R$ 500) com análise da suspensão, orientação documental e apoio na solicitação de revisão (o Google decide sobre a reativação).",
+                    url: "https://leobrasil.com.br/recuperar-perfil-suspenso-google",
+                  },
+                },
+                {
+                  "@type": "Offer",
+                  priceSpecification: {
+                    "@type": "UnitPriceSpecification",
+                    minPrice: "997.00",
+                    maxPrice: "2000.00",
+                    priceCurrency: "BRL",
+                    unitCode: "MON",
+                  },
+                  itemOffered: {
+                    "@type": "Service",
+                    name: "Gestão Mensal de Google Ads para Oficinas Mecânicas e Negócios Locais",
+                    description: "A partir de R$ 997/mês (oficinas mecânicas a partir de R$ 1.500/mês; ticket alto média R$ 2.000/mês), com mídia à parte e Site/Landing Page + Placa NFC de brinde.",
                     url: "https://leobrasil.com.br/google-ads",
                   },
                 },
@@ -273,7 +297,7 @@ export function SeoHead({
             "@type": "Person",
             "@id": "https://leobrasil.com.br/#person",
             name: "Leonardo Brasil",
-            jobTitle: "Especialista em SEO Local, Google Meu Negócio, Criação de Sites e Google Ads",
+            jobTitle: "Especialista em Google para Negócios Locais (Google Ads, Perfil da Empresa no Google e Recuperação)",
             url: "https://leobrasil.com.br",
             telephone: "+55-51-99673-7359",
             email: "contato@leobrasil.com.br",
@@ -309,7 +333,7 @@ export function SeoHead({
           {
             "@type": "ProfessionalService",
             "@id": "https://leobrasil.com.br/#service",
-            name: "Leonardo Brasil — Especialista em Google Meu Negócio, Criação de Sites e Google Ads",
+            name: "Leonardo Brasil — Especialista em Google para Negócios Locais",
             url: "https://leobrasil.com.br",
             hasMap: "https://www.google.com/maps/place/Leonardo+Brasil/data=!4m2!3m1!1s0x0:0x89fa33f1fdc3266c",
             sameAs: [
@@ -334,7 +358,7 @@ export function SeoHead({
             "@type": "WebSite",
             "@id": "https://leobrasil.com.br/#website",
             url: "https://leobrasil.com.br",
-            name: "Leonardo Brasil — Google Meu Negócio, Criação de Sites e Google Ads",
+            name: "Leonardo Brasil — Especialista em Google para Negócios Locais",
             publisher: { "@id": "https://leobrasil.com.br/#organization" },
           },
         ],

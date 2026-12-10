@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "../lib/local-router";
 import { SeoHead } from "../components/SeoHead";
 import { Footer } from "../components/Footer";
+import { CopyPhoneButton } from "../components/CopyPhoneButton";
 
 const WHATSAPP_NUMBER = "5551996737359";
 
@@ -46,36 +47,36 @@ const VARIANTS: Record<string, PricingVariantConfig> = {
     subheadline:
       "Compare projeto único, gestão mensal e recuperação de perfil suspenso para investir com clareza técnica — sem pagar mensalidade desnecessária nem cair em promessas artificiais.",
     directAnswer:
-      "O custo da otimização do Google Meu Negócio varia conforme a modalidade: a reestruturação completa dos 6 pilares é feita em investimento único (sem mensalidade obrigatória), a gestão mensal recorrente cobre postagens semanais, respostas e proteção contínua, e casos de perfil suspenso ou erro de verificação têm escopo próprio conforme o diagnóstico técnico da ficha.",
-    ctaLabel: "Solicitar Orçamento do Meu Perfil no WhatsApp",
+      "A otimização completa do Perfil da Empresa no Google (antigo Google Meu Negócio) custa R$ 497 em pagamento único (sem mensalidade) e já inclui criação de site profissional no mesmo valor de R$ 497 quando a empresa ainda não tem site, com Placa NFC de avaliações por aproximação opcional por R$ 120. Casos de recuperação de perfil suspenso ou verificação travada têm valor pontual de R$ 500 por caso.",
+    ctaLabel: "Contratar Otimização por R$ 497",
     waMessage:
-      "Olá, Leonardo! Li o guia sobre quanto custa otimizar o Google Meu Negócio e quero solicitar avaliação e orçamento para o meu perfil.",
-    serviceName: "Consultoria e Otimização de Google Meu Negócio",
-    tableTitle: "Modalidades e escopos de trabalho no Google Meu Negócio",
+      "Olá, Leonardo! Li o guia de valores e quero contratar ou tirar dúvidas sobre a otimização de R$ 497 (com site incluso / Placa NFC).",
+    serviceName: "Otimização de Perfil da Empresa no Google (R$ 497)",
+    tableTitle: "Tabela de valores oficiais — Perfil da Empresa no Google e Resgate",
     rows: [
       {
-        modalidade: "Otimização Completa (6 Pilares)",
-        indicadoPara: "Empresas já verificadas que querem subir visibilidade no Maps e gerar mais WhatsApp",
-        escopo: "Auditoria NAP, categoria primária/secundárias, catálogo de serviços, descrição SEO, fotos e roteiro de avaliações",
-        formato: "Investimento único (sem mensalidade)",
+        modalidade: "Otimização Completa + Site Incluso (se não tiver)",
+        indicadoPara: "Empresas e consultórios que querem otimizar perfil, ficha e conta para subir no Maps",
+        escopo: "6 pilares (NAP, categorias, SEO local, serviços, fotos, WhatsApp) + site profissional incluso para quem ainda não tem",
+        formato: "R$ 497 pagamento único",
       },
       {
-        modalidade: "Gestão Mensal Recorrente",
-        indicadoPara: "Negócios em mercados competitivos que precisam de atualização e blindagem contínua",
-        escopo: "Postagens semanais, resposta estratégica de avaliações, defesa contra edições de terceiros e relatório mensal",
-        formato: "Acompanhamento mensal",
+        modalidade: "Placa NFC de Avaliações no Google",
+        indicadoPara: "Balcões, clínicas e oficinas que querem coletar avaliações 5 estrelas por aproximação",
+        escopo: "Placa física configurada com link direto de avaliação da sua ficha no Google Maps",
+        formato: "R$ 120 adicional (ou de brinde no Google Ads)",
       },
       {
-        modalidade: "Criar & Verificar do Zero",
-        indicadoPara: "Empresas novas ou travadas que precisam aprovar a verificação por vídeo sem suspensão",
-        escopo: "Cadastro blindado (Local Físico ou Área de Atendimento SAB), roteiro de filmagem e SEO inicial",
-        formato: "Projeto único sob diagnóstico",
+        modalidade: "Recuperação de Perfil Suspenso / Verificação Travada",
+        indicadoPara: "Fichas suspensas, desativadas ou travadas em vídeo/processamento (inclui área odonto e psico)",
+        escopo: "Análise da suspensão, orientação documental/cadastral e apoio na solicitação de revisão (Google decide)",
+        formato: "R$ 500 pontual por caso",
       },
       {
-        modalidade: "Recuperação de Perfil Suspenso",
-        indicadoPara: "Fichas suspensas, desativadas ou duplicadas após edição errada",
-        escopo: "Auditoria nas diretrizes do Google, saneamento cadastral, dossiê documental e apelação técnica",
-        formato: "Projeto único de resgate",
+        modalidade: "Gestão Mensal de Google Ads + Site & NFC de Brinde",
+        indicadoPara: "Oficinas mecânicas e empresas que querem pedidos diários de orçamento",
+        escopo: "Campanhas fundo de funil + Site/LP de brinde + Placa NFC de brinde (gestão contínua do Maps à parte)",
+        formato: "A partir de R$ 997/mês (oficinas R$ 1.500+)",
       },
     ],
     criteriaTitle: "4 critérios objetivos antes de contratar qualquer especialista",
@@ -108,7 +109,7 @@ const VARIANTS: Record<string, PricingVariantConfig> = {
       },
       {
         q: "Quanto custa otimizar o perfil de uma clínica, escritório ou oficina mecânica?",
-        a: "O orçamento depende do estado atual da ficha (se está verificada e limpa ou se precisa também corrigir pino, duplicidade, verificação travada ou suspensão). Fazemos uma avaliação preliminar gratuita pelo WhatsApp (51) 99673-7359 antes de passar a proposta fechada.",
+        a: "A otimização completa do perfil, ficha e conta no Google custa R$ 497 em pagamento único (e já inclui o site profissional pelo mesmo valor se a empresa ainda não tiver site). Você pode adicionar a Placa NFC de avaliações por R$ 120. Se o perfil estiver suspenso ou travado na verificação, a análise e regularização custam R$ 500 pontuais pelo WhatsApp (51) 99673-7359.",
       },
       {
         q: "Quanto tempo depois do investimento começam os resultados?",
@@ -133,36 +134,36 @@ const VARIANTS: Record<string, PricingVariantConfig> = {
     subheadline:
       "Entenda como funciona a divisão entre verba paga ao Google e honorários de gestão sênior — e descubra qual orçamento mínimo evita que sua campanha morra sem dados.",
     directAnswer:
-      "O investimento em Google Ads tem duas partes independentes: a verba de mídia (paga diretamente ao Google via Pix, boleto ou cartão na sua conta, normalmente entre R$ 600 e R$ 3.000+/mês para negócios locais) e os honorários da gestão técnica especializada para estruturar palavras-chave fundo de funil, negativações semanais, raio geográfico e rastreamento no WhatsApp.",
-    ctaLabel: "Calcular Cenário de Google Ads no WhatsApp",
+      "A gestão mensal de Google Ads de Leonardo Brasil parte de R$ 997/mês (verba de anúncios paga à parte diretamente ao Google). Para oficinas mecânicas, o mínimo é R$ 1.500/mês; para segmentos de ticket médio alto, a média é R$ 2.000/mês. Todos os planos mensais de Google Ads incluem Site/Landing Page profissional DE BRINDE e Placa NFC de avaliações por aproximação DE BRINDE.",
+    ctaLabel: "Solicitar proposta de Google Ads",
     waMessage:
-      "Olá, Leonardo! Li o guia sobre quanto custa gestão de Google Ads local e quero entender o melhor orçamento e escopo para o meu negócio.",
-    serviceName: "Gestão Estratégica de Google Ads Local",
-    tableTitle: "Referência prática por porte de operação local",
+      "Olá, Leonardo! Li o guia de preços de Google Ads e gostaria de solicitar uma proposta para minha empresa.",
+    serviceName: "Gestão Mensal de Google Ads Local",
+    tableTitle: "Tabela de honorários mensais (verba de anúncios paga direto ao Google à parte)",
     rows: [
       {
-        modalidade: "Mídia Local Inicial (1 serviço / 1 cidade)",
-        indicadoPara: "Autônomos, consultórios e prestadores iniciando tração imediata",
-        escopo: "Rede de Pesquisa fundo de funil + Extensão de Local no raio exato da cidade/bairro",
-        formato: "Sugestão de mídia: R$ 600 a R$ 1.200/mês + gestão",
+        modalidade: "Gestão Google Ads · Padrão Local",
+        indicadoPara: "Prestadores de serviços e negócios locais buscando contatos no WhatsApp",
+        escopo: "Planejamento, configuração, negativas semanais, acompanhamento de contatos + Site/LP de brinde + Placa NFC de brinde",
+        formato: "A partir de R$ 997/mês + mídia",
       },
       {
-        modalidade: "Mídia Local Competitiva (múltiplos serviços)",
-        indicadoPara: "Oficinas mecânicas, clínicas e empresas de serviço com atendimento diário",
-        escopo: "Campanhas segmentadas por margem de serviço, negativação semanal e landing page",
-        formato: "Sugestão de mídia: R$ 1.500 a R$ 3.500/mês + gestão",
+        modalidade: "Gestão Google Ads · Oficinas Mecânicas",
+        indicadoPara: "Oficinas e auto centers focados em revisão, manutenção, diagnóstico e serviços de margem",
+        escopo: "Campanhas por serviço automotivo, acompanhamento de contatos/orçamentos + Site/LP de brinde + Placa NFC de brinde",
+        formato: "A partir de R$ 1.500/mês + mídia",
       },
       {
-        modalidade: "Auditoria Técnica Pontual de Conta",
-        indicadoPara: "Quem já anuncia no Google Ads e sente que está queimando dinheiro com cliques errados",
-        escopo: "Caça a ralos de termos de pesquisa, correção de correspondência, raio, horários e metas GA4",
-        formato: "Auditoria sob escopo definido",
+        modalidade: "Gestão Google Ads · Ticket Médio Alto",
+        indicadoPara: "Clínicas médicas/odonto, advocacia, energia solar e negócios de alto valor por cliente",
+        escopo: "Estrutura avançada multi-campanha, rastreamento GA4/WhatsApp + Site/LP de brinde + Placa NFC de brinde",
+        formato: "Em média R$ 2.000/mês + mídia",
       },
       {
-        modalidade: "Estrutura Híbrida (Ads + Site + GMN)",
-        indicadoPara: "Empresas que querem reduzir o CPL combinando anúncio + landing page rápida + Maps",
-        escopo: "Unificação completa da página de destino, mapa orgânico e campanhas pagas",
-        formato: "Projeto integrado",
+        modalidade: "Auditoria Técnica Pontual / Otimização GMN",
+        indicadoPara: "Quem precisa otimizar o perfil no Maps + site sem contratar mídia paga ainda",
+        escopo: "Otimização completa do Perfil da Empresa no Google + site incluso (para quem não tem)",
+        formato: "R$ 497 único (+ R$ 120 Placa NFC)",
       },
     ],
     criteriaTitle: "Por que contratar gestão barata sai caro no Google Ads",
@@ -220,36 +221,36 @@ const VARIANTS: Record<string, PricingVariantConfig> = {
     subheadline:
       "Entenda o que define o valor de um projeto web profissional para negócios locais e por que pagar por código próprio e SEO técnico evita retrabalho no Google Ads e no Maps.",
     directAnswer:
-      "O investimento para criar um site ou landing page profissional depende do escopo: uma landing page enxuta para Google Ads e WhatsApp tem investimento menor e implantação mais rápida; um site completo para negócio local inclui páginas por serviço, SEO Local com Schema.org e integração ao Google Meu Negócio. Não há aluguel mensal obrigatório: o domínio e a estrutura ficam em sua titularidade.",
-    ctaLabel: "Pedir Orçamento de Site no WhatsApp",
+      "Criação de site não é vendida aqui como agência tradicional cara: quando a empresa ainda não tem site, ele vai INCLUSO no mesmo pagamento único de R$ 497 da Otimização do Perfil da Empresa no Google. Já quem contrata a Gestão Mensal de Google Ads (a partir de R$ 997/mês; oficinas a partir de R$ 1.500/mês) ganha o site/landing page profissional e uma Placa NFC de avaliações DE BRINDE.",
+    ctaLabel: "Solicitar proposta com Site Incluso / Brinde",
     waMessage:
-      "Olá, Leonardo! Li o guia sobre quanto custa criar um site profissional e gostaria de um orçamento para o meu negócio.",
-    serviceName: "Desenvolvimento de Sites e Landing Pages de Conversão",
-    tableTitle: "Comparativo de formatos e custos recorrentes reais",
+      "Olá, Leonardo! Vi como funciona o site incluso no pacote de R$ 497 / brinde no Google Ads e quero conversar sobre o meu negócio.",
+    serviceName: "Site Integrado ao Perfil no Google e Google Ads",
+    tableTitle: "Como você recebe seu site ou landing page profissional",
     rows: [
       {
-        modalidade: "Landing Page de Conversão (Google Ads)",
-        indicadoPara: "Campanhas pagas de um serviço ou especialidade com foco máximo em WhatsApp",
-        escopo: "Copy persuasiva, dobra de impacto, prova social, FAQ anti-curiosos, botões WhatsApp rastreados e velocidade mobile",
-        formato: "Investimento único por projeto",
+        modalidade: "Site Incluso no Pacote Perfil Google (GMN)",
+        indicadoPara: "Empresas que ainda não possuem site e precisam otimizar seu perfil no Maps",
+        escopo: "Otimização completa do Perfil da Empresa no Google + site profissional rápido no mesmo pacote",
+        formato: "R$ 497 pagamento único (tudo incluso)",
       },
       {
-        modalidade: "Site Profissional com SEO Local",
-        indicadoPara: "Clínicas, escritórios e empresas que querem ranquear no Google e fortalecer o Google Maps",
-        escopo: "Arquitetura multi-seção/páginas, Schema.org (Organization/Service/FAQ), NAP consistente e blocos AEO",
-        formato: "Investimento único por projeto",
+        modalidade: "Site / Landing Page de BRINDE no Google Ads",
+        indicadoPara: "Oficinas mecânicas e empresas contratando Gestão Mensal de Google Ads",
+        escopo: "Gestão mensal de Google Ads + site/landing page de conversão de brinde + Placa NFC de avaliações de brinde",
+        formato: "De brinde na gestão (a partir de R$ 997/mês)",
       },
       {
-        modalidade: "Tripé Completo (Site + GMN + Ads)",
-        indicadoPara: "Quem quer delegar toda a engrenagem de aquisição orgânica e paga ao mesmo especialista",
-        escopo: "Site/LP de conversão + Otimização dos 6 pilares do Google Meu Negócio + estruturação de Google Ads",
-        formato: "Pacote integrado sob escopo",
+        modalidade: "Placa NFC de Avaliações por Aproximação",
+        indicadoPara: "Acelerar avaliações 5 estrelas reais no balcão junto com o pacote de R$ 497",
+        escopo: "Placa NFC configurada para o link oficial de avaliação da empresa no Google",
+        formato: "R$ 120 no pacote único (ou grátis no Ads)",
       },
       {
-        modalidade: "Custos fixos após o site pronto",
-        indicadoPara: "Manter domínio `.com.br` e servidor online em nome da própria empresa",
-        escopo: "Registro.br (anual baixo custo) + hospedagem simples ou estática em sua conta direta",
-        formato: "Pago direto por você, sem ágio",
+        modalidade: "Custos fixos após o site no ar",
+        indicadoPara: "Manter domínio `.com.br` em nome da própria empresa",
+        escopo: "Registro.br em sua titularidade direta, sem aluguel preso em agência",
+        formato: "Sem mensalidade de site",
       },
     ],
     criteriaTitle: "O que torna um site barato extremamente caro depois",
@@ -325,6 +326,12 @@ export default function AeoPricingGuideLanding() {
       },
       areaServed: { "@type": "Country", name: "Brasil" },
       serviceType: config.serviceName,
+      offers: {
+        "@type": "AggregateOffer",
+        lowPrice: config.canonicalPath.includes("google-ads") ? "997.00" : "497.00",
+        highPrice: config.canonicalPath.includes("google-ads") ? "2000.00" : "500.00",
+        priceCurrency: "BRL",
+      },
     },
     {
       "@context": "https://schema.org",
@@ -415,6 +422,9 @@ export default function AeoPricingGuideLanding() {
               <p className="text-sm sm:text-base text-text leading-relaxed">
                 {config.directAnswer}
               </p>
+            </div>
+            <div className="mt-6 flex justify-center">
+              <CopyPhoneButton />
             </div>
 
             <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">

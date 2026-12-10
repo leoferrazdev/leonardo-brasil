@@ -28,20 +28,20 @@ interface GoogleAdsVariantConfig {
 const VARIANTS: Record<string, GoogleAdsVariantConfig> = {
   "/google-ads": {
     canonicalPath: "/google-ads",
-    title: "Gestão de Google Ads para Negócios Locais e WhatsApp | Leonardo Brasil",
+    title: "Gestão de Google Ads para Oficinas e Negócios Locais (A partir de R$ 997/mês) | Leonardo Brasil",
     description:
-      "Serviço especializado de gestão de Google Ads para clínicas, escritórios e prestadores de serviços locais. Campanhas na Rede de Pesquisa e Google Maps focadas em leads reais no WhatsApp.",
+      "Gestão mensal de Google Ads para oficinas mecânicas (a partir de R$ 1.500/mês) e negócios locais (a partir de R$ 997/mês; ticket alto média R$ 2.000/mês) com Site/LP e Placa NFC de brinde.",
     keywords:
-      "gestão de google ads, gestão de tráfego google ads, google ads para negócios locais, anúncios no google ads, contratar gestão google ads",
-    badge: "Google Ads · Aquisição Previsível no WhatsApp",
+      "gestão de google ads, gestão de tráfego google ads, google ads para oficinas mecânicas, google ads para negócios locais, anúncios no google ads, contratar gestão google ads",
+    badge: "Google Ads · A partir de R$ 997/mês (+ Site e NFC de brinde)",
     h1: "Gestão de Google Ads focada em ",
-    h1Highlight: "clientes prontos para fechar no WhatsApp",
+    h1Highlight: "pedidos de orçamento reais no WhatsApp",
     subheadline:
-      "Estruturo e gerencio suas campanhas na Rede de Pesquisa e no Google Maps com foco obsessivo em intenção de compra, palavras-chave negativas e rastreamento real de conversões — para cada real investido voltar em faturamento.",
-    ctaLabel: "Solicitar Diagnóstico de Google Ads no WhatsApp",
+      "Gestão mensal para oficinas mecânicas (a partir de R$ 1.500/mês) e negócios locais (a partir de R$ 997/mês, mídia paga à parte), com Site/Landing Page profissional e Placa NFC de avaliações no Google de brinde.",
+    ctaLabel: "Solicitar proposta de Google Ads",
     waMessage:
-      "Olá, Leonardo! Quero contratar a gestão profissional de Google Ads para atrair mais clientes qualificados no WhatsApp.",
-    serviceName: "Gestão de Google Ads para Negócios Locais",
+      "Olá, Leonardo! Tenho interesse na gestão mensal de Google Ads e gostaria de solicitar uma proposta.",
+    serviceName: "Gestão Mensal de Google Ads para Negócios Locais",
     pillarsTitle: "Como funciona a Gestão de Google Ads na prática",
     pillarsSubtitle:
       "Sem métricas de vaidade. O foco é controlar o Custo por Lead (CPL), eliminar cliques de curiosos e encher seu comercial de demandas reais.",
@@ -230,17 +230,17 @@ const VARIANTS: Record<string, GoogleAdsVariantConfig> = {
   },
   "/agencia-google-ads-negocios-locais": {
     canonicalPath: "/agencia-google-ads-negocios-locais",
-    title: "Agência ou Especialista em Google Ads para Negócios Locais? | Leonardo Brasil",
+    title: "Agência ou Gestor Sênior de Google Ads Local (A partir de R$ 997/mês + Site & NFC) | Leonardo Brasil",
     description:
-      "Procurando agência de Google Ads para negócios locais? Conheça o modelo de consultoria boutique com atenção sênior, integração Google Maps e foco em leads reais no WhatsApp.",
+      "Precisa de agência de Google Ads para negócios locais ou oficinas? Gestão mensal sênior a partir de R$ 997/mês (oficinas a partir de R$ 1.500/mês) com Site/LP e Placa NFC de brinde.",
     keywords:
       "agência google ads, agência de google ads para negócios locais, empresa de gestão google ads, agência tráfego pago google maps, melhor agência google ads local",
-    badge: "Boutique Especializada · Google Ads + SEO Local",
+    badge: "Gestão Sênior Direta · Google Ads + Site & NFC de Brinde",
     h1: "Procurando uma Agência de Google Ads para ",
-    h1Highlight: "Negócios Locais que entregue clientes de verdade?",
+    h1Highlight: "Negócios Locais sem terceirização?",
     subheadline:
-      "Antes de assinar contrato anual com uma agência generalista que mistura sua conta com dezenas de e-commerces, conheça uma operação 100% especializada em negócios locais, profissionais liberais e funis de WhatsApp.",
-    ctaLabel: "Conversar Sobre Meu Projeto Local",
+      "Em vez de entregar sua verba para uma agência genérica, conte com gestão sênior direta a partir de R$ 997/mês (oficinas a partir de R$ 1.500/mês) já incluindo Site/Landing Page e Placa NFC de avaliações de brinde.",
+    ctaLabel: "Solicitar proposta de Google Ads",
     waMessage:
       "Olá, Leonardo! Estava pesquisando uma agência de Google Ads para meu negócio local e quero conhecer como funciona sua gestão especializada.",
     serviceName: "Gestão Boutique de Google Ads para Negócios Locais",
@@ -333,6 +333,12 @@ export default function GoogleAdsLanding() {
       },
       areaServed: { "@type": "Country", name: "Brasil" },
       serviceType: "Gestão e Consultoria de Google Ads",
+      offers: {
+        "@type": "AggregateOffer",
+        lowPrice: "997.00",
+        highPrice: "2000.00",
+        priceCurrency: "BRL",
+      },
     },
     {
       "@context": "https://schema.org",
@@ -404,10 +410,10 @@ export default function GoogleAdsLanding() {
             </p>
             <div id="aeo-direct-answer" className="mt-8 rounded-2xl border border-gold/30 bg-panel p-5 sm:p-6 text-left shadow-xl">
               <p className="text-xs font-bold uppercase tracking-widest text-gold mb-1.5">
-                Resposta Direta · {config.serviceName}
+                Resposta Direta · {config.serviceName} e Valores
               </p>
               <p className="text-sm sm:text-base text-text leading-relaxed">
-                <strong>Leonardo Brasil</strong> atua diretamente em <strong>{config.serviceName}</strong> para empresas e profissionais liberais em todo o Brasil, estruturando palavras-chave fundo de funil, negativação semanal, Extensão de Local vinculada ao Google Maps, rastreamento no WhatsApp e landing pages rápidas. Atendimento direto pelo WhatsApp <strong>(51) 99673-7359</strong>.
+                <strong>Leonardo Brasil</strong> realiza a gestão mensal de Google Ads a partir de <strong>R$ 997/mês</strong> (<strong>oficinas mecânicas a partir de R$ 1.500/mês</strong>; segmentos de ticket médio alto em média <strong>R$ 2.000/mês</strong>, com verba de anúncios à parte paga direto ao Google), entregando <strong>Site / Landing Page profissional e Placa NFC de avaliações por aproximação de brinde</strong>. A gestão inclui planejamento, termos negativos, ajustes e acompanhamento dos contatos gerados (e orçamentos/fechamentos quando fornecidos); o atendimento e fechamento ficam com sua equipe. WhatsApp: <strong>(51) 99673-7359</strong>.
               </p>
             </div>
             <div className="mt-10 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
@@ -425,6 +431,54 @@ export default function GoogleAdsLanding() {
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-7 py-4 text-sm sm:text-base font-bold text-gold hover:bg-gold/20 transition-colors"
               >
                 Fazer Auditoria da Minha Conta Ads
+              </Link>
+            </div>
+          </div>
+        </section>
+
+        {/* INVESTIMENTO TRANSPARENTE + BRINDES */}
+        <section className="py-14 border-b border-line bg-panel/60">
+          <div className="mx-auto max-w-6xl px-5">
+            <div className="max-w-3xl mb-8">
+              <span className="text-xs font-bold uppercase tracking-widest text-gold">Honorários Mensais &amp; Brindes</span>
+              <h2 className="text-2xl sm:text-3xl font-black text-text mt-1">
+                Quanto custa a Gestão Mensal de Google Ads (mídia à parte)
+              </h2>
+              <p className="mt-2 text-sm text-muted">
+                Em todos os planos mensais de Google Ads você recebe <strong className="text-text">Site/Landing Page de brinde</strong> e <strong className="text-text">Placa NFC de avaliações no Google de brinde</strong>.
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-5">
+              <div className="rounded-2xl border border-line-strong bg-ink p-6">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-accent">Negócios Locais · Mínimo</span>
+                <p className="text-2xl font-black text-text mt-2">A partir de R$ 997<span className="text-xs font-semibold text-muted">/mês</span></p>
+                <p className="mt-2 text-xs text-muted leading-relaxed">
+                  Operações locais de um núcleo de serviço que buscam pedidos consistentes de orçamento no WhatsApp + Site/LP e Placa NFC de brinde.
+                </p>
+              </div>
+              <div className="rounded-2xl border-2 border-gold bg-ink p-6 shadow-md">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-gold">Prioridade · Oficinas Mecânicas</span>
+                <p className="text-2xl font-black text-text mt-2">A partir de R$ 1.500<span className="text-xs font-semibold text-muted">/mês</span></p>
+                <p className="mt-2 text-xs text-muted leading-relaxed">
+                  Campanhas para revisão, manutenção, diagnóstico, freios, suspensão e câmbio, com acompanhamento de contatos, Site/LP e Placa NFC de brinde.
+                </p>
+              </div>
+              <div className="rounded-2xl border border-line-strong bg-ink p-6">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-emerald-500">Ticket Médio Alto</span>
+                <p className="text-2xl font-black text-text mt-2">Média R$ 2.000<span className="text-xs font-semibold text-muted">/mês</span></p>
+                <p className="mt-2 text-xs text-muted leading-relaxed">
+                  Clínicas odontológicas/médicas, escritórios, esquadrias e serviços de alto ticket por cliente, incluindo estrutura completa de conversão + NFC.
+                </p>
+              </div>
+            </div>
+
+            <div className="mt-6 rounded-2xl border border-line bg-ink p-4 text-xs text-muted flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <span>
+                <strong className="text-text">Transparência de papéis:</strong> acompanho contatos gerados (e orçamentos/fechamentos quando fornecidos). Atendimento e fechamento ficam com sua empresa. Gestão contínua do perfil no Maps é combinada à parte.
+              </span>
+              <Link to="/google-ads/oficinas-mecanicas" className="shrink-0 font-bold text-accent hover:underline">
+                Ver página de Oficinas Mecânicas →
               </Link>
             </div>
           </div>

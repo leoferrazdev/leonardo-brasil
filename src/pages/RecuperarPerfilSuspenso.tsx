@@ -2,9 +2,10 @@ import React, { useEffect, useState } from "react";
 import { Link } from "../lib/local-router";
 import { SeoHead } from "../components/SeoHead";
 import { Footer } from "../components/Footer";
+import { CopyPhoneButton } from "../components/CopyPhoneButton";
 
 const WHATSAPP_NUMBER = "5551996737359";
-const WA_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Olá, Leonardo! Meu perfil no Google Meu Negócio foi suspenso/desativado. Preciso de ajuda para recuperar minha ficha.")}`;
+const WA_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Olá, Leonardo! O Perfil da Empresa no Google foi suspenso e gostaria de solicitar uma análise.")}`;
 
 const WhatsApp = ({ className = "" }: { className?: string }) => (
   <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
@@ -104,6 +105,31 @@ export default function RecuperarPerfilSuspenso() {
     window.scrollTo(0, 0);
   }, []);
 
+  const schemaWebPage = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://leobrasil.com.br/recuperar-perfil-suspenso-google#webpage",
+    url: "https://leobrasil.com.br/recuperar-perfil-suspenso-google",
+    name: "Recuperação de Perfil Suspenso no Perfil da Empresa no Google (Google Maps)",
+    speakable: {
+      "@type": "SpeakableSpecification",
+      cssSelector: ["#aeo-direct-answer", "h1"]
+    }
+  };
+
+  const schemaHowTo = {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    name: "Como recuperar um Perfil da Empresa no Google suspenso",
+    description: "Análise técnica da suspensão, adequação cadastral, montagem do dossiê documental e apoio na solicitação de revisão ao Google.",
+    step: ETAPAS.map((etapa, idx) => ({
+      "@type": "HowToStep",
+      position: idx + 1,
+      name: etapa.titulo,
+      text: etapa.desc
+    }))
+  };
+
   const schemaFaq = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -120,15 +146,14 @@ export default function RecuperarPerfilSuspenso() {
   const schemaService = {
     "@context": "https://schema.org",
     "@type": "Service",
-    serviceType: "Recuperação de Perfil Suspenso no Google Meu Negócio",
+    serviceType: "Recuperação de Perfil Suspenso no Perfil da Empresa no Google (antigo Google Meu Negócio)",
     provider: {
-      "@type": "Person",
+      "@type": "Organization",
+      "@id": "https://leobrasil.com.br/#organization",
       name: "Leonardo Brasil",
-      jobTitle: "Especialista em Google Meu Negócio",
-      url: "https://leobrasil.com.br"
     },
     areaServed: "BR",
-    description: "Serviço especializado de auditoria, ajuste de diretrizes e contestação técnica para reativação de fichas e perfis suspensos no Google Maps.",
+    description: "Análise técnica da suspensão, orientação de correções e documentação e apoio na solicitação de revisão para empresas e clínicas (odontológicas e psicológicas) no Google Maps.",
     offers: {
       "@type": "Offer",
       price: "500.00",
@@ -139,10 +164,10 @@ export default function RecuperarPerfilSuspenso() {
   return (
     <div className="min-h-screen bg-ink text-text font-sans selection:bg-accent selection:text-white">
       <SeoHead
-        title="Recuperação de Perfil Suspenso no Google Meu Negócio | Leonardo Brasil"
-        description="Perfil da Empresa no Google suspenso ou desativado? Recupere sua ficha no Google Maps com auditoria técnica, adequação de diretrizes e contestação oficial."
+        title="Recuperar Perfil Suspenso no Google Maps (Perfil da Empresa no Google) | Leonardo Brasil"
+        description="Perfil da Empresa no Google (antigo Google Meu Negócio) suspenso ou desativado? Solicite análise técnica da suspensão, adequação documental e apoio na revisão."
         canonicalUrl="https://leobrasil.com.br/recuperar-perfil-suspenso-google"
-        schema={[schemaFaq, schemaService]}
+        schema={[schemaWebPage, schemaHowTo, schemaFaq, schemaService]}
       />
 
       {/* HEADER */}
@@ -178,30 +203,30 @@ export default function RecuperarPerfilSuspenso() {
               Serviço Especializado de Desbloqueio e Reativação
             </span>
             <h1 className="text-4xl sm:text-6xl font-black tracking-tight leading-[1.08] text-text">
-              Perfil no Google <span className="text-red-400">Suspenso ou Desativado</span>?<br />
-              Recupere suas ligações e clientes locais.
+              Perfil da Empresa no Google <span className="text-red-500">Suspenso ou Desativado</span>?
             </h1>
             <p className="mt-6 text-base sm:text-xl text-muted leading-relaxed max-w-2xl mx-auto">
-              Quando sua ficha sai do ar, você some do Google Maps e perde vendas todos os dias. Eu realizo a análise técnica das diretrizes violadas, monto o dossiê probatório oficial e protocolo a contestação para restaurar seu perfil.
+              Quando a ficha do antigo Google Meu Negócio sai do ar, sua empresa ou clínica some do Google Maps. O atendimento começa pela análise técnica da suspensão, com orientação sobre correções, documentação e apoio na solicitação de revisão ao suporte.
             </p>
             <div id="aeo-direct-answer" className="mt-8 rounded-2xl border border-red-500/30 bg-panel p-5 text-left max-w-2xl mx-auto shadow-lg">
               <p className="text-xs font-bold uppercase tracking-widest text-gold mb-1.5">
-                Resposta Direta · Serviço Pontual de Desbloqueio
+                Resposta Direta · Serviço Pontual por Caso (R$ 500)
               </p>
               <p className="text-sm text-text leading-relaxed">
-                <strong>Resolução completa de perfil suspenso ou restrito por R$ 500,00</strong> (investimento único, sem mensalidade nem fidelidade), com auditoria prévia das diretrizes e protocolo oficial conduzido diretamente pelo WhatsApp <strong>(51) 99673-7359</strong>.
+                A recuperação de Perfil da Empresa no Google suspenso ou restrito tem investimento pontual de <strong>R$ 500,00</strong> por caso (sem mensalidade), conduzida por <strong>Leonardo Brasil</strong> pelo WhatsApp <strong>(51) 99673-7359</strong>. Inclui análise da suspensão, orientação cadastral/documental (CNPJ, fachada, comprovantes) e apoio na solicitação de revisão — com transparência de que <strong>o Google decide sobre a reativação</strong>. Atuação prática em empresas locais e clínicas da área odontológica e psicológica (com sigilo total).
               </p>
             </div>
-            <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <div className="mt-8 flex flex-col sm:flex-row flex-wrap items-center justify-center gap-4">
               <a
                 href={WA_LINK}
                 target="_blank"
                 rel="noreferrer"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-accent text-white font-black text-base px-8 py-4 rounded-full hover:bg-accent-600 transition-all shadow-xl shadow-accent/25 hover:scale-105 active:scale-95"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-red-600 text-white font-black text-base px-8 py-4 rounded-full hover:bg-red-500 transition-all shadow-xl shadow-red-600/25 hover:scale-105 active:scale-95"
               >
                 <WhatsApp className="w-5 h-5" />
-                Falar com Leonardo para Recuperar meu Perfil
+                Solicitar análise da suspensão
               </a>
+              <CopyPhoneButton className="w-full sm:w-auto py-4" />
               <a
                 href="#processo"
                 className="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-line-strong px-7 py-4 text-base font-semibold text-text hover:bg-panel transition-colors rounded-full"
