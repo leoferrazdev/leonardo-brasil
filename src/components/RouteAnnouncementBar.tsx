@@ -3,6 +3,7 @@ import { AnnouncementBar } from "./AnnouncementBar";
 
 const ROUTES_WITHOUT_ANNOUNCEMENT = new Set([
   "/porto-alegre-digital",
+  "/brandbook",
 ]);
 
 export function shouldHideAnnouncement(pathname: string): boolean {

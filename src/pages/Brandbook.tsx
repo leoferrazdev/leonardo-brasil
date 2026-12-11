@@ -1,508 +1,149 @@
-import { useState, useEffect } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { ArrowDown, ArrowRight, Check, Copy, Download, ExternalLink, Globe, MapPin, Menu, MessageCircle, MousePointer2, Search, ShieldCheck, X } from "lucide-react";
 import { Link } from "../lib/local-router";
+import { BrandLogo } from "../components/BrandLogo";
 import { SeoHead } from "../components/SeoHead";
-
-// Ícones minimalistas nativos SVG
-const Check = ({ size = 24, className = "" }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M20 6 9 17l-5-5" /></svg>
-);
-const Copy = ({ size = 24, className = "" }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
-);
-const ChevronRight = ({ size = 24, className = "" }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="m9 18 6-6-6-6"/></svg>
-);
-const Menu = ({ size = 24, className = "" }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
-);
-const X = ({ size = 24, className = "" }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-);
-const Target = ({ size = 24, className = "" }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
-);
-const MapPin = ({ size = 24, className = "" }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-);
-const Briefcase = ({ size = 24, className = "" }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-);
-
-// Logo Nativo do Header
-const LogoIcon = ({ size = 32, className = "" }) => (
-  <span className={`grid place-items-center rounded-lg border border-accent/30 shrink-0 ${className}`} style={{ width: size, height: size, backgroundColor: "rgba(59,130,246,0.15)" }}>
-    <svg viewBox="0 0 48 48" className="w-[56%] h-[56%]" fill="none">
-      <rect x="6" y="9" width="36" height="9" rx="4" fill="#3b82f6" opacity="0.4" />
-      <rect x="13" y="21" width="22" height="9" rx="4" fill="#3b82f6" opacity="0.7" />
-      <rect x="20" y="33" width="8" height="9" rx="4" fill="#60a5fa" />
-    </svg>
-  </span>
-);
-
-function ColorSwatch({ colorClass, name, hex, description }: { colorClass: string, name: string, hex: string, description: string }) {
-  const [copied, setCopied] = useState(false);
-
-  const handleCopy = () => {
-    navigator.clipboard.writeText(hex);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
-  };
-
-  return (
-    <div 
-      className="group cursor-pointer rounded-2xl border border-line bg-ink p-4 transition-all hover:border-accent/40"
-      onClick={handleCopy}
-    >
-      <div 
-        className={`mb-4 h-32 w-full rounded-xl shadow-inner transition-transform group-hover:scale-[0.98] ${colorClass}`} 
-      />
-      <div className="flex items-center justify-between">
-        <div>
-          <h4 className="font-bold text-text">{name}</h4>
-          <p className="text-xs text-muted mt-0.5">{description}</p>
-        </div>
-        <div className="flex h-8 w-8 items-center justify-center rounded-full bg-panel text-muted transition-colors group-hover:bg-accent group-hover:text-white">
-          {copied ? <Check size={14} /> : <Copy size={14} />}
-        </div>
-      </div>
-      <div className="mt-3 flex items-center justify-between border-t border-line pt-3 font-mono text-xs text-muted">
-        <span>HEX</span>
-        <span className="text-text">{hex}</span>
-      </div>
-    </div>
-  );
-}
+import { contrastRatio } from "../lib/brand-contrast";
+import brand from "../../public/brand/tokens.json";
 
 const SECTIONS = [
-  { id: "visao-geral", label: "Visão Geral" },
-  { id: "sobre-negocio", label: "Sobre o Negócio" },
-  { id: "logo", label: "Sistema de Logo" },
-  { id: "cores", label: "Paleta de Cores" },
-  { id: "tipografia", label: "Tipografia" },
-  { id: "tom-de-voz", label: "Tom de Voz" },
-  { id: "icp-regioes", label: "ICP & Regiões" },
-];
+  ["essencia", "A essência"], ["marca", "A marca"], ["cores", "Cores & contraste"],
+  ["tipografia", "Tipografia"], ["linguagem-visual", "Linguagem visual"], ["voz", "Voz & mensagem"],
+  ["aplicacoes", "Em aplicação"], ["arquivos", "Arquivos & governança"],
+] as const;
+const PALETTE = [
+  { key: "blue", name: "Azul direção", use: "Ação, links e reconhecimento", className: "bg-accent text-white" },
+  { key: "graphite", name: "Grafite", use: "Texto, assinatura e contraste", className: "bg-[#182230] text-white" },
+  { key: "white", name: "Branco", use: "Espaço e clareza", className: "bg-white text-text" },
+  { key: "canvas", name: "Névoa", use: "Superfícies de apoio", className: "bg-panel text-text" },
+  { key: "blueLight", name: "Azul suave", use: "Ênfase sem ruído", className: "bg-[#dbeafe] text-text" },
+  { key: "slate", name: "Ardósia", use: "Texto secundário e legendas", className: "bg-[#526075] text-white" },
+] as const;
+const focus = "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-600";
+const button = `inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-colors ${focus}`;
 
-const businessResources = [
-  {
-    title: "Presença digital",
-    description: "Criação de site profissional e otimização do Google Meu Negócio para que o negócio apareça quando os clientes procuram.",
-  },
-  {
-    title: "Aquisição de clientes",
-    description: "Gestão de anúncios e tráfego pago direcionado ao público certo, com orçamento eficiente e sem desperdício.",
-  },
-  {
-    title: "Conversão no WhatsApp",
-    description: "Organização do atendimento via WhatsApp com CRM próprio para acompanhar cada lead desde o primeiro contato até o fechamento.",
-  },
-  {
-    title: "Escala com IA e processos",
-    description: "Implementação de automações, rotinas e inteligência artificial para o funil de vendas funcionar de forma consistente e autônoma.",
-  },
-  {
-    title: "Diagnóstico gratuito",
-    description: "Análise personalizada via WhatsApp para identificar onde o negócio está perdendo vendas e quanto faturamento está sendo desperdiçado.",
-  },
-];
-
-const targetClients = [
-  "Donos de negócios locais que têm qualidade no serviço, mas não conseguem atrair clientes de forma consistente por falta de presença digital.",
-  "Empreendedores que dependem exclusivamente de indicações e não aparecem nos resultados do Google quando potenciais clientes procuram seus serviços.",
-  "Profissionais que investem em anúncios, mas não veem retorno porque não têm uma estrutura de conversão organizada após o clique.",
-  "Negócios locais com o WhatsApp cheio de orçamentos sem resposta e leads perdidos por falta de follow-up sistemático.",
-  "Pequenos empresários que querem escalar as vendas sem depender de memória ou esforço manual diário para gerenciar o processo comercial.",
-];
+function Section({ id, number, title, intro, children }: { id: string; number: string; title: string; intro: string; children: ReactNode }) {
+  return <section id={id} aria-labelledby={`${id}-title`} className="scroll-mt-24 border-t border-line py-16 md:py-24">
+    <div className="mb-10 grid gap-5 md:grid-cols-[64px_1fr]"><span className="pt-2 font-mono text-sm text-accent">{number} /</span>
+      <div><h2 id={`${id}-title`} className="text-3xl font-semibold tracking-tight md:text-4xl">{title}</h2><p className="mt-4 max-w-2xl leading-relaxed text-muted">{intro}</p></div>
+    </div>{children}
+  </section>;
+}
+function ColorSwatch({ item, onCopy }: { item: typeof PALETTE[number]; onCopy: (value: string) => void }) {
+  const hex = brand.colors[item.key];
+  return <button type="button" onClick={() => onCopy(hex)} aria-label={`Copiar ${item.name}: ${hex}`} className={`overflow-hidden rounded-2xl border border-line text-left transition-shadow hover:shadow-md ${focus}`}>
+    <span className={`flex h-32 items-end justify-between p-5 ${item.className}`}><span className="font-mono text-sm">{hex.toUpperCase()}</span><Copy size={16} aria-hidden="true" /></span>
+    <span className="block bg-white p-5"><strong className="block text-sm font-semibold">{item.name}</strong><span className="mt-1 block text-xs leading-relaxed text-muted">{item.use}</span></span>
+  </button>;
+}
+function SearchIllustration() {
+  return <div className="relative mx-auto w-full max-w-lg" aria-label="Ilustração conceitual de busca local, sem interface ou dados reais" role="img">
+    <div className="relative overflow-hidden rounded-[28px] border border-[#d7e1f1] bg-[#edf2fa] p-6 sm:p-9">
+      <svg className="absolute inset-0 h-full w-full text-[#d1dced]" viewBox="0 0 480 420" fill="none" aria-hidden="true"><path d="M-50 85h630M-50 205h630M-50 325h630M95-50v560M245-50v560M395-50v560" stroke="currentColor" strokeWidth="18"/><path d="M-50 85h630M-50 205h630M-50 325h630M95-50v560M245-50v560M395-50v560" stroke="white" strokeWidth="12"/><path d="M95 420V205h150v-90h150" stroke="#2563eb" strokeWidth="3" strokeDasharray="6 8"/></svg>
+      <div className="relative rounded-xl bg-white p-4 shadow-sm"><div className="flex items-center gap-3 text-sm text-muted"><Search size={18} className="text-accent"/> Um serviço. Perto de você.</div></div>
+      <div className="relative my-9 flex justify-center"><div className="rounded-[22px] bg-accent p-5 shadow-xl shadow-accent/20"><BrandLogo symbolOnly inverse className="h-16 w-16" /></div></div>
+      <div className="relative rounded-2xl border border-line bg-white p-5 shadow-sm"><div className="flex items-center gap-3"><span className="rounded-xl bg-panel p-3"><MapPin size={22} className="text-accent"/></span><div><p className="text-sm font-semibold">Sua empresa, bem apresentada.</p><p className="mt-1 text-xs text-muted">Informação clara. Próximo passo simples.</p></div></div><div className="mt-5 flex items-center justify-between border-t border-line pt-4 text-xs"><span className="text-muted">Da busca à conversa</span><ArrowRight className="text-accent" size={18}/></div></div>
+    </div><p className="mt-3 text-right text-[10px] font-medium uppercase tracking-[0.16em] text-muted">Ilustração própria · sem dados de clientes</p>
+  </div>;
+}
 
 export default function Brandbook() {
-  const [activeSection, setActiveSection] = useState("visao-geral");
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-
+  const [active, setActive] = useState<string>("essencia");
+  const [menuOpen, setMenuOpen] = useState(false);
+  const [notice, setNotice] = useState("");
+  const timer = useRef<ReturnType<typeof setTimeout>>();
+  const menuButton = useRef<HTMLButtonElement>(null);
   useEffect(() => {
-    window.scrollTo(0, 0);
+    if (typeof IntersectionObserver === "undefined") return;
+    const observer = new IntersectionObserver((entries) => {
+      const visible = entries.find((entry) => entry.isIntersecting);
+      if (visible) setActive(visible.target.id);
+    }, { rootMargin: "-15% 0px -65% 0px" });
+    SECTIONS.forEach(([id]) => { const element = document.getElementById(id); if (element) observer.observe(element); });
+    return () => { observer.disconnect(); clearTimeout(timer.current); };
   }, []);
-
   useEffect(() => {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setActiveSection(entry.target.id);
-          }
-        });
-      },
-      { rootMargin: "-20% 0px -80% 0px" }
-    );
-
-    SECTIONS.forEach(({ id }) => {
-      const element = document.getElementById(id);
-      if (element) observer.observe(element);
-    });
-
-    return () => observer.disconnect();
-  }, []);
-
-  const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      const y = element.getBoundingClientRect().top + window.scrollY - 100;
-      window.scrollTo({ top: y, behavior: "smooth" });
-    }
-    setIsMobileMenuOpen(false);
-  };
-
-  return (
-    <div className="min-h-screen bg-ink text-text font-sans selection:bg-accent/30 flex overflow-x-hidden transform">
-      <SeoHead 
-        title="Brandbook & Guia de Estilo | Leonardo Brasil" 
-        description="Manual oficial de identidade visual, diretrizes de marca e tom de voz da marca Leonardo Brasil."
-        canonicalUrl="https://leobrasil.com.br/brandbook"
-      />
-
-      {/* MOBILE HEADER */}
-      <div className="fixed top-0 left-0 right-0 z-50 flex h-16 items-center justify-between border-b border-line bg-ink/95 px-5 backdrop-blur-md lg:hidden">
-        <Link to="/" className="flex items-center gap-2">
-          <LogoIcon size={28} />
-          <span className="font-extrabold tracking-tight">Brandbook</span>
-        </Link>
-        <button 
-          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-          className="rounded-md p-2 text-muted hover:bg-panel hover:text-text"
-        >
-          {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
-        </button>
+    if (!menuOpen) return;
+    const close = (event: KeyboardEvent) => { if (event.key === "Escape") { setMenuOpen(false); menuButton.current?.focus(); } };
+    window.addEventListener("keydown", close);
+    return () => window.removeEventListener("keydown", close);
+  }, [menuOpen]);
+  async function copyColor(hex: string) {
+    clearTimeout(timer.current);
+    try { await navigator.clipboard.writeText(hex); setNotice(`${hex.toUpperCase()} copiado.`); }
+    catch { setNotice(`Não foi possível copiar. Selecione o código ${hex.toUpperCase()} no cartão.`); }
+    timer.current = setTimeout(() => setNotice(""), 6000);
+  }
+  return <div className="lb-brandbook min-h-screen bg-ink font-sans text-text selection:bg-[#dbeafe]">
+    <SeoHead title="Brandbook — Identidade e direção | Leonardo Brasil" description="Identidade visual e verbal de Leonardo Brasil: estratégia, marca, cores acessíveis, tipografia e aplicações para negócios locais." canonicalUrl="https://leobrasil.com.br/brandbook" ogImage="https://leobrasil.com.br/brand/brandbook-cover.png"/>
+    <a href="#conteudo-marca" className={`fixed left-4 top-4 z-[70] -translate-y-24 rounded-lg bg-accent p-3 text-white focus:translate-y-0 ${focus}`}>Pular para o conteúdo</a>
+    <header className="sticky top-0 z-50 border-b border-line bg-white/95 backdrop-blur-lg print:static">
+      <div className="mx-auto flex h-20 max-w-[1440px] items-center justify-between gap-4 px-5 md:px-10">
+        <Link to="/" aria-label="Leonardo Brasil — voltar ao site" className={focus}><BrandLogo className="h-auto w-[190px] sm:w-[218px]"/></Link>
+        <div className="flex items-center gap-5"><span className="hidden text-xs font-medium uppercase tracking-[0.16em] text-muted sm:block">Manual da marca / 2026</span><a href="#arquivos" className={`hidden items-center gap-2 border-l border-line pl-5 text-sm font-semibold text-accent sm:inline-flex ${focus}`}>Arquivos <Download size={16}/></a><button ref={menuButton} type="button" aria-label={menuOpen ? "Fechar índice" : "Abrir índice"} aria-expanded={menuOpen} aria-controls="indice-marca" onClick={() => setMenuOpen(!menuOpen)} className={`rounded-lg p-3 lg:hidden ${focus}`}>{menuOpen ? <X size={22}/> : <Menu size={22}/>}</button></div>
       </div>
-
-      {/* SIDEBAR NAVIGATION */}
-      <aside className={`fixed inset-y-0 left-0 z-40 w-64 border-r border-line bg-ink/90 backdrop-blur-xl transition-transform lg:translate-x-0 ${isMobileMenuOpen ? "translate-x-0" : "-translate-x-full"}`}>
-        <div className="flex h-full flex-col">
-          <div className="hidden h-24 items-center gap-3 px-8 lg:flex">
-            <Link to="/" className="flex items-center gap-2.5 font-extrabold tracking-tight text-lg">
-              <LogoIcon size={32} />
-              Leonardo Brasil
-            </Link>
-          </div>
-          
-          <div className="mt-20 flex-1 px-5 lg:mt-0 lg:px-6">
-            <p className="mb-4 px-2 text-xs font-bold uppercase tracking-wider text-muted">Índice</p>
-            <nav className="flex flex-col gap-1.5">
-              {SECTIONS.map((section) => (
-                <button
-                  key={section.id}
-                  onClick={() => scrollToSection(section.id)}
-                  className={`flex items-center justify-between rounded-lg px-3 py-2.5 text-sm font-semibold transition-colors ${activeSection === section.id ? "bg-accent/15 text-accent-400" : "text-muted hover:bg-panel hover:text-text"}`}
-                >
-                  {section.label}
-                  {activeSection === section.id && <ChevronRight size={16} />}
-                </button>
-              ))}
-            </nav>
-          </div>
-
-           <div className="border-t border-line p-5 lg:p-6 space-y-2">
-             <Link to="/calculadora" className="flex items-center justify-center gap-2 w-full rounded-md bg-panel px-4 py-2.5 text-sm font-bold text-accent-400 hover:bg-line transition-colors">
-                Calculadora Comercial
-             </Link>
-             <Link to="/cidades" className="flex items-center justify-center gap-2 w-full rounded-md bg-panel px-4 py-2.5 text-sm font-bold text-muted hover:text-text hover:bg-line transition-colors">
-                Regiões Atendidas
-             </Link>
-             <Link to="/" className="flex items-center justify-center gap-2 w-full rounded-md bg-panel px-4 py-2.5 text-sm font-bold hover:bg-line transition-colors">
-                Voltar ao site
-             </Link>
-           </div>
-        </div>
+    </header>
+    <div className="mx-auto grid max-w-[1440px] lg:grid-cols-[240px_minmax(0,1fr)]">
+      <aside id="indice-marca" className={`${menuOpen ? "block" : "hidden"} fixed inset-x-0 top-20 z-40 max-h-[calc(100dvh-5rem)] overflow-auto border-b border-line bg-white p-6 lg:sticky lg:top-20 lg:block lg:h-[calc(100dvh-5rem)] lg:border-b-0 lg:border-r lg:px-7 lg:py-12 print:hidden`}>
+        <p className="mb-6 text-[10px] font-semibold uppercase tracking-[0.2em] text-muted">Direção de marca · v{brand.version}</p>
+        <nav aria-label="Índice do brandbook" className="space-y-1">{SECTIONS.map(([id, label], index) => <a key={id} href={`#${id}`} aria-current={active === id ? "location" : undefined} onClick={() => { setMenuOpen(false); setActive(id); }} className={`flex min-h-11 items-center gap-3 rounded-lg px-3 py-3 text-sm ${active === id ? "bg-panel-2 font-semibold text-accent" : "text-muted hover:bg-panel hover:text-text"} ${focus}`}><span className="font-mono text-[10px]">0{index + 1}</span>{label}</a>)}</nav>
+        <div className="mt-12 border-t border-line pt-6"><p className="text-xs leading-relaxed text-muted">Uma marca pessoal.<br/>Uma direção clara.</p><Link to="/" className={`mt-5 inline-flex items-center gap-2 text-xs font-semibold ${focus}`}>Voltar ao site <ArrowRight size={14}/></Link></div>
       </aside>
-
-      {/* MAIN CONTENT */}
-      <main className="flex-1 min-w-0 px-5 pb-24 pt-24 lg:pl-72 lg:pr-12 lg:pt-20">
-        <div className="mx-auto max-w-4xl space-y-32">
-          
-          {/* HERO */}
-          <header>
-            <div className="inline-flex items-center gap-2 rounded-full border border-accent/20 bg-accent/10 px-3 py-1.5 text-xs font-bold text-accent-400 mb-6 tracking-wide uppercase">
-              Brandbook Oficial
-            </div>
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-black tracking-tight leading-[1.05] text-balance mb-6">
-              Identidade Visual<br/>& Tom de Voz
-            </h1>
-            <p className="text-lg text-muted leading-relaxed max-w-2xl">
-              Este manual documenta as diretrizes da marca Leonardo Brasil. Utilize estas referências para garantir consistência visual e verbal em todos os pontos de contato: site, anúncios, blog e redes sociais.
-            </p>
-          </header>
-
-          {/* VISÃO GERAL */}
-          <section id="visao-geral" className="scroll-mt-24 space-y-8">
-            <div>
-              <h2 className="text-3xl font-black mb-2 tracking-tight">Visão Geral</h2>
-              <p className="text-muted">Nosso posicionamento e a promessa principal.</p>
-            </div>
-
-            <div className="grid gap-6 sm:grid-cols-2">
-              <div className="rounded-2xl border border-line bg-panel p-8">
-                <h3 className="text-lg font-bold text-accent-400 mb-3">Nosso Propósito</h3>
-                <p className="text-sm leading-relaxed text-muted">
-                  Estruturar o processo comercial de <strong className="text-text">profissionais liberais e clínicos</strong> para gerar previsibilidade em vendas. Não vendemos "gestão de redes sociais"; vendemos infraestrutura e funis que transformam curiosos em clientes pagantes.
-                </p>
-              </div>
-              <div className="rounded-2xl border border-line bg-panel p-8">
-                <h3 className="text-lg font-bold text-accent-400 mb-3">Estética Premium</h3>
-                <p className="text-sm leading-relaxed text-muted">
-                  O visual reflete sofisticação técnica: fundos escuros (Dark Mode nativo), uso inteligente de espaços negativos, contrastes em azul elétrico e tipografia grotesca sem serifa (Sans) que passa a percepção de um parceiro tecnológico e estruturado.
-                </p>
-              </div>
-            </div>
-          </section>
-
-          {/* SOBRE O NEGÓCIO */}
-          <section id="sobre-negocio" className="scroll-mt-24 space-y-8">
-            <div>
-              <h2 className="text-3xl font-black mb-2 tracking-tight">Sobre o Negócio</h2>
-              <p className="text-muted">A estrutura comercial que sustenta a marca Leonardo Brasil.</p>
-            </div>
-
-            <div className="rounded-3xl border border-line bg-panel p-8 sm:p-10">
-              <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
-                <div className="space-y-5">
-                  <h3 className="text-2xl font-black tracking-tight text-text">Funil Comercial como método proprietário</h3>
-                  <p className="text-sm leading-relaxed text-muted">
-                    Leonardo Brasil é um consultor especializado em montar estruturas de vendas completas para negócios locais, cobrindo desde a presença no Google até o fechamento de vendas pelo WhatsApp.
-                  </p>
-                  <p className="text-sm leading-relaxed text-muted">
-                    O método, chamado <strong className="text-text">Funil Comercial</strong>, liga todas as camadas do processo comercial: presença, aquisição, conversão e escala, numa engrenagem integrada e funcional.
-                  </p>
-                  <p className="text-sm leading-relaxed text-muted">
-                    Ao contrário de agências tradicionais, Leonardo constrói e usa a própria estrutura que entrega, incluindo um <strong className="text-text">CRM desenvolvido por ele mesmo</strong>.
-                  </p>
-                </div>
-
-                <div className="rounded-2xl border border-accent/20 bg-accent/10 p-6">
-                  <span className="text-xs font-bold uppercase tracking-wider text-accent-400">Vantagem Competitiva</span>
-                  <p className="mt-4 text-sm leading-relaxed text-text">
-                    Leonardo Brasil não entrega dicas isoladas nem publicações nas redes sociais: monta a engrenagem comercial completa do negócio, usando o mesmo método e CRM que ele próprio utiliza, com acompanhamento direto e personalizado até o funil funcionar de verdade.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className="space-y-4">
-              <h3 className="text-xl font-bold tracking-tight text-text">Principais Recursos</h3>
-              <div className="grid gap-4 sm:grid-cols-2">
-                {businessResources.map((resource) => (
-                  <div key={resource.title} className="rounded-2xl border border-line bg-ink p-6">
-                    <h4 className="mb-2 text-sm font-bold text-accent-400">{resource.title}</h4>
-                    <p className="text-sm leading-relaxed text-muted">{resource.description}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div className="space-y-4">
-              <h3 className="text-xl font-bold tracking-tight text-text">Clientes-Alvo</h3>
-              <div className="grid gap-3">
-                {targetClients.map((client) => (
-                  <div key={client} className="flex items-start gap-3 rounded-2xl border border-line bg-panel p-5">
-                    <Check size={18} className="mt-0.5 shrink-0 text-accent-400" />
-                    <p className="text-sm leading-relaxed text-muted">{client}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </section>
-
-          {/* SISTEMA DE LOGO */}
-          <section id="logo" className="scroll-mt-24 space-y-8">
-            <div>
-              <h2 className="text-3xl font-black mb-2 tracking-tight">Sistema de Logo</h2>
-              <p className="text-muted">O ícone oficial da plataforma.</p>
-            </div>
-            
-            <div className="grid gap-6 sm:grid-cols-2">
-              <div className="rounded-3xl border border-line bg-panel p-12 flex flex-col items-center justify-center relative">
-                <div className="flex items-center gap-3">
-                  <LogoIcon size={48} />
-                  <span className="text-3xl font-extrabold tracking-tight">Leonardo Brasil</span>
-                </div>
-                <div className="absolute bottom-4 left-6 text-xs text-muted font-bold tracking-wider uppercase">Variação Completa</div>
-              </div>
-              <div className="rounded-3xl border border-line bg-ink p-12 flex flex-col items-center justify-center relative">
-                <LogoIcon size={80} />
-                <div className="absolute bottom-4 left-6 text-xs text-muted font-bold tracking-wider uppercase">Símbolo Isolado</div>
-              </div>
-            </div>
-          </section>
-
-          {/* PALETA DE CORES */}
-          <section id="cores" className="scroll-mt-24 space-y-8">
-            <div>
-              <h2 className="text-3xl font-black mb-2 tracking-tight">Paleta de Cores</h2>
-              <p className="text-muted">As variáveis tailwind oficiais que ditam o contraste do projeto.</p>
-            </div>
-            
-            <div className="grid gap-6 sm:grid-cols-2 md:grid-cols-3">
-              <ColorSwatch 
-                name="Accent Blue"
-                description="O botão CTA, links e destaques (accent-500)."
-                hex="#3b82f6"
-                colorClass="bg-blue-500"
-              />
-              <ColorSwatch 
-                name="Deep Ink"
-                description="O fundo escuro principal de todo o site (ink)."
-                hex="#0a0a0a"
-                colorClass="bg-[#0a0a0a]"
-              />
-              <ColorSwatch 
-                name="Surface Panel"
-                description="Elevado, cards e modais (panel)."
-                hex="#171717"
-                colorClass="bg-[#171717]"
-              />
-              <ColorSwatch 
-                name="Line Border"
-                description="Divisões e contornos sutis (line)."
-                hex="#262626"
-                colorClass="bg-[#262626]"
-              />
-              <ColorSwatch 
-                name="Text Primary"
-                description="Tipografia de leitura clara (text)."
-                hex="#fafafa"
-                colorClass="bg-[#fafafa]"
-              />
-              <ColorSwatch 
-                name="Muted Gray"
-                description="Apoios, parágrafos secundários (muted)."
-                hex="#a1a1aa"
-                colorClass="bg-[#a1a1aa]"
-              />
-            </div>
-          </section>
-
-          {/* TIPOGRAFIA */}
-          <section id="tipografia" className="scroll-mt-24 space-y-8">
-            <div>
-              <h2 className="text-3xl font-black mb-2 tracking-tight">Tipografia</h2>
-              <p className="text-muted">A família San-Serif para comunicação digital.</p>
-            </div>
-            
-            <div className="space-y-12 rounded-3xl border border-line bg-panel p-8 sm:p-12">
-              <div>
-                <div className="mb-6 flex items-baseline justify-between border-b border-line pb-3">
-                  <span className="text-sm font-bold uppercase tracking-widest text-accent-400">Headlines (System Sans / Inter)</span>
-                  <span className="text-xs text-muted">Pesos: Bold (700), Black (900)</span>
-                </div>
-                <div className="space-y-5">
-                  <div className="text-5xl font-black tracking-tight">O fim do boca-a-boca.</div>
-                  <div className="text-3xl font-bold tracking-tight">Venda previsível todo mês.</div>
-                </div>
-              </div>
-              
-              <div>
-                <div className="mb-6 flex items-baseline justify-between border-b border-line pb-3">
-                  <span className="text-sm font-bold uppercase tracking-widest text-accent-400">Corpo de Texto</span>
-                  <span className="text-xs text-muted">Pesos: Regular (400), Medium (500)</span>
-                </div>
-                <div className="space-y-4 max-w-2xl">
-                  <p className="text-base leading-relaxed text-text">
-                    Esta é a estrutura oficial para leitura de textos longos, artigos de blog e copys de persuasão. O espaçamento deve ser amplo para garantir o conforto ocular no fundo escuro.
-                  </p>
-                  <p className="text-sm leading-relaxed text-muted">
-                    Textos de apoio (Small), metadados de blog ou hints de formulários devem usar a cor Muted com tamanho de fonte reduzido, mantendo a hierarquia visual.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* TOM DE VOZ */}
-          <section id="tom-de-voz" className="scroll-mt-24 space-y-8">
-            <div>
-              <h2 className="text-3xl font-black mb-2 tracking-tight">Tom de Voz</h2>
-              <p className="text-muted">Como a marca Leonardo Brasil escreve e se comunica.</p>
-            </div>
-
-            <div className="grid gap-6 sm:grid-cols-2">
-              <div className="rounded-2xl border border-line bg-panel p-8">
-                <h3 className="text-lg font-bold text-text mb-4">✅ O que nós somos</h3>
-                <ul className="space-y-3 text-sm text-muted">
-                  <li className="flex items-start gap-3"><Check size={18} className="text-accent-400 shrink-0" /><strong>Consultivos:</strong> Explicamos o "porquê" antes do "como".</li>
-                  <li className="flex items-start gap-3"><Check size={18} className="text-accent-400 shrink-0" /><strong>Pragmáticos:</strong> Focamos em processos, não em motivação barata.</li>
-                  <li className="flex items-start gap-3"><Check size={18} className="text-accent-400 shrink-0" /><strong>Especialistas:</strong> Otimizamos resultados; não ficamos no achismo.</li>
-                </ul>
-              </div>
-              <div className="rounded-2xl border border-line bg-panel p-8">
-                <h3 className="text-lg font-bold text-text mb-4">❌ O que NÃO somos</h3>
-                <ul className="space-y-3 text-sm text-muted">
-                  <li className="flex items-start gap-3"><X size={18} className="text-red-400 shrink-0" /><strong>Gurus de Marketing:</strong> Sem promessas falsas de ficar rico rápido.</li>
-                  <li className="flex items-start gap-3"><X size={18} className="text-red-400 shrink-0" /><strong>Agência de Likes:</strong> Não vendemos vaidade, vendemos estrutura de conversão.</li>
-                  <li className="flex items-start gap-3"><X size={18} className="text-red-400 shrink-0" /><strong>Informais demais:</strong> Somos polidos, evitamos gírias de internet e excesso de emojis.</li>
-                </ul>
-              </div>
-            </div>
-          </section>
-
-          {/* ICP & REGIÕES */}
-          <section id="icp-regioes" className="scroll-mt-24 space-y-8">
-            <div>
-              <h2 className="text-3xl font-black mb-2 tracking-tight">ICP & Estratégia de Regiões</h2>
-              <p className="text-muted">O Perfil de Cliente Ideal.</p>
-            </div>
-
-            <div className="space-y-6">
-              <div className="grid gap-6 sm:grid-cols-2">
-                <div className="rounded-2xl border border-line bg-panel p-8">
-                  <div className="mb-4 h-12 w-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent-400">
-                    <Target size={24} />
-                  </div>
-                  <h3 className="text-xl font-bold text-text mb-3">O Cliente Ideal</h3>
-                  <p className="text-sm leading-relaxed text-muted mb-4">
-                    Negócios que atendem e recebem leads pelo WhatsApp, mas que sofrem com a dependência de indicações e desorganização no follow-up comercial.
-                  </p>
-                  <div className="flex flex-wrap gap-2.5">
-                    {['Nutricionistas', 'Psicólogas', 'Dentistas', 'Fisioterapeutas', 'Terapeutas', 'Massoterapeutas', 'Profissionais Liberais', 'Prestadores de Serviço', 'Autônomos', 'Comércio Local'].map((badge) => (
-                      <span key={badge} className="px-3 py-1.5 rounded-lg border border-line bg-ink text-xs font-semibold text-text">
-                        {badge}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-                
-                <div className="rounded-2xl border border-line bg-panel p-8">
-                  <div className="mb-4 h-12 w-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent-400">
-                    <MapPin size={24} />
-                  </div>
-                  <h3 className="text-xl font-bold text-text mb-3">Alvos Geográficos</h3>
-                  <p className="text-sm leading-relaxed text-muted">
-                    Para o tráfego orgânico programático (Multi-City SEO), o sistema prioriza o **Eixo Sul-Sudeste**, alvejando as 25 cidades chave onde o ticket médio das consultas particulares é mais alto e as operações são mais maduras.
-                  </p>
-                </div>
-              </div>
-
-              <div className="rounded-2xl border border-line bg-ink p-8">
-                <div className="mb-4 h-12 w-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent-400">
-                  <Briefcase size={24} />
-                </div>
-                <h3 className="text-xl font-bold text-text mb-4">A grande Dor do nosso ICP</h3>
-                <div className="grid gap-6 sm:grid-cols-3">
-                  <div className="space-y-2">
-                    <h4 className="font-bold text-text text-sm">Leads vazando</h4>
-                    <p className="text-xs text-muted leading-relaxed">Pessoas curiosas que não são convertidas em pacientes pagantes por falta de scripts no WhatsApp.</p>
-                  </div>
-                  <div className="space-y-2">
-                    <h4 className="font-bold text-text text-sm">Preço vs Valor</h4>
-                    <p className="text-xs text-muted leading-relaxed">O cliente briga por preço porque o site do profissional não transmite autoridade para uma consulta High-Ticket.</p>
-                  </div>
-                  <div className="space-y-2">
-                    <h4 className="font-bold text-text text-sm">Prisão da Agenda</h4>
-                    <p className="text-xs text-muted leading-relaxed">Falta de previsibilidade do faturamento; o cliente não sabe quantos pacientes fecharão no mês seguinte.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-
+      <main id="conteudo-marca" className="min-w-0 px-5 md:px-10 lg:px-12 xl:px-16">
+        <div className="grid items-center gap-12 py-16 md:py-24 xl:grid-cols-[1.05fr_1fr]">
+          <div><p className="mb-7 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-accent"><span className="h-1.5 w-1.5 rounded-full bg-accent"/> Identidade & direção</p><h1 className="text-[clamp(2.75rem,5vw,5.5rem)] font-semibold leading-[1.04] tracking-[-0.055em]">Presença que<br/>abre <span className="text-accent">caminho.</span></h1><p className="mt-7 max-w-md text-lg leading-relaxed text-muted">Clareza para ser encontrado.<br/>Estrutura para a próxima conversa.</p><a href="#essencia" className={`mt-9 inline-flex min-h-11 items-center gap-3 text-sm font-semibold ${focus}`}>Conheça a marca <ArrowDown size={17}/></a></div><SearchIllustration/>
         </div>
+        <div className="mb-16 flex flex-wrap gap-x-8 gap-y-3 border-y border-line py-5 text-xs font-medium text-muted"><span>Leonardo Brasil</span><span>Presença & aquisição no Google</span><span>Manual de identidade · Dezembro 2026</span></div>
+        <Section id="essencia" number="01" title="A essência." intro="Precisão técnica, explicada de um jeito próximo. Uma marca pessoal que conecta a busca pelo serviço ao contato com o negócio.">
+          <div className="rounded-3xl bg-[#182230] p-7 text-[#ffffff] md:p-10"><p className="mb-5 text-xs uppercase tracking-[0.18em] text-[#93c5fd]">Posicionamento</p><p className="max-w-3xl text-2xl font-medium leading-snug tracking-tight md:text-3xl">Sou Leonardo Brasil, especialista em presença e aquisição de clientes no Google para negócios locais.</p><p className="mt-6 max-w-2xl leading-relaxed text-[#c6d1e2]">Organizo o Perfil da Empresa, os anúncios e o caminho até o WhatsApp, com diagnóstico técnico, execução direta e acompanhamento do que acontece depois do clique.</p></div>
+          <div className="mt-8 grid gap-6 md:grid-cols-2"><div><h3 className="font-semibold">Sobre o negócio</h3><p className="mt-3 text-sm leading-relaxed text-muted">Atendimento direto comigo, do diagnóstico à execução. Criação, otimização e gestão do Perfil da Empresa no Google (antigo Google Meu Negócio), apoio à recuperação de perfis suspensos, Google Ads, sites e conversão no WhatsApp.</p></div><div><h3 className="font-semibold">Clientes-alvo</h3><p className="mt-3 text-sm leading-relaxed text-muted">Prestadores de serviços, comércios e profissionais liberais, incluindo médicos e advogados. Negócios que precisam apresentar melhor seu serviço, alcançar buscas relevantes e organizar o atendimento. A comunicação respeita as regras de cada profissão.</p></div></div>
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">{[["01", "Presença", "Informações consistentes no Perfil da Empresa e em um site claro."], ["02", "Aquisição", "Google Ads e busca local orientados à intenção de contratação."], ["03", "Conversão", "Caminho simples até o WhatsApp e acompanhamento dos contatos."], ["04", "Escala", "Decisões baseadas em dados e na capacidade real de atender."]].map(([n, title, text]) => <div key={n} className="border-t-2 border-accent pt-5"><span className="font-mono text-xs text-muted">{n}</span><h3 className="mt-4 font-semibold">{title}</h3><p className="mt-3 text-sm leading-relaxed text-muted">{text}</p></div>)}</div>
+          <p className="mt-8 text-sm leading-relaxed text-muted">O Funil Comercial organiza esses quatro pilares. A proposta é conectar presença digital e conversão no WhatsApp, com clareza sobre o escopo e sem garantir posição, volume de vendas ou reativação de perfis.</p>
+        </Section>
+        <Section id="marca" number="02" title="Um ponto. Uma direção." intro="O símbolo reúne a inicial L, um ponto de referência e um caminho aberto. Uma assinatura própria para um trabalho que começa na busca e continua na conversa.">
+          <div className="grid gap-4 sm:grid-cols-2"><div className="flex min-h-52 flex-col justify-between rounded-2xl border border-line bg-panel p-7"><BrandLogo className="my-10 h-auto w-full max-w-[322px]"/><span className="text-xs text-muted">Assinatura principal / fundo claro</span></div><div className="flex min-h-52 flex-col justify-between rounded-2xl bg-[#182230] p-7 text-[#ffffff]"><BrandLogo inverse className="my-10 h-auto w-full max-w-[322px]"/><span className="text-xs text-[#c6d1e2]">Assinatura reversa / fundo grafite</span></div><div className="flex min-h-52 items-center justify-center rounded-2xl border border-line bg-white p-8"><img src="/brand/logo-stacked-color.svg" alt="Assinatura vertical Leonardo Brasil" width="280" height="160" className="h-36 w-auto max-w-full"/></div><div className="flex min-h-52 flex-wrap items-center justify-center gap-6 rounded-2xl bg-[#edf2fa] p-8"><BrandLogo symbolOnly className="h-20 w-20"/><img src="/brand/symbol-graphite.svg" alt="Símbolo monocromático grafite" width="48" height="48" className="h-12 w-12"/><img src="/brand/avatar.svg" alt="Avatar azul com símbolo branco" width="72" height="72" className="h-[72px] w-[72px] rounded-2xl"/></div></div>
+          <div className="mt-8 grid gap-7 md:grid-cols-2"><div className="rounded-2xl border border-dashed border-accent/50 bg-panel p-7"><div className="border border-accent/30 p-6"><BrandLogo className="h-auto w-full max-w-[280px]"/></div><p className="mt-5 text-sm leading-relaxed text-muted"><strong className="text-text">Área de proteção: ¼ da altura do símbolo (x).</strong> Reserve esse espaço em todos os lados. Os arquivos incluem a margem; não corte o viewBox.</p></div><div><h3 className="font-semibold">Legibilidade antes de tudo</h3><ul className="mt-4 space-y-3 text-sm leading-relaxed text-muted"><li>Horizontal: mínimo de 180 px ou 40 mm.</li><li>Vertical: mínimo de 140 px ou 32 mm.</li><li>Símbolo: 24 px ou 8 mm; favicon próprio a partir de 16 px.</li><li>Em avatar, preserve a margem interna do arquivo.</li><li>Sobre fotos, use uma superfície sólida de apoio.</li></ul></div></div>
+          <div className="mt-8 rounded-2xl border border-line p-6"><h3 className="font-semibold">Usos que descaracterizam a marca</h3><div className="mt-5 grid gap-3 text-sm text-muted sm:grid-cols-2"><p>Não esticar, inclinar ou reorganizar.</p><p>Não adicionar brilho, sombra ou degradê.</p><p>Não substituir a tipografia do arquivo.</p><p>Não combinar com o G, pins ou selos do Google.</p></div></div>
+        </Section>
+        <Section id="cores" number="03" title="Clareza, com contraste." intro="Branco e névoa criam espaço. Grafite organiza a leitura. Azul indica o próximo passo. A familiaridade com ferramentas de busca vem da clareza, sem reproduzir a identidade do Google.">
+          <div className="grid grid-cols-2 gap-4 xl:grid-cols-3">{PALETTE.map((item) => <ColorSwatch key={item.key} item={item} onCopy={copyColor}/>)}</div>
+          <div className="mt-7 flex h-4 overflow-hidden rounded-full" aria-label="Distribuição orientativa: 70% superfícies claras, 20% grafite, 10% azul"><span className="w-[70%] border border-line bg-panel"/><span className="w-[20%] bg-[#182230]"/><span className="w-[10%] bg-accent"/></div><p className="mt-3 text-xs text-muted">Ritmo orientativo: 70% superfícies claras · 20% texto e grafite · 10% azul.</p>
+          <h3 className="mt-10 text-xl font-semibold tracking-tight">Combinações verificadas</h3><p className="mt-3 text-sm leading-relaxed text-muted">Contraste calculado por luminância sRGB. Estas combinações atendem ao mínimo AA de 4,5:1 para texto normal. A validação vale para os pares abaixo, sem transparência.</p>
+          <div className="mt-5 overflow-x-auto rounded-2xl border border-line"><table className="w-full min-w-[450px] text-left text-sm"><caption className="sr-only">Contraste das combinações de texto e fundo da marca</caption><thead className="bg-panel text-muted"><tr><th scope="col" className="px-5 py-4 font-medium">Aplicação</th><th scope="col" className="px-5 py-4 font-medium">Razão</th><th scope="col" className="px-5 py-4 font-medium">Texto normal</th></tr></thead><tbody>{brand.contrastPairs.map((pair) => {
+            const ratio = contrastRatio(brand.colors[pair.foreground as keyof typeof brand.colors], brand.colors[pair.background as keyof typeof brand.colors]);
+            return <tr key={pair.use} className="border-t border-line"><th scope="row" className="px-5 py-4 font-normal">{pair.use}</th><td className="px-5 py-4 font-mono">{ratio.toFixed(2)}:1</td><td className="px-5 py-4"><span className="inline-flex items-center gap-2"><Check size={15} aria-hidden="true"/>{ratio >= 4.5 ? "AA" : "Revisar"}</span></td></tr>;
+          })}</tbody></table></div>
+          <div className="mt-7 grid gap-6 md:grid-cols-2"><div className="rounded-2xl bg-[#080d18] p-6 text-[#eef2f8]"><h3 className="font-semibold">Escuro como variante</h3><p className="mt-3 text-sm leading-relaxed text-[#a8b3c7]">Fundo #080D18, texto #EEF2F8 e apoio #A8B3C7. Links #60A5FA; botões #2563EB com texto branco. O manual permanece claro para apresentar a direção principal.</p></div><div className="rounded-2xl border border-line p-6"><h3 className="font-semibold">Cores funcionais</h3><p className="mt-3 text-sm leading-relaxed text-muted">Sucesso #166534 · atenção #92400E · erro #B91C1C, sobre branco. Sempre acompanhe a cor de texto ou ícone. Ouro e as cores antigas continuam apenas em componentes legados até revisão específica.</p></div></div>
+        </Section>
+        <Section id="tipografia" number="04" title="Inter. Sem ruído." intro="Uma família, poucos pesos e hierarquia consistente. O espaço e o conteúdo conduzem a leitura; a fonte sustenta a clareza.">
+          <div className="overflow-hidden rounded-3xl bg-panel p-7 md:p-10"><div className="flex flex-wrap items-end justify-between gap-6"><span className="text-8xl font-semibold tracking-tighter md:text-9xl">Aa</span><span className="pb-2 text-sm text-muted">Inter / 400 · 500 · 600 · 700</span></div><p className="mt-8 break-words text-xl leading-relaxed tracking-tight md:text-3xl">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br/>abcdefghijklmnopqrstuvwxyz<br/>0123456789 À Á Â Ã Ç É Ê Í Ó Ô Õ Ú</p></div>
+          <div className="mt-8 divide-y divide-line">{[["Display", "44–88 px / 600 / 1,04", "Presença que abre caminho.", "text-3xl md:text-5xl font-semibold leading-[1.04] tracking-[-0.04em]"], ["Título", "32–48 px / 600 / 1,12", "Encontre o próximo passo.", "text-2xl md:text-3xl font-semibold leading-[1.12] tracking-tight"], ["Corpo", "16 px / 400 / 1,65", "Eu analiso o cenário e explico as prioridades antes de propor a execução.", "text-base leading-relaxed"], ["Legenda", "14 px / 500 / 1,5", "Escopo, período e fonte sempre visíveis.", "text-sm font-medium leading-normal"]].map(([name, spec, sample, cls]) => <div key={name} className="grid gap-4 py-6 md:grid-cols-[190px_1fr]"><div className="text-xs text-muted"><p className="font-semibold text-text">{name}</p><p className="mt-2">{spec}</p></div><p className={cls}>{sample}</p></div>)}</div>
+          <p className="mt-5 text-sm leading-relaxed text-muted">Fallback: system-ui, -apple-system, Segoe UI, sans-serif. Corpo com 45–75 caracteres por linha. Sem texto justificado; caixa alta restrita a rótulos curtos. A marca vetorial usa letras em curvas para manter a assinatura em qualquer dispositivo.</p>
+        </Section>
+        <Section id="linguagem-visual" number="05" title="Um sistema que orienta." intro="Linhas de percurso, pontos de referência, superfícies claras e enquadramentos objetivos. A linguagem lembra o contexto de busca e mapas sem copiar uma interface real.">
+          <div className="grid gap-5 sm:grid-cols-2"><div className="rounded-2xl border border-line p-7"><h3 className="font-semibold">Composição & espaço</h3><p className="mt-3 text-sm leading-relaxed text-muted">Grade de 12 colunas no desktop e 4 no mobile. Conteúdo até 1.200 px; margens de 20–24 px no mobile. Espaçamento base de 4 px: 8, 16, 24, 32, 48, 64 e 96. Uma mensagem central e uma ação principal por peça.</p><div className="mt-6 grid grid-cols-6 gap-2" aria-hidden="true">{Array.from({ length: 6 }, (_, i) => <span key={i} className="h-20 rounded bg-panel-2"/>)}</div></div><div className="rounded-2xl border border-line p-7"><h3 className="font-semibold">Ícones & formas</h3><p className="mt-3 text-sm leading-relaxed text-muted">Lucide, traço de 1,75–2 px, tamanhos de 20 ou 24 px. Canto de 8 px em controles, 16 em cartões e 24 em áreas de destaque. Ícones ajudam a compreender; não substituem rótulos.</p><div className="mt-7 flex flex-wrap gap-5 text-accent" aria-hidden="true"><Search/><MapPin/><MousePointer2/><Globe/><MessageCircle/><ShieldCheck/></div></div></div>
+          <div className="mt-6 grid overflow-hidden rounded-3xl border border-line md:grid-cols-[0.8fr_1.2fr]"><img src="/avatar-leonardo-brasil.jpg" alt="Retrato de Leonardo Brasil" width="480" height="480" loading="lazy" className="h-full max-h-96 w-full object-cover object-top"/><div className="bg-panel p-7 md:p-10"><p className="text-xs font-semibold uppercase tracking-widest text-accent">Direção de fotografia</p><h3 className="mt-4 text-2xl font-semibold tracking-tight">Pessoas e negócios reais.</h3><p className="mt-4 text-sm leading-relaxed text-muted">Priorize retratos de Leonardo, fachadas, atendimento e detalhes do trabalho. Luz natural ou suave, cores neutras e espaço para a mensagem. Preserve pele, contexto e características do local.</p><p className="mt-4 text-sm leading-relaxed text-muted">Evite equipes de banco de imagem representando a operação, luxo artificial e telas com resultados inventados. Use fotos próprias ou licenciadas; para clientes, registre autorização. O retrato existente é referência de aplicação, não evidência de resultado.</p></div></div>
+          <div className="mt-7 rounded-2xl bg-[#edf2fa] p-7"><h3 className="font-semibold">Familiaridade com o Google, identidade própria</h3><p className="mt-3 text-sm leading-relaxed text-muted">Use os nomes Perfil da Empresa no Google, Google Maps e Google Ads para explicar o serviço. Não incorpore logotipos, o G multicolorido, pins oficiais ou selos Google Partners à assinatura. Não use “oficial”, “certificado” ou “parceiro Google” sem comprovação e autorização aplicáveis. Ilustrações de busca e mapas devem ser identificadas como conceituais.</p><p className="mt-4 text-xs leading-relaxed text-muted">Declaração para propostas e materiais comerciais: “Atuação independente. Não represento o Google. As marcas citadas pertencem aos respectivos titulares.”</p></div>
+        </Section>
+        <Section id="voz" number="06" title="Fale com clareza. Cumpra o combinado." intro="Profissional, técnico e próximo. Sempre em primeira pessoa do singular: quem analisa, explica e executa é Leonardo.">
+          <div className="grid gap-6 sm:grid-cols-3">{[["Direto", "Comece pelo problema e explique o próximo passo. Uma ideia por frase."], ["Técnico", "Explique o motivo de cada ação, sem transformar siglas em argumento de autoridade."], ["Próximo", "Use “eu” e “você”. Fale como quem acompanha o trabalho e presta contas."]].map(([title, text]) => <div key={title} className="border-t-2 border-accent pt-5"><h3 className="font-semibold">{title}</h3><p className="mt-3 text-sm leading-relaxed text-muted">{text}</p></div>)}</div>
+          <div className="mt-9 space-y-3">{[["Presença", "Eu reviso as informações do seu perfil para apresentar melhor o negócio na Pesquisa e no Maps.", "Coloco sua empresa em primeiro lugar no Google."], ["Suspensão", "Eu analiso a suspensão, oriento as correções e apoio a contestação. A decisão de reativação cabe ao Google.", "Recuperação garantida em 24 horas."], ["Aquisição", "Eu configuro e acompanho campanhas de Google Ads com verba, objetivos e métricas definidos.", "Clientes todos os dias, sem desperdício."], ["Conversão", "Eu organizo o caminho até o WhatsApp e acompanho os contatos. Cliques, conversas e vendas são etapas diferentes.", "Cada clique vira uma venda."]].map(([label, yes, no]) => <div key={label} className="grid gap-4 rounded-2xl border border-line p-6 md:grid-cols-[100px_1fr_1fr]"><h3 className="text-sm font-semibold">{label}</h3><div><p className="mb-2 text-xs font-semibold text-accent">Como eu digo</p><p className="text-sm leading-relaxed">{yes}</p></div><div><p className="mb-2 text-xs font-semibold text-muted">Evite</p><p className="text-sm leading-relaxed text-muted">“{no}”</p></div></div>)}</div>
+          <div className="mt-8 rounded-2xl bg-panel p-7"><h3 className="font-semibold">Mensagens prontas para adaptar</h3><p className="mt-4 text-sm leading-relaxed"><strong>Bio:</strong> Presença e aquisição no Google para negócios locais. Perfil da Empresa, Google Ads e sites. Atendimento direto comigo. Fale pelo WhatsApp.</p><p className="mt-4 text-sm leading-relaxed"><strong>Apresentação:</strong> Eu ajudo negócios locais a organizar sua presença no Google e o caminho até o atendimento. Analiso o cenário, defino prioridades e acompanho a execução.</p><p className="mt-4 text-sm leading-relaxed"><strong>CTA:</strong> Vamos analisar seu cenário? / Solicitar uma proposta / Conversar comigo.</p></div>
+        </Section>
+        <Section id="aplicacoes" number="07" title="A marca em movimento." intro="Aplicações demonstrativas, prontas para adaptação. Os modelos não são propostas enviadas, campanhas ativas ou resultados de clientes.">
+          <div className="grid gap-6 xl:grid-cols-2"><article className="flex flex-col overflow-hidden rounded-2xl border border-line"><div className="bg-panel p-5"><img src="/brand/template-proposta.svg" alt="Capa clara de proposta com a marca e o título Da busca à conversa" width="800" height="566" loading="lazy" className="w-full rounded-lg shadow-sm"/></div><div className="p-6"><h3 className="font-semibold">Proposta comercial</h3><p className="mt-3 text-sm leading-relaxed text-muted">Capa com cliente, data e versão. Inclua diagnóstico, entregáveis, limites, cronograma, investimento e próximo passo. Separe honorários e verba de mídia. Informe que o Perfil da Empresa é gratuito e que a cobrança é pelo meu serviço.</p><a href="/brand/template-proposta.svg" download className={`${button} mt-5 border border-line hover:bg-panel`}><Download size={16}/> Modelo SVG</a></div></article><article className="flex flex-col overflow-hidden rounded-2xl border border-line"><div className="flex flex-1 items-center justify-center bg-[#edf2fa] p-5"><img src="/brand/template-social.svg" alt="Modelo de post: Seu próximo cliente começa com uma busca" width="1080" height="1350" loading="lazy" className="w-full max-w-[250px] rounded-lg shadow-sm"/></div><div className="p-6"><h3 className="font-semibold">Conteúdo social · 4:5</h3><p className="mt-3 text-sm leading-relaxed text-muted">1080 × 1350 px. Manchete curta, um assunto por peça e assinatura discreta. Margens internas de 10% nas laterais e 8% no topo e base como convenção da marca. Em stories 9:16, revise as sobreposições antes de publicar.</p><a href="/brand/template-social.svg" download className={`${button} mt-5 border border-line hover:bg-panel`}><Download size={16}/> Modelo SVG</a></div></article></div>
+          <article className="mt-6 overflow-hidden rounded-2xl border border-line"><div className="bg-panel p-5 md:p-8"><img src="/brand/template-relatorio.svg" alt="Modelo de relatório com etapas de cliques, contatos e vendas sem valores preenchidos" width="1000" height="650" loading="lazy" className="w-full rounded-lg shadow-sm"/></div><div className="p-6"><h3 className="font-semibold">Relatório que ajuda a decidir</h3><p className="mt-3 text-sm leading-relaxed text-muted">Cliente, período, fonte, investimento e definição de cada métrica. Separe Perfil da Empresa, Google Ads e registros comerciais. Não some interações como pessoas únicas. Só informe vendas e receita quando houver confirmação; sem dados, use “não informado”. Feche com leitura do período e próximas ações.</p><a href="/brand/template-relatorio.svg" download className={`${button} mt-5 border border-line hover:bg-panel`}><Download size={16}/> Modelo SVG</a></div></article>
+          <div className="mt-8 rounded-2xl border border-line p-7"><h3 className="font-semibold">Interface · um próximo passo evidente</h3><div className="mt-5 flex flex-wrap items-center gap-4"><a href="#arquivos" className={`${button} bg-accent text-white hover:bg-accent-600`}>Baixar a identidade <ArrowRight size={16}/></a><a href="#voz" className={`${button} border border-line hover:bg-panel`}>Consultar o tom de voz</a></div><p className="mt-4 text-xs leading-relaxed text-muted">Alvo mínimo de 44 px, foco visível e rótulos explícitos. Estados de erro devem explicar como corrigir. Respeite a preferência por movimento reduzido.</p></div>
+        </Section>
+        <Section id="arquivos" number="08" title="Tudo no mesmo lugar." intro="Arquivos vetoriais com a assinatura em curvas, versões para tela e modelos editáveis. Use este manual como referência de aplicação.">
+          <div className="grid gap-4 sm:grid-cols-2">{[["Kit completo", "ZIP · logos SVG/PNG, favicon, modelos e tokens", "/brand/leonardo-brasil-brand-kit.zip"], ["Manual em PDF", "Versão de consulta e compartilhamento", "/brand/brandbook-leonardo-brasil.pdf"], ["Tokens de design", "JSON · paleta, temas e especificações", "/brand/tokens.json"], ["Assinatura principal", "SVG · vetor com letras em curvas", "/brand/logo-horizontal-color.svg"]].map(([title, description, href]) => <a key={href} href={href} download className={`flex min-w-0 items-start justify-between gap-4 rounded-2xl border border-line p-6 transition-colors hover:bg-panel ${focus}`}><div><h3 className="font-semibold">{title}</h3><p className="mt-2 text-xs leading-relaxed text-muted">{description}</p></div><Download size={20} className="shrink-0 text-accent"/></a>)}</div>
+          <div className="mt-8 rounded-2xl bg-panel p-7"><h3 className="font-semibold">Fonte única & manutenção</h3><p className="mt-3 text-sm leading-relaxed text-muted">Versão {brand.version} · 11 de dezembro de 2026 · Responsável: Leonardo Brasil. Estratégia e regras em <code className="break-all text-xs">docs/brand-guidelines.md</code>; valores em <code className="break-all text-xs">public/brand/tokens.json</code>. A página e o tema consomem esses tokens. As notas nos cofres apontam para a referência central.</p><p className="mt-4 text-sm leading-relaxed text-muted">Antes de publicar: confira assinatura e margens, contraste, texto no singular, autorização de imagens, origem dos dados, CTA e limitações do serviço. Mudanças de identidade precisam atualizar manual, tokens, arquivos e aplicações na mesma revisão.</p></div>
+          <div className="mt-8"><h3 className="font-semibold">Referências oficiais consultadas</h3><p className="mt-3 text-sm text-muted">Revisadas em 11/12/2026. Consulte novamente ao introduzir marcas de terceiros.</p><ul className="mt-4 space-y-3 text-sm">{[["Google Brand Resource Center · diretrizes", "https://about.google/brand-resource-center/guidance/"], ["Google · parcerias e referências em texto", "https://about.google/brand-resource-center/guidance/partnerships/"], ["Perfil da Empresa · políticas de terceiros", "https://support.google.com/business/answer/7353941?hl=pt-BR"], ["Perfil da Empresa · perfis suspensos", "https://support.google.com/business/answer/4569145?hl=pt-BR"]].map(([label, href]) => <li key={href}><a href={href} target="_blank" rel="noreferrer" className={`inline-flex min-h-8 items-center gap-2 text-accent underline decoration-accent/30 underline-offset-4 hover:decoration-accent ${focus}`}>{label}<ExternalLink size={13} className="shrink-0"/></a></li>)}</ul></div>
+          <p className="mt-8 border-t border-line pt-6 text-xs leading-relaxed text-muted">Atuação independente. Não represento o Google. As marcas citadas pertencem aos respectivos titulares. Nenhum resultado, vínculo oficial ou certificação é presumido neste manual.</p>
+        </Section>
+        <footer className="flex flex-wrap items-center justify-between gap-5 border-t border-line py-8 text-xs text-muted"><span>Leonardo Brasil / Presença que abre caminho.</span><a href="#conteudo-marca" className={`min-h-11 py-3 font-semibold ${focus}`}>Voltar ao início ↑</a></footer>
       </main>
     </div>
-  );
+    <div role="status" aria-live="polite" aria-atomic="true" className={`fixed bottom-6 left-1/2 z-[60] max-w-[calc(100%-2rem)] -translate-x-1/2 rounded-xl bg-[#182230] px-5 py-3 text-sm text-[#ffffff] shadow-xl ${notice ? "block" : "sr-only"}`}>{notice}</div>
+  </div>;
 }

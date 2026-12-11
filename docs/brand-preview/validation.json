@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-12-11",
+  "base": "http://127.0.0.1:5173",
+  "widths": [
+    320,
+    390,
+    768,
+    1024,
+    1440
+  ],
+  "assertions": [
+    "8 seções e um h1",
+    "imagens decodificadas",
+    "clipboard: sucesso e falha",
+    "menu mobile: abrir, Escape, navegação",
+    "tema claro do manual preserva o tema global",
+    "sem overflow de 320 a 1440px",
+    "home: WhatsApp e alternância de tema",
+    "sem erros JavaScript"
+  ],
+  "screenshots": [
+    "brandbook-desktop.png",
+    "brandbook-mobile.png",
+    "home-light.png",
+    "home-dark.png"
+  ],
+  "pdf": "public/brand/brandbook-leonardo-brasil.pdf"
+}

@@ -81,8 +81,8 @@ export function ThemeToggle({ compact = false, className = "" }: ThemeToggleProp
     <button
       type="button"
       onClick={toggleTheme}
-      aria-label={isDark ? "Ativar tema claro estilo Google" : "Ativar tema escuro"}
-      title={isDark ? "Mudar para tema claro estilo Google" : "Mudar para tema escuro"}
+      aria-label={isDark ? "Ativar tema claro" : "Ativar tema escuro"}
+      title={isDark ? "Mudar para tema claro" : "Mudar para tema escuro"}
       className={`inline-flex items-center justify-center gap-1.5 rounded-full border transition-colors ${
         compact
           ? "px-2.5 py-1 text-[11px] font-bold"

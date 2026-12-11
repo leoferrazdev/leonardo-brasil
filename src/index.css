@@ -2,22 +2,23 @@
 @tailwind components;
 @tailwind utilities;
 
+/* brand-tokens:start — gerado por npm run brand:sync; fonte: public/brand/tokens.json */
 :root {
   --lb-ink: 255 255 255;
-  --lb-panel: 248 250 252;
-  --lb-panel-2: 241 245 249;
-  --lb-ink-card: 248 250 252;
-  --lb-line: 15 23 42;
-  --lb-line-alpha: 0.10;
-  --lb-line-strong: 15 23 42;
-  --lb-line-strong-alpha: 0.18;
-  --lb-text: 15 23 42;
-  --lb-muted: 71 85 105;
-  --lb-accent: 26 115 232;
-  --lb-accent-600: 21 87 176;
-  --lb-accent-500: 26 115 232;
-  --lb-accent-400: 26 115 232;
-  --lb-accent-300: 23 78 166;
+  --lb-panel: 245 247 250;
+  --lb-panel-2: 237 242 250;
+  --lb-ink-card: 245 247 250;
+  --lb-text: 24 34 48;
+  --lb-muted: 82 96 117;
+  --lb-accent: 37 99 235;
+  --lb-accent-600: 29 78 216;
+  --lb-accent-500: 37 99 235;
+  --lb-accent-400: 37 99 235;
+  --lb-accent-300: 29 78 216;
+  --lb-line: 24 34 48;
+  --lb-line-alpha: 0.12;
+  --lb-line-strong: 24 34 48;
+  --lb-line-strong-alpha: 0.22;
   --lb-gold: 180 83 9;
   --lb-gold-600: 146 64 14;
   --lb-gold-500: 251 188 4;
@@ -25,23 +26,22 @@
   --lb-gold-300: 146 64 14;
   color-scheme: light;
 }
-
 html.dark {
   --lb-ink: 8 13 24;
   --lb-panel: 13 21 38;
   --lb-panel-2: 17 27 48;
   --lb-ink-card: 13 21 38;
-  --lb-line: 255 255 255;
-  --lb-line-alpha: 0.08;
-  --lb-line-strong: 255 255 255;
-  --lb-line-strong-alpha: 0.14;
   --lb-text: 238 242 248;
-  --lb-muted: 148 163 189;
-  --lb-accent: 59 130 246;
-  --lb-accent-600: 37 99 235;
-  --lb-accent-500: 59 130 246;
+  --lb-muted: 168 179 199;
+  --lb-accent: 37 99 235;
+  --lb-accent-600: 29 78 216;
+  --lb-accent-500: 37 99 235;
   --lb-accent-400: 96 165 250;
   --lb-accent-300: 147 197 253;
+  --lb-line: 255 255 255;
+  --lb-line-alpha: 0.12;
+  --lb-line-strong: 255 255 255;
+  --lb-line-strong-alpha: 0.22;
   --lb-gold: 242 183 5;
   --lb-gold-600: 217 158 0;
   --lb-gold-500: 242 183 5;
@@ -49,6 +49,26 @@ html.dark {
   --lb-gold-300: 255 221 122;
   color-scheme: dark;
 }
+/* O manual mantém a apresentação clara sem alterar a preferência de tema do site. */
+.lb-brandbook, html.dark .lb-brandbook {
+  --lb-ink: 255 255 255;
+  --lb-panel: 245 247 250;
+  --lb-panel-2: 237 242 250;
+  --lb-ink-card: 245 247 250;
+  --lb-text: 24 34 48;
+  --lb-muted: 82 96 117;
+  --lb-accent: 37 99 235;
+  --lb-accent-600: 29 78 216;
+  --lb-accent-500: 37 99 235;
+  --lb-accent-400: 37 99 235;
+  --lb-accent-300: 29 78 216;
+  --lb-line: 24 34 48;
+  --lb-line-alpha: 0.12;
+  --lb-line-strong: 24 34 48;
+  --lb-line-strong-alpha: 0.22;
+  color-scheme: light;
+}
+/* brand-tokens:end */
 
 @layer base {
   html {
@@ -143,6 +163,18 @@ html:not(.dark) .bg-gold .text-ink {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .lb-rise, .lb-ping { animation: none; }
+}
+
+/* Exportação do manual; o site continua usando somente este CSS global. */
+@media print {
+  .lb-brandbook { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .lb-brandbook > header, .lb-brandbook aside, .lb-brandbook > [role="status"], .lb-brandbook > a { display: none !important; }
+  .lb-brandbook > div { display: block; }
+  .lb-brandbook main { padding: 0; }
+  .lb-brandbook section { break-before: page; padding: 24px 0; }
+  .lb-brandbook section > div, .lb-brandbook article, .lb-brandbook tr { break-inside: avoid; }
+  .lb-brandbook img { max-width: 100%; }
+  .lb-brandbook a { text-decoration: none; }
 }
 
 /* CRM Kanban scrollbars refinados e sem overflow lateral */

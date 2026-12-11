@@ -5,6 +5,7 @@ import { SeoHead } from "./components/SeoHead";
 import { Footer } from "./components/Footer";
 import { CopyPhoneButton } from "./components/CopyPhoneButton";
 import { ThemeToggle } from "./components/ThemeToggle";
+import { BrandLogo } from "./components/BrandLogo";
 import locationsData from "./data/seoLocations.json";
 import { LOCATIONS } from "./data/locations";
 
@@ -134,9 +135,8 @@ export default function App() {
       <header className="sticky top-0 z-40 border-b border-line bg-ink/85 backdrop-blur-xl">
         <div className="mx-auto max-w-6xl px-5 h-16 flex items-center justify-between gap-4">
           <Link to="/" className="flex items-center gap-2.5 font-extrabold tracking-tight hover:text-accent transition-colors whitespace-nowrap flex-shrink-0">
-            <span className="grid place-items-center w-8 h-8 rounded-lg bg-accent/15 border border-accent/30">
-              <svg viewBox="0 0 48 48" className="w-[18px] h-[18px]" fill="none"><rect x="6" y="9" width="36" height="9" rx="4" fill="#1a73e8" opacity="0.45" /><rect x="13" y="21" width="22" height="9" rx="4" fill="#1a73e8" opacity="0.75" /><rect x="20" y="33" width="8" height="9" rx="4" fill="#1a73e8" /></svg>
-            </span>
+            <BrandLogo symbolOnly className="h-9 w-9 dark:hidden"/>
+            <BrandLogo symbolOnly inverse className="hidden h-9 w-9 dark:block"/>
             Leonardo Brasil
           </Link>
 

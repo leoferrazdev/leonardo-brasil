@@ -5,7 +5,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Tema dual controlado por CSS variables: Claro estilo Google por padrão (:root) e Escuro (#080d18) em html.dark.
+        // Tokens da marca: public/brand/tokens.json → npm run brand:sync → src/index.css.
         ink: "rgb(var(--lb-ink) / <alpha-value>)",
         panel: "rgb(var(--lb-panel) / <alpha-value>)",
         "panel-2": "rgb(var(--lb-panel-2) / <alpha-value>)",

@@ -33,7 +33,7 @@ export function SeoHead({
   const defaultKeywords =
     "especialista em google para negócios locais, gestão de google ads para oficinas mecânicas, perfil da empresa no google, Google Meu Negócio, recuperação de perfil suspenso google maps, placa nfc avaliações google, criação de sites";
   const autoCanonical = `https://leobrasil.com.br${currentPath}`;
-  const defaultOgImage = "https://leobrasil.com.br/logo-completo.png";
+  const defaultOgImage = "https://leobrasil.com.br/brand/brandbook-cover.png";
 
   const finalTitle = title
     ? title.includes("Leonardo Brasil")

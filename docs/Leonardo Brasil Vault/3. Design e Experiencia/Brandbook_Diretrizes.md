@@ -1,28 +1,23 @@
-# Brandbook e Autoridade (E-E-A-T)
+---
+title: Brandbook e Diretrizes
+tags:
+  - marca
+  - design
+  - referencia
+aliases:
+  - Brandbook_Diretrizes
+updated: 2026-12-11
+---
 
-## 📌 O que é o Brandbook?
-O **Brandbook da Leonardo Brasil** é uma Single Page Application (`/brandbook`) integrada ao ecossistema principal. Ela consolida as regras de design visual, tom de voz e posicionamento.
+# Brandbook e diretrizes
 
-## 🎯 Objetivo Estratégico
-Esta página tem dupla funcionalidade:
-1. **Produtividade Interna:** Centralizar ativos (Cores com *copy-to-clipboard* de HEX, tamanhos de tipografia, ICPs) para designers e copywriters acelerarem campanhas futuras sem fugir do manual da marca.
-2. **Sinalização E-E-A-T para SEO:** O Google favorece *entidades* bem documentadas. Ter um manual de marca transparente, ancorado no *Footer* de 100% das páginas do site, transmite confiabilidade, expertise e autoridade, separando o negócio de Landing Pages "fantasmas".
+> [!info] Referência central
+> O manual vigente é `docs/brand-guidelines.md`, na raiz do repositório. A apresentação está em [Brandbook Leonardo Brasil](https://leobrasil.com.br/brandbook). Os valores ficam em `public/brand/tokens.json`.
 
-## 🎨 Diretrizes Visuais Core
-- **Estética:** Premium, técnica e focada em resultados (Dark Mode Nativo).
-- **Tipografia:** Família Inter / System UI, com pesos *Black* (900) para impacto agressivo em conversão e *Regular/Medium* para legibilidade de artigos densos.
-- **Paleta de Cores:**
-  - **Fundo / Backgrounds:** Ink (#0a0a0a) e Panel (#171717)
-  - **Destaque / Ação:** Accent Blue (#3b82f6)
-  - **Legibilidade:** Text Primary (#fafafa) e Muted (#a1a1aa)
-  - **Destaque Premium (Gold):** #f2b705, adicionada em 2026-07-21 para diferenciar a oferta de [[Consultoria_Comercial_Estrategica]] (faixa de anúncio, CTAs e badges dessa página) do azul usado na oferta principal de Estrutura de Vendas.
+A direção aprovada é predominantemente **clara**, com azul #2563EB, grafite #182230 e tipografia Inter. O tema escuro #080D18 continua como variante. O símbolo próprio combina L, ponto e caminho aberto. Não utilizar a antiga marca de funil em novos materiais.
 
-## 🗣️ Tom de Voz & Posicionamento
-- **Somos:** Consultivos, pragmáticos, focados em processo comercial.
-- **Não somos:** Gurus de marketing, agências de venda de likes, ou informais em excesso.
-- Falamos a linguagem de **estrutura de vendas**, ajudando Profissionais Liberais (nutricionistas, médicos, psicólogas) a abandonarem plantões de convênio para escalarem previsibilidade no atendimento High-Ticket.
+O posicionamento é especialista em presença e aquisição de clientes no Google para negócios locais. A comunicação usa primeira pessoa do singular e não promete ranking, vendas ou reativação de perfis. Referências a Google são descritivas, sem sugerir vínculo oficial.
 
-## 🔗 Integração Técnica
-- O Brandbook foi implementado utilizando **React Router** e **Tailwind CSS**.
-- Integra uma barra lateral pegajosa inteligente (*Scroll-Spy via Intersection Observer*).
-- O Link de acesso ao `/brandbook` transmite *Link Juice* global, estando inserido no Footer de `App.tsx`, `NicheLanding.tsx`, `BlogIndex.tsx`, `BlogPost.tsx` e `LegalPages.tsx`.
+Ativos e modelos editáveis estão em `public/brand/`; manual PDF e kit ZIP ficam na mesma pasta. Para alterar a identidade, editar a referência central e os tokens, sincronizar com `npm run brand:sync` e atualizar página e exportações. Esta nota serve de índice; não manter uma paleta paralela aqui.
+
+A existência do brandbook não garante benefício de SEO ou ranking. As antigas alegações de E-E-A-T e Link Juice foram substituídas por diretrizes de consistência e transparência.

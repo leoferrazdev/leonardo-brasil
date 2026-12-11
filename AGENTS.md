@@ -16,7 +16,7 @@ STACK TECNOLÓGICO:
 
 REGRAS DE CÓDIGO:
 1. Sempre escreva código em TypeScript moderno, usando componentes funcionais e React Hooks.
-2. Utilize exclusivamente as classes utilitárias do Tailwind CSS. O design do site é moderno, voltado para um tema escuro premium (background principal: #080d18) com detalhes em azul (#2563eb / #3b82f6) e tipografia "Inter". 
+2. Utilize exclusivamente as classes utilitárias do Tailwind CSS. A identidade aprovada em dezembro de 2026 é predominantemente clara, com azul #2563eb, grafite #182230, espaço e tipografia Inter. Preserve o tema escuro opcional (#080d18). Consulte `docs/brand-guidelines.md` e `public/brand/tokens.json`; sincronize variáveis globais com `npm run brand:sync`.
 3. Escreva componentes modulares, responsivos e focados em UI/UX de alta conversão.
 4. Mantenha as respostas sempre em Português do Brasil (pt-BR).
 5. Antes de sugerir a instalação de novas dependências, avalie se é possível resolver nativamente ou com o que já existe no package.json.

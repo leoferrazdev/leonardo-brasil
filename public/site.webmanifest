@@ -1,10 +1,10 @@
 {
   "name": "Leonardo Brasil",
   "short_name": "Leonardo Brasil",
-  "description": "Estrutura de vendas para negócios locais.",
+  "description": "Presença e aquisição no Google para negócios locais.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#080d18",
+  "background_color": "#ffffff",
   "theme_color": "#2563eb",
   "icons": [
     {
