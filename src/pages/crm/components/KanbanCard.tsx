@@ -16,12 +16,20 @@ import {
   PhoneOff,
   RotateCcw,
   Users,
-  Video
+  Video,
+  FolderOpen
 } from "lucide-react";
 import { toast } from "react-hot-toast";
 import { resolveLeadScore } from "../utils/deterministicScoring";
 import { resolveFollowUpMessage } from "../utils/followUpGenerator";
 import type { ProspectLead, PipelineStageId, DrawerBlockTab } from "../types";
+
+function getVideoFolderPath(videoPath?: string): string {
+  if (!videoPath) return "";
+  const cleaned = videoPath.trim();
+  const lastSep = Math.max(cleaned.lastIndexOf("\\"), cleaned.lastIndexOf("/"));
+  return lastSep > 0 ? cleaned.slice(0, lastSep) : cleaned;
+}
 
 interface KanbanCardProps {
   lead: ProspectLead;
@@ -96,11 +104,11 @@ export const KanbanCard: React.FC<KanbanCardProps> = ({
 
   const handleCopyVideoPath = (e: React.MouseEvent) => {
     e.stopPropagation();
-    const target = lead.videoPath || lead.videoFilename || "";
+    const target = getVideoFolderPath(lead.videoPath) || lead.videoFilename || "";
     if (!target) return;
     navigator.clipboard.writeText(target);
     setCopiedVideo(true);
-    toast.success("Caminho do vídeo copiado! Cole no anexo do WhatsApp Web.");
+    toast.success("Pasta do vídeo copiada! Cole no Explorador (ou Win+R) e arraste o arquivo.");
     setTimeout(() => setCopiedVideo(false), 2000);
   };
 
@@ -305,12 +313,12 @@ export const KanbanCard: React.FC<KanbanCardProps> = ({
         <button
           type="button"
           onClick={handleCopyVideoPath}
-          title={lead.videoPath || lead.videoFilename}
+          title={`Pasta: ${getVideoFolderPath(lead.videoPath) || lead.videoFilename}\nArquivo: ${lead.videoFilename || ""}`}
           className="mt-2 w-full inline-flex items-center justify-center gap-1.5 py-1.5 px-2.5 rounded-xl bg-rose-500/15 hover:bg-rose-500/25 border border-rose-500/35 text-rose-300 text-[11px] font-bold transition-all min-w-0"
         >
-          {copiedVideo ? <Check className="w-3.5 h-3.5 shrink-0 text-emerald-400" /> : <Video className="w-3.5 h-3.5 shrink-0" />}
+          {copiedVideo ? <Check className="w-3.5 h-3.5 shrink-0 text-emerald-400" /> : <FolderOpen className="w-3.5 h-3.5 shrink-0" />}
           <span className="truncate">
-            {copiedVideo ? "Caminho copiado!" : `Copiar vídeo (${lead.videoFilename || "MP4"})`}
+            {copiedVideo ? "Pasta copiada!" : `Pasta do vídeo (${lead.videoFilename || "MP4"})`}
           </span>
         </button>
       )}

@@ -15,12 +15,20 @@ import {
   Sparkles,
   RotateCcw,
   Users,
-  Video
+  Video,
+  FolderOpen
 } from "lucide-react";
 import { toast } from "react-hot-toast";
 import { resolveLeadScore } from "../utils/deterministicScoring";
 import { resolveFollowUpMessage } from "../utils/followUpGenerator";
 import type { ProspectLead, PipelineStageId, DrawerBlockTab } from "../types";
+
+function getVideoFolderPath(videoPath?: string): string {
+  if (!videoPath) return "";
+  const cleaned = videoPath.trim();
+  const lastSep = Math.max(cleaned.lastIndexOf("\\"), cleaned.lastIndexOf("/"));
+  return lastSep > 0 ? cleaned.slice(0, lastSep) : cleaned;
+}
 
 interface MessageBlocksDrawerProps {
   lead: ProspectLead | null;
@@ -64,11 +72,11 @@ export const MessageBlocksDrawer: React.FC<MessageBlocksDrawerProps> = ({
   };
 
   const handleCopyVideoPath = () => {
-    const target = lead?.videoPath || lead?.videoFilename || "";
+    const target = getVideoFolderPath(lead?.videoPath) || lead?.videoFilename || "";
     if (!target) return;
     navigator.clipboard.writeText(target);
     setCopiedVideo(true);
-    toast.success("Caminho do vídeo copiado! Cole no anexo do WhatsApp Web.");
+    toast.success("Pasta do vídeo copiada! Cole no Explorador (ou Win+R) e arraste o arquivo.");
     setTimeout(() => setCopiedVideo(false), 2500);
   };
 
@@ -334,10 +342,11 @@ export const MessageBlocksDrawer: React.FC<MessageBlocksDrawerProps> = ({
             <button
               type="button"
               onClick={handleCopyVideoPath}
+              title={getVideoFolderPath(lead.videoPath) || lead.videoFilename}
               className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-rose-600 hover:bg-rose-500 text-white font-bold transition-colors shrink-0"
             >
-              {copiedVideo ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
-              <span>{copiedVideo ? "Caminho copiado!" : "Copiar caminho do vídeo"}</span>
+              {copiedVideo ? <Check className="w-3.5 h-3.5" /> : <FolderOpen className="w-3.5 h-3.5" />}
+              <span>{copiedVideo ? "Pasta copiada!" : "Copiar pasta do vídeo"}</span>
             </button>
           </div>
         )}
