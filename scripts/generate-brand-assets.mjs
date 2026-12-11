@@ -24,7 +24,7 @@ try { await readFile(fontPath); } catch {
   await writeFile(fontPath, Buffer.from(await response.arrayBuffer()));
   const license = await fetch("https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt");
   if (!license.ok) throw new Error("Falha ao obter licença SIL OFL da Inter.");
-  await writeFile(path.join(dir, "Inter-OFL.txt"), await license.text());
+  await writeFile(path.join(dir, "Inter-OFL.txt"), (await license.text()).replace(/[ \t]+$/gm, ""));
 }
 const fontBuffer = await readFile(fontPath);
 const font = opentype.parse(fontBuffer.buffer.slice(fontBuffer.byteOffset, fontBuffer.byteOffset + fontBuffer.byteLength));
