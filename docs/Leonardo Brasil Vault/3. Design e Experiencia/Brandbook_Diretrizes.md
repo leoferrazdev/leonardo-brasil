@@ -14,7 +14,7 @@ updated: 2026-12-11
 > [!info] Referência central
 > O manual vigente é `docs/brand-guidelines.md`, na raiz do repositório. A apresentação está em [Brandbook Leonardo Brasil](https://leobrasil.com.br/brandbook). Os valores ficam em `public/brand/tokens.json`.
 
-A direção aprovada é predominantemente **clara**, com azul #2563EB, grafite #182230 e tipografia Inter. O tema escuro #080D18 continua como variante. O símbolo próprio combina L, ponto e caminho aberto. Não utilizar a antiga marca de funil em novos materiais.
+A direção aprovada é predominantemente **clara**, com azul #2563EB, grafite #182230 e tipografia Inter. O tema escuro #080D18 continua como variante. O símbolo próprio combina L, ponto e caminho aberto.
 
 O posicionamento é especialista em presença e aquisição de clientes no Google para negócios locais. A comunicação usa primeira pessoa do singular e não promete ranking, vendas ou reativação de perfis. Referências a Google são descritivas, sem sugerir vínculo oficial.
 

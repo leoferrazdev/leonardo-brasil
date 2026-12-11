@@ -28,7 +28,7 @@ Negócios locais, prestadores de serviços, comércios e profissionais liberais,
 | Sites | Apresentação clara dos serviços, experiência mobile e caminho simples até o atendimento. |
 | Conversão no WhatsApp | Organização do caminho até a conversa e acompanhamento dos contatos; vendas dependem também do atendimento e da oferta. |
 
-O Funil Comercial organiza quatro pilares: **Presença, Aquisição, Conversão e Escala**. Escala significa decidir com dados e respeitar a capacidade de atendimento. Não prometer funcionamento autônomo, previsibilidade garantida ou um CRM como condição de toda entrega.
+O trabalho de Leonardo Brasil considera quatro frentes: **Presença, Aquisição, Conversão e Escala**. Escala significa decidir com dados e respeitar a capacidade de atendimento. Não prometer funcionamento autônomo, previsibilidade garantida ou um CRM como condição de toda entrega.
 
 ## Sistema de marca
 

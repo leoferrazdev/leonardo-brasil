@@ -19,7 +19,7 @@ updated: 2026-12-11
 > [!info] Fonte única
 > Consulte `docs/brand-guidelines.md` na raiz do repositório e a [apresentação do brandbook](https://leobrasil.com.br/brandbook). Valores técnicos: `public/brand/tokens.json`. Esta nota é um índice, sem regras visuais independentes.
 
-Identidade vigente: superfícies claras, azul #2563EB, grafite #182230, Inter e espaço generoso. O escuro #080D18 é variante opcional. A marca própria usa L, ponto de referência e caminho aberto; substitui o antigo funil nos novos materiais.
+Identidade vigente: superfícies claras, azul #2563EB, grafite #182230, Inter e espaço generoso. O escuro #080D18 é variante opcional. A marca própria usa L, ponto de referência e caminho aberto.
 
 O manual central reúne posicionamento, assinatura, variantes vetoriais, contraste, tipografia, composição, fotografia, ícones, voz, regras de referência ao Google e modelos demonstrativos de proposta, social e relatório. Ativos em `public/brand/`, incluindo PDF, ZIP, SVG e PNG.
 
