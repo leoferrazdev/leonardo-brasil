@@ -1,0 +1,24 @@
+[
+  {
+    "source": "D:\\LEONARDO\\Drive\\Projetos\\leobrasil\\materiais\\Retrato minimalista com moldura geométrica colorida.png",
+    "sha256": "60c37607917a1c2956711dfeb3b822f83f3e3be5a8b653c9a08238d24040a715",
+    "output": "retrato-original-sem-aro.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "operation": "remoção do aro por máscara de cor periférica e composição branca; sem redimensionamento ou retoque facial",
+    "provenance": "foto original fornecida"
+  },
+  {
+    "source": "C:\\Users\\leona\\.codex\\generated_images\\01a266fd-28f3-7da1-8de2-5e0d6258f899\\exec-e87ad713-fbc1-4447-8b18-fe68e58949a5.png",
+    "sha256": "ae08ea5c613cc2121338638fc9e5d38df27d595a595280fae36a1ba98d71414b",
+    "output": "retrato-cintura-extensao-gerada.png",
+    "size": [
+      1086,
+      1448
+    ],
+    "operation": "remoção do aro por máscara de cor periférica e composição branca; sem redimensionamento ou retoque facial",
+    "provenance": "extensão previamente gerada; rosto não substituído pelo original; não apresentar como foto integralmente real"
+  }
+]

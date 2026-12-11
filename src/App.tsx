@@ -246,7 +246,7 @@ export default function App() {
               <div className="relative rounded-[1.75rem] overflow-hidden border border-line-strong bg-panel shadow-2xl">
                 <div className="aspect-square w-full bg-white overflow-hidden">
                   <img
-                    src="/leonardo-hero.jpg"
+                    src="/brand/retrato-original-sem-aro.png"
                     alt="Leonardo Brasil — Especialista em Google para Negócios Locais"
                     width={800}
                     height={800}

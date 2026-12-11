@@ -156,3 +156,8 @@ Referências consultadas em 11/12/2026:
 Compatibilidade: URLs antigas `logo.svg`, `logo.png`, `logo-completo.svg`, `logo-completo.png` e favicons continuam válidas com a nova identidade. O novo símbolo aparece no cabeçalho principal. Este trabalho não redesenha todas as landing pages, ofertas antigas, CRM, apresentações históricas ou materiais já publicados. Tokens semânticos atualizam cores gerais; cores fixas legadas permanecem até revisão da respectiva aplicação.
 
 Checklist editorial: assinatura e margens; contraste; singular; direitos de imagem; origem/definição dos dados; CTA; limitações e independência. Alterações futuras devem atualizar manual, tokens, página, ativos e exportações na mesma revisão. Este manual organiza consistência; não implica benefício de ranking por existir.
+
+## Retratos — atualização de 11/12/2026
+
+O retrato oficial é retrato-original-sem-aro.png: foto fornecida com remoção determinística do aro periférico, sem redesenho, redimensionamento ou retoque facial. A aplicação retrato-cintura-extensao-gerada.png contém extensão previamente gerada, inclusive rosto da versão gerada; não equivale à foto original nem deve ser apresentada como fotografia integralmente real. Fontes, hashes e operações estão em public/brand/retratos-procedencia.json. Originais preservados. Fundo branco, coerente com os tokens da marca.
+

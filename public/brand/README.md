@@ -18,3 +18,6 @@ Guia vigente: https://leobrasil.com.br/brandbook. Fonte editorial no repositóri
 Preserve proporção, cores e margens. Horizontal a partir de 180 px, símbolo a partir de 24 px, favicon a partir de 16 px. Área de proteção mínima: ¼ da altura visual do símbolo. Para impressão, usar o vetor e solicitar prova de cor; não há conversão Pantone/CMYK certificada.
 
 Atuação independente. Não represento o Google. As marcas citadas pertencem aos respectivos titulares. Não anexar marcas Google, selo Partners ou alegações de certificação sem comprovação e direito de uso aplicável.
+
+Retratos: retrato-original-sem-aro.png é a foto oficial; retrato-cintura-extensao-gerada.png é aplicação com extensão previamente gerada, não fotografia integralmente real. Consulte retratos-procedencia.json.
+
