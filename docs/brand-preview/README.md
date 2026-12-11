@@ -6,8 +6,8 @@ Entrega de 11/12/2026. Referência editorial: `docs/brand-guidelines.md`. Págin
 - `brandbook-mobile.png`: apresentação em 390 × 844.
 - `home-light.png` / `home-dark.png`: integração do símbolo e tokens nos dois temas.
 - `validation.json`: verificações no navegador, reproduzíveis com `scripts/verify-brandbook.mjs`.
-- PDF: `public/brand/brandbook-leonardo-brasil.pdf`, 21 páginas com texto selecionável.
-- ZIP: `public/brand/leonardo-brasil-brand-kit.zip`, 37 arquivos; integridade do arquivo verificada.
+- PDF: `public/brand/brandbook-leonardo-brasil.pdf`, 22 páginas com texto selecionável.
+- ZIP: `public/brand/leonardo-brasil-brand-kit.zip`, 40 arquivos; integridade do arquivo verificada.
 
 ## Resultado
 
