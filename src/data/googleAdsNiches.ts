@@ -19,7 +19,300 @@ export interface GoogleAdsNicheConfig {
   waMessage: string;
 }
 
-export const GOOGLE_ADS_NICHES: Record<string, GoogleAdsNicheConfig> = {
+export const GOOGLE_ADS_NICHES: Record<string, GoogleAdsNicheConfig> = {  "blindagem-automotiva": {
+    "slug": "blindagem-automotiva",
+    "nome": "Blindadoras de Veículos e Manutenção de Blindados",
+    "badge": "Google Ads · Blindagem Automotiva",
+    "headline": "Google Ads e Maps para Blindadoras Automotivas e Manutenção de Veículos Blindados",
+    "subheadline": "Capte proprietários e frotas executivas buscando blindagem nível III-A certificada, recuperação de vidros delaminados, revisão de suspensão e regularização documental.",
+    "campaignFocus": "Blindagem automotiva nível III-A + Manutenção e troca de vidros blindados + Revisão periódica",
+    "typicalIntent": "Proprietários de SUVs e sedãs de alto padrão buscando segurança certificada, prazo previsível e pós-venda",
+    "bottomFunnelKeywords": [
+      "blindadora de veículos nível 3a perto de mim",
+      "blindagem automotiva certificada orçamento",
+      "manutenção e revisão carro blindado",
+      "troca de vidro blindado delaminado especialista",
+      "empresa blindagem veículos suv e executivos"
+    ],
+    "negativeKeywords": [
+      "película antivandalismo barata",
+      "carro blindado usado olx",
+      "vaga montador blindagem",
+      "como blindar em casa",
+      "tabela fipe blindado"
+    ],
+    "deliverables": [
+      "Campanhas separadas para blindagem completa nível III-A e serviços de pós-venda (delaminação de vidros, revisão de maçanetas e suspensão)",
+      "Negativação agressiva de película antivandalismo comum, compra de usados e vagas operacionais",
+      "Presença de autoridade no Google Maps com fotos técnicas de oficina limpa, certificações e área de cobertura",
+      "Fluxo de WhatsApp qualificando modelo do carro, ano e tipo de serviço desejado antes da cotação"
+    ],
+    "faqs": [
+      {
+        "q": "Como evitar contatos procurando película antivandalismo barata achando que é blindagem balística?",
+        "a": "Negativamos termos como 'película', 'insulfilm', 'antivandalismo' e 'adesivo', mantendo o leilão focado em blindagem balística nível III-A e manutenção de blindados."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuamos com blindagem automotiva e queremos gerar mais orçamentos qualificados pelo Google."
+  },
+  "cambio-automatico-e-transmissao": {
+    "slug": "cambio-automatico-e-transmissao",
+    "nome": "Oficinas Especializadas em Câmbio Automático e Transmissão",
+    "badge": "Google Ads · Câmbio Automático",
+    "headline": "Google Ads e Google Meu Negócio para Oficinas Especializadas em Câmbio Automático",
+    "subheadline": "Atraia proprietários de veículos automáticos e premium buscando diagnóstico de mecatrônica, troca completa de fluido por diálise e reparo de câmbio DSG, CVT e AL4.",
+    "campaignFocus": "Reparo de câmbio automático e mecatrônica + Troca de fluido por diálise + Diagnóstico eletrônico",
+    "typicalIntent": "Motoristas com tranco, patinação ou luz de anomalia no câmbio buscando oficina especialista confiável",
+    "bottomFunnelKeywords": [
+      "oficina especializada em câmbio automático perto de mim",
+      "conserto câmbio automático dsg e cvt especialista",
+      "troca de óleo câmbio automático por diálise",
+      "manutenção mecatrônica câmbio automático",
+      "diagnóstico módulo transmissão automática"
+    ],
+    "negativeKeywords": [
+      "curso mecânica câmbio",
+      "câmbio usado ferro velho",
+      "vaga mecânico",
+      "preço óleo litro mercado livre",
+      "peça paralela barata"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas para serviços de alto ticket (reparo de transmissão, mecatrônica e troca completa de fluido com máquina)",
+      "Negativação de compra de óleo avulso, sucata/ferro-velho e cursos automotivos",
+      "Otimização do Google Meu Negócio destacando equipamentos de diagnóstico, garantia e avaliações reais de motoristas",
+      "Triagem rápida no WhatsApp coletando modelo/ano do veículo e sintoma apresentado para agendamento no pátio"
+    ],
+    "faqs": [
+      {
+        "q": "Por que oficinas de câmbio automático precisam separar manutenção preventiva de reparo corretivo no Google Ads?",
+        "a": "Porque quem busca troca preventiva de óleo por máquina tem intenção e urgência diferentes de quem está com o carro travado em modo de emergência — cada grupo exige copy e atendimento próprios."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Temos oficina especializada em câmbio automático e queremos aumentar os agendamentos qualificados pelo Google."
+  },
+  "auditoria-contabil-e-tributaria": {
+    "slug": "auditoria-contabil-e-tributaria",
+    "nome": "Empresas de Auditoria Contábil e Revisão Tributária B2B",
+    "badge": "Google Ads · Auditoria & Revisão Fiscal",
+    "headline": "Google Ads e Maps para Auditoria Contábil Independente e Revisão Tributária B2B",
+    "subheadline": "Feche contratos corporativos de auditoria de demonstrações contábeis, due diligence financeira, compliance fiscal e revisão tributária para médias e grandes empresas.",
+    "campaignFocus": "Auditoria contábil independente + Due diligence M&A + Revisão fiscal e compliance B2B",
+    "typicalIntent": "Diretores financeiros (CFOs), sócios e conselhos buscando auditoria externa confiável ou revisão tributária segura",
+    "bottomFunnelKeywords": [
+      "empresa de auditoria contábil independente",
+      "serviço de revisão tributária empresarial b2b",
+      "auditoria financeira e due diligence empresa",
+      "consultoria auditoria fiscal lucro real",
+      "empresa auditoria demonstrações contábeis"
+    ],
+    "negativeKeywords": [
+      "vaga auditor júnior",
+      "salário auditor contábil",
+      "curso auditoria grátis",
+      "planilha revisão fiscal download",
+      "prova crc"
+    ],
+    "deliverables": [
+      "Campanhas B2B separadas por frente (auditoria independente, due diligence e revisão tributária corporativa)",
+      "Negativação severa de vagas de carreira contábil, provas do CRC e planilhas gratuitas",
+      "Perfil no Google Maps voltado a polos empresariais destacando certificações e governança",
+      "Triagem comercial via WhatsApp coletando regime tributário (Lucro Real/Presumido), setor e escopo"
+    ],
+    "faqs": [
+      {
+        "q": "Como direcionar os anúncios apenas para empresas no Lucro Real ou médio/grande porte?",
+        "a": "Usamos termos técnicos de governança ('auditoria independente', 'due diligence', 'revisão fiscal lucro real') e textos de anúncio que deixam claro o atendimento corporativo."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Atuamos com auditoria contábil e revisão tributária e queremos fechar novos contratos B2B pelo Google."
+  },
+  "direito-startups-e-contratos-tech": {
+    "slug": "direito-startups-e-contratos-tech",
+    "nome": "Advogados para Startups, SaaS e Contratos de Tecnologia",
+    "badge": "Google Ads · Direito para Startups",
+    "headline": "Google Ads e Google Maps para Advocacia de Startups, SaaS e Contratos Tech",
+    "subheadline": "Posicione seu escritório para founders e empresas de tecnologia que precisam de acordo de sócios, vesting, mútuo conversível, contratos SaaS e adequação jurídica.",
+    "campaignFocus": "Acordo de sócios e vesting + Contratos SaaS/licenciamento + Estruturação societária para startups",
+    "typicalIntent": "Fundadores e CEOs de tecnologia buscando assessoria jurídica especializada antes de captar investimento ou escalar vendas B2B",
+    "bottomFunnelKeywords": [
+      "advogado especialista em startups e tecnologia",
+      "acordo de sócios e contrato de vesting advogado",
+      "assessoria jurídica mútuo conversível startup",
+      "advogado elaboração contrato saas e termos de uso",
+      "escritório advocacia direito empresarial tech"
+    ],
+    "negativeKeywords": [
+      "modelo contrato vesting grátis",
+      "minuta mútuo conversível word",
+      "vaga advogado júnior",
+      "como criar startup do zero",
+      "curso direito digital grátis"
+    ],
+    "deliverables": [
+      "Campanhas B2B orientadas para fundadores e empresas digitais buscando segurança societária e contratual",
+      "Negativação rigorosa de modelos prontos gratuitos, minutas em Word e vagas de emprego",
+      "Comunicação jurídica sóbria e informativa em conformidade com o Provimento 205/2021 do CFOAB",
+      "Canal de WhatsApp corporativo preparado para triagem inicial de estágio da startup e demanda jurídica"
+    ],
+    "regulatoryNote": "Conforme o Provimento 205/2021 do CFOAB: atuação informativa, sem mercantilização ou captação abusiva.",
+    "faqs": [
+      {
+        "q": "Como evitar estudantes ou curiosos baixando minutas gratuitas de vesting e acordo de sócios?",
+        "a": "Excluímos termos como 'modelo', 'minuta', 'word', 'pdf' e 'grátis', concentrando o orçamento em buscas por assessoria jurídica e escritório especializado."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Nosso escritório atua com Direito para Startups e Tecnologia e queremos gerar demandas B2B pelo Google."
+  },
+  "dtm-e-dor-orofacial": {
+    "slug": "dtm-e-dor-orofacial",
+    "nome": "Especialistas em DTM, Bruxismo e Dor Orofacial",
+    "badge": "Google Ads · DTM & Dor Orofacial",
+    "headline": "Google Ads e Maps para Dentistas Especialistas em DTM, Bruxismo e Dor Orofacial",
+    "subheadline": "Capte pacientes particulares sofrendo com dor na ATM, estalos mandibulares, travamento e bruxismo severo que buscam tratamento odontológico especializado.",
+    "campaignFocus": "Tratamento de disfunção temporomandibular (DTM) + Bruxismo + Placa estabilizadora personalizada",
+    "typicalIntent": "Pacientes com dor crônica na mandíbula, ouvido ou cabeça buscando especialista em ATM/DTM",
+    "bottomFunnelKeywords": [
+      "dentista especialista em dtm e atm perto de mim",
+      "tratamento bruxismo e dor na mandíbula",
+      "placa miorrelaxante personalizada dentista",
+      "especialista dor orofacial consulta particular",
+      "clínica tratamento estalo na atm"
+    ],
+    "negativeKeywords": [
+      "placa bruxismo farmácia barata",
+      "protetor bucal silicone mercado livre",
+      "convênio odontológico",
+      "sus gratuito",
+      "exercício caseiro atm"
+    ],
+    "deliverables": [
+      "Campanhas separadas para sintomas de dor na ATM/mandíbula e atendimento de bruxismo especializado",
+      "Negativação severa de plaquinhas genéricas de farmácia, e-commerce e buscas por convênio",
+      "Google Meu Negócio estruturado com categoria específica e depoimentos sobre alívio e acolhimento",
+      "Script de recepção no WhatsApp conduzindo o paciente para avaliação diagnóstica presencial"
+    ],
+    "regulatoryNote": "Em conformidade com o Código de Ética Odontológica (CFO): comunicação informativa sem divulgação de preços ou promessa de resultado.",
+    "faqs": [
+      {
+        "q": "Como filtrar pacientes que querem apenas comprar uma placa barata pela internet?",
+        "a": "Negativamos termos como 'mercado livre', 'shopee', 'silicone', 'farmácia' e 'moldável', destacando nos anúncios a avaliação clínica e o diagnóstico da DTM."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou especialista em DTM e Dor Orofacial e quero atrair mais pacientes particulares pelo Google."
+  },
+  "medicina-hiperbarica": {
+    "slug": "medicina-hiperbarica",
+    "nome": "Clínicas de Oxigenoterapia Hiperbárica",
+    "badge": "Google Ads · Medicina Hiperbárica",
+    "headline": "Google Ads e Google Meu Negócio para Clínicas de Oxigenoterapia Hiperbárica",
+    "subheadline": "Atraia pacientes particulares e indicações pós-cirúrgicas buscando câmara hiperbárica para cicatrização de feridas complexas, pé diabético e recuperação tecidual.",
+    "campaignFocus": "Tratamento de feridas complexas + Pé diabético + Pós-operatório assistido em câmara hiperbárica",
+    "typicalIntent": "Pacientes e familiares com encaminhamento médico ou necessidade urgente de suporte à cicatrização",
+    "bottomFunnelKeywords": [
+      "clínica de oxigenoterapia hiperbárica perto de mim",
+      "sessão câmara hiperbárica particular preço",
+      "tratamento hiperbárica pé diabético e feridas",
+      "médico hiperbarista avaliação clínica",
+      "câmara hiperbárica pós operatório clínica"
+    ],
+    "negativeKeywords": [
+      "comprar câmara usada",
+      "sus gratuito",
+      "mergulho curso",
+      "pomada cicatrizante barata",
+      "vaga enfermeiro"
+    ],
+    "deliverables": [
+      "Campanhas segmentadas por indicação clínica (feridas vasculares/pé diabético, osteomielite e pós-operatório)",
+      "Negativação de venda de equipamentos, mergulho recreativo e curativos caseiros",
+      "Otimização no Google Maps com fotos reais das câmaras, acessibilidade e avaliações de pacientes",
+      "Atendimento ágil via WhatsApp para conferência de pedido médico e agendamento da avaliação inicial"
+    ],
+    "regulatoryNote": "Em estrita observância à Resolução CFM nº 2.336/2023: publicidade médica informativa e sem promessas de cura.",
+    "faqs": [
+      {
+        "q": "Como evitar cliques de pessoas procurando comprar câmaras portáteis ou fazer cursos de mergulho?",
+        "a": "Isolamos palavras-chave clínicas ('clínica de medicina hiperbárica', 'sessão oxigenoterapia hiperbárica') e negativamos termos comerciais de venda e mergulho."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Administramos uma clínica de medicina hiperbárica e queremos ampliar nossos atendimentos particulares no Google."
+  },
+  "radiologia-intervencionista": {
+    "slug": "radiologia-intervencionista",
+    "nome": "Radiologistas Intervencionistas e Procedimentos Minimamente Invasivos",
+    "badge": "Google Ads · Radiologia Intervencionista",
+    "headline": "Google Ads e Maps para Radiologia Intervencionista e Embolizações Minimamente Invasivas",
+    "subheadline": "Posicione sua prática para pacientes particulares buscando embolização de miomas, embolização prostática, ablação tumoral e biópsias guiadas por imagem.",
+    "campaignFocus": "Embolização uterina e prostática + Ablação percutânea + Biópsias guiadas por imagem",
+    "typicalIntent": "Pacientes com indicação prévia buscando alternativa minimamente invasiva à cirurgia aberta",
+    "bottomFunnelKeywords": [
+      "radiologista intervencionista particular perto de mim",
+      "embolização de miomas uterinos médico especialista",
+      "embolização da próstata consulta especialista",
+      "biópsia guiada por tomografia agendamento particular",
+      "ablação de nódulos por radiofrequência médico"
+    ],
+    "negativeKeywords": [
+      "curso técnico radiologia",
+      "vaga tecnólogo",
+      "sus gratuito",
+      "tabela preço exame simples",
+      "apostila raio x"
+    ],
+    "deliverables": [
+      "Grupos de anúncios dedicados por procedimento de alta complexidade (embolizações, ablações e biópsias guiadas)",
+      "Negativação de cursos técnicos de radiologia, vagas hospitalares e exames diagnósticos simples",
+      "Perfil no Google Maps reforçando atuação hospitalar, credenciais RQE e atendimento particular",
+      "Fluxo de WhatsApp estruturado para recepção de laudos e exames de imagem antes da consulta"
+    ],
+    "regulatoryNote": "Em conformidade com a Resolução CFM nº 2.336/2023: divulgação estritamente informativa e ética dos procedimentos médicos.",
+    "faqs": [
+      {
+        "q": "É possível captar pacientes específicos para embolização de miomas ou próstata via Google Ads?",
+        "a": "Sim. Pacientes frequentemente pesquisam alternativas menos invasivas após recomendação cirúrgica e encontram nos anúncios de pesquisa a consulta informativa com o especialista."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou radiologista intervencionista e quero atrair pacientes particulares qualificados pelo Google."
+  },
+  "neuropediatria": {
+    "slug": "neuropediatria",
+    "nome": "Neuropediatras e Clínicas de Neurodesenvolvimento",
+    "badge": "Google Ads · Neuropediatria",
+    "headline": "Google Ads e Google Meu Negócio para Neuropediatras e Neurodesenvolvimento Infantil",
+    "subheadline": "Atraia famílias buscando avaliação médica particular especializada em TEA, TDAH, atrasos do neurodesenvolvimento e epilepsia infantil, com estrita observância ética do CFM.",
+    "campaignFocus": "Consultas neuropediátricas particulares + Avaliação diagnóstica infantil + Google Maps Local",
+    "typicalIntent": "Pais e responsáveis buscando diagnóstico preciso, acolhimento e agilidade no atendimento particular",
+    "bottomFunnelKeywords": [
+      "neuropediatra particular perto de mim",
+      "médico neuropediatra especialista tea e tdah",
+      "consulta neuropediatra avaliação infantil",
+      "clínica de neurodesenvolvimento infantil particular",
+      "neuropediatra epilepsia infantil consulta"
+    ],
+    "negativeKeywords": [
+      "sus gratuito",
+      "fila prefeitura",
+      "laudo grátis",
+      "vaga fonoaudiólogo",
+      "curso autismo pdf"
+    ],
+    "deliverables": [
+      "Campanhas éticas segmentadas por demanda clínica (avaliação do neurodesenvolvimento, TDAH, TEA e cefaleias/epilepsia infantil)",
+      "Negativação rigorosa de filas públicas, apostilas gratuitas e vagas de emprego multidisciplinar",
+      "Otimização do Perfil da Empresa no Google Maps destacando RQE, ambiente acolhedor e localização",
+      "Atendimento consultivo via WhatsApp para orientar pais sobre documentos e exames prévios antes da consulta"
+    ],
+    "regulatoryNote": "Em estrita observância à Resolução CFM nº 2.336/2023: comunicação médica informativa, sóbria e sem promessas terapêuticas.",
+    "faqs": [
+      {
+        "q": "Como posicionar um consultório de neuropediatria no Google sem atrair buscas de atendimento gratuito?",
+        "a": "Combinamos palavras-chave de intenção particular com listas negativas para termos públicos e anúncios claros sobre o formato de consulta privada e registro profissional."
+      }
+    ],
+    "waMessage": "Olá, Leonardo! Sou neuropediatra e quero estruturar minha captação ética de consultas particulares no Google."
+  },
+
   "automacao-industrial-e-paineis": {
     "slug": "automacao-industrial-e-paineis",
     "nome": "Empresas de Automação Industrial, CLPs e Painéis Elétricos",

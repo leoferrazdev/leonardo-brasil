@@ -14,7 +14,63 @@ interface CityMeta {
   descriptionSnippet: string;
 }
 
-const CITIES_METADATA: Record<string, CityMeta> = {
+const CITIES_METADATA: Record<string, CityMeta> = {  "brusque": {
+    name: "Brusque",
+    state: "Santa Catarina",
+    uf: "SC",
+    regiao: "no reconhecido polo têxtil, metalmecânico, comercial e de serviços de alto valor do Vale do Itajaí-Mirim",
+    descriptionSnippet: "em Brusque e no Vale do Itajaí (SC)",
+  },
+  "viamao": {
+    name: "Viamão",
+    state: "Rio Grande do Sul",
+    uf: "RS",
+    regiao: "no importante polo comercial, residencial e de serviços da Região Metropolitana de Porto Alegre",
+    descriptionSnippet: "em Viamão e na Grande Porto Alegre (RS)",
+  },
+  "duque-de-caxias": {
+    name: "Duque de Caxias",
+    state: "Rio de Janeiro",
+    uf: "RJ",
+    regiao: "no maior polo petroquímico, logístico, industrial e comercial da Região Metropolitana do Rio",
+    descriptionSnippet: "em Duque de Caxias e Grande Rio (RJ)",
+  },
+  "nova-iguacu": {
+    name: "Nova Iguaçu",
+    state: "Rio de Janeiro",
+    uf: "RJ",
+    regiao: "na maior economia e polo médico, jurídico e comercial da Baixada Fluminense",
+    descriptionSnippet: "em Nova Iguaçu e na Baixada Fluminense (RJ)",
+  },
+  "rio-claro": {
+    name: "Rio Claro",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no tradicional polo industrial, universitário e de serviços especializados do Centro-Leste Paulista",
+    descriptionSnippet: "em Rio Claro e região (SP)",
+  },
+  "jacarei": {
+    name: "Jacareí",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no consolidado polo industrial, logístico e de clínicas particulares do Vale do Paraíba",
+    descriptionSnippet: "em Jacareí e no Vale do Paraíba (SP)",
+  },
+  "taboao-da-serra": {
+    name: "Taboão da Serra",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no denso polo comercial, médico e de serviços estratégicos do Sudoeste da Grande São Paulo",
+    descriptionSnippet: "em Taboão da Serra e Região Sudoeste da Grande SP",
+  },
+  "diadema": {
+    name: "Diadema",
+    state: "São Paulo",
+    uf: "SP",
+    regiao: "no importante polo industrial, metalúrgico, químico e de serviços do Grande ABC Paulista",
+    descriptionSnippet: "em Diadema e no Grande ABC (SP)",
+  },
+
   "gravatai": {
     name: "Gravataí",
     state: "Rio Grande do Sul",

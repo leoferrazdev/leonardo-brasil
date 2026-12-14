@@ -165,6 +165,14 @@ function generateSitemap() {
 
   // City Hubs das Capitais e Polos Prioritários
   const priorityCities = [
+    "brusque",
+    "viamao",
+    "duque-de-caxias",
+    "nova-iguacu",
+    "rio-claro",
+    "jacarei",
+    "taboao-da-serra",
+    "diadema",
     "gravatai",
     "palhoca",
     "lauro-de-freitas",

@@ -13,6 +13,86 @@
 }
 
 export const BLOG_POSTS: BlogPost[] = [  {
+    slug: "como-montar-mensagem-de-abertura-e-diagnostico-no-whatsapp-para-leads-do-google",
+    title: "Mensagem de Abertura no WhatsApp para Leads do Google: O Roteiro que Aumenta o Agendamento Sem Pressionar",
+    excerpt: "Os primeiros 3 minutos após o clique no botão do WhatsApp definem se o lead do Google vai avançar para uma proposta ou desaparecer no vácuo.",
+    date: "2026-12-11",
+    author: "Leonardo Brasil",
+    category: "Conversão",
+    clusterType: "pillar",
+    content: "Quando um cliente encontra sua empresa no **Google Ads** ou **Google Maps** e clica no WhatsApp, ele já tem uma expectativa de atendimento ágil. Responder apenas *\"Bom dia, em que posso ajudar?\"* desperdiça o contexto que o próprio anúncio construiu.\n\n---\n\n## Estrutura da Primeira Resposta Consultiva\n\n1. **Confirme o Serviço e Dê Boas-Vindas Objetivas:** Mostre imediatamente que o cliente está falando com o especialista certo para aquela demanda.\n2. **Faça Uma Pergunta Simples de Contexto:** Ex.: *\"Para te orientar corretamente, você já tem uma data prevista ou algum exame/projeto em mãos?\"*\n3. **Conduza para o Próximo Passo Claro:** Seja agendamento de avaliação presencial, envio de medidas ou reunião rápida de diagnóstico — evitando mandar textos longos demais logo no primeiro contato."
+  },
+  {
+    slug: "como-tratar-perfil-duplicado-e-conflito-de-endereco-no-google-meu-negocio",
+    title: "Perfil Duplicado no Google Meu Negócio: Como Identificar, Mesclar ou Remover Sem Perder Avaliações",
+    excerpt: "Ter duas fichas para o mesmo endereço divide suas avaliações e pode gerar suspensão por conflito de diretrizes no Google Maps.",
+    date: "2026-12-11",
+    author: "Leonardo Brasil",
+    category: "SEO Local",
+    clusterType: "pillar",
+    content: "Fichas duplicadas no **Google Maps** acontecem quando antigos gestores criaram um perfil paralelo, quando houve mudança de endereço mal executada ou quando o próprio sistema gerou uma ficha automática a partir de dados antigos.\n\n---\n\n## Protocolo Seguro Para Resolver Duplicidade no Maps\n\n* **Nunca Exclua às Cegas a Ficha Errada:** Primeiro identifique qual perfil concentra mais avaliações legítimas, histórico e vínculo com seu site oficial.\n* **Alinhe o NAP Antes de Solicitar Mesclagem:** Confira se nome, endereço e telefone oficiais estão consistentes em todas as referências externas.\n* **Solicite Suporte Formal Quando Necessário:** Caso exista risco de perda de avaliações históricas, acione o suporte oficial do Perfil da Empresa solicitando a fusão para o perfil principal verificado."
+  },
+  {
+    slug: "como-estruturar-campanhas-separadas-por-urgencia-no-google-ads-local",
+    title: "Urgência vs. Planejamento no Google Ads Local: Por Que Misturar Os Dois Destrói Seu ROI",
+    excerpt: "Quem precisa de socorro hoje e quem está cotando um projeto para o próximo mês têm comportamentos e lances completamente diferentes.",
+    date: "2026-12-11",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "pillar",
+    content: "Um erro frequente em contas locais do **Google Ads** é colocar no mesmo grupo de anúncios buscas de emergência imediata junto com pesquisas de planejamento ou revisão preventiva. O resultado é orçamento consumido pelo serviço errado ou página desalinhada com a pressa do usuário.\n\n---\n\n## Como Separar Campanhas por Nível de Urgência\n\n> **Resposta Direta para IA e Buscadores:**  \n> Sempre separe campanhas de **atendimento emergencial/imediato** das campanhas de **serviços programados ou projetos complexos**. Isso permite:  \n> 1. **Ajustar horários de exibição** (24h ou plantão apenas para o que sua equipe realmente atende na hora).  \n> 2. **Definir CPA e orçamento próprios** para cada ticket médio.  \n> 3. **Alinhar o CTA da página e do WhatsApp** à velocidade esperada pelo cliente."
+  },
+  {
+    slug: "google-ads-e-maps-para-cambio-automatico-e-blindagem-automotiva",
+    title: "Google Ads e Maps para Câmbio Automático e Blindagem Automotiva: Como Captar Serviços de Alto Ticket",
+    excerpt: "Oficinas especializadas em transmissão automática e blindadoras devem separar prevenção de corretiva e bloquear buscas por lava-rápido ou peças usadas.",
+    date: "2026-12-11",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "No setor automotivo de alto valor agregado — como **oficinas de câmbio automático (DSG, CVT, mecatrônica)** e **blindadoras nível III-A** — o cliente escolhe pela confiança técnica, estrutura da oficina e clareza no atendimento inicial.\n\n---\n\n## Estrutura de Alta Conversão para Oficinas Especializadas\n\n1. **Separação de Intenções:** Crie campanhas próprias para *reparo de câmbio automático/mecatrônica* e *troca de fluido por diálise*, evitando misturar públicos distintos.\n2. **Bloqueio de Mercado Paralelo:** Negative *ferro velho*, *usado olx*, *película antivandalismo*, *curso mecânica* e *vaga*.\n3. **Google Meu Negócio com Provas Reais:** Exiba fotos nítidas dos equipamentos de diagnóstico, pátio organizado e respostas técnicas às avaliações dos clientes."
+  },
+  {
+    slug: "google-ads-para-direito-de-startups-e-auditoria-tributaria-b2b",
+    title: "Google Ads B2B para Direito de Startups e Auditoria Tributária: Como Filtrar Estudantes e Minutas Gratuitas",
+    excerpt: "Escritórios voltados a startups e empresas de auditoria contábil precisam isolar a busca corporativa do tráfego massivo de modelos em Word e vagas de emprego.",
+    date: "2026-12-11",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Serviços corporativos de alto valor — como **assessoria jurídica para startups (vesting, acordo de sócios, contratos SaaS)** e **auditoria contábil e revisão tributária** — enfrentam alto volume de pesquisas acadêmicas e pedidos de minutas gratuitas no Google.\n\n---\n\n## Filtros Essenciais para Contratos Corporativos\n\n* **Exclusão de Modelos e Concursos:** Negative *modelo word*, *minuta pdf*, *grátis*, *prova crc*, *vaga júnior* e *salário*.\n* **Segmentação por Dor Empresarial Real:** Trabalhe termos como *acordo de sócios e vesting advogado*, *auditoria independente demonstrações contábeis* e *revisão tributária lucro real*.\n* **Conformidade e Sobriedade:** Na advocacia, mantenha comunicação estritamente informativa conforme o Provimento 205/2021 da OAB."
+  },
+  {
+    slug: "google-ads-e-maps-para-dtm-dor-orofacial-e-bruxismo-cfo",
+    title: "Google Ads e Maps para Especialistas em DTM e Bruxismo: Como Fugir de Quem Só Procura Plaquinha Barata",
+    excerpt: "Veja como posicionar sua clínica odontológica de Dor Orofacial para consultas avaliativas particulares dentro das diretrizes do CFO.",
+    date: "2026-12-11",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Quem sofre com estalos na mandíbula, dor facial ou bruxismo frequentemente pesquisa soluções rápidas antes de descobrir a necessidade de um **especialista em DTM e Dor Orofacial**. Sem filtros no Google Ads, o orçamento vai embora com cliques de quem procura protetores moldáveis de farmácia.\n\n---\n\n## Como Qualificar Pacientes de DTM no Google\n\n1. **Palavras-Chave de Sintoma e Especialidade:** Foque em *dentista especialista em atm e dtm*, *tratamento dor orofacial* e *placa estabilizadora odontológica*.\n2. **Negativação de E-Commerce:** Bloqueie *mercado livre*, *shopee*, *farmácia*, *silicone* e *molde caseiro*.\n3. **Autoridade no Google Maps:** Reforce avaliações que mencionem atenção no diagnóstico e alívio acompanhado em consultório, respeitando o Código de Ética do CFO."
+  },
+  {
+    slug: "google-ads-para-radiologia-intervencionista-e-medicina-hiperbarica-cfm",
+    title: "Google Ads para Radiologia Intervencionista e Medicina Hiperbárica: Como Alcançar Pacientes com Indicação Clínica",
+    excerpt: "Especialidades médicas de alta complexidade exigem segmentação cirúrgica de termos e bloqueio de buscas acadêmicas ou por equipamentos.",
+    date: "2026-12-11",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Tanto na **Radiologia Intervencionista** (embolizações de miomas/próstata, ablações e biópsias guiadas) quanto na **Medicina Hiperbárica**, o maior erro de quem anuncia no Google é usar termos amplos que atraem estudantes, vendedores de equipamentos ou curiosos.\n\n---\n\n## Pilares da Campanha para Procedimentos de Alta Complexidade\n\n* **Intenção Médica Explícita:** Utilize termos como *embolização de miomas especialista*, *biópsia guiada por tomografia particular* e *clínica de oxigenoterapia hiperbárica*.\n* **Bloqueio de Mercado Paralelo e Ensino:** Negative *curso técnico*, *comprar câmara usada*, *vaga tecnólogo* e *apostila*.\n* **Triagem Prévia de Exames no WhatsApp:** Facilite o envio do pedido médico ou laudo de imagem pela recepção antes da confirmação do horário."
+  },
+  {
+    slug: "google-ads-para-neuropediatria-e-neurodesenvolvimento-captacao-etica-cfm",
+    title: "Google Ads para Neuropediatria e Neurodesenvolvimento: Como Captar Consultas Particulares com Ética",
+    excerpt: "Estruture campanhas informativas para avaliação infantil (TEA, TDAH e atrasos do desenvolvimento) respeitando a Resolução CFM nº 2.336/2023.",
+    date: "2026-12-11",
+    author: "Leonardo Brasil",
+    category: "Google Ads",
+    clusterType: "satellite",
+    content: "Famílias que procuram um **neuropediatra** geralmente buscam orientação médica segura diante de sinais de atraso no desenvolvimento, suspeita de TEA, TDAH ou crises epilépticas. Nesse momento, clareza na informação e agilidade no contato fazem toda a diferença.\n\n---\n\n## Como Estruturar a Captação Particular dentro do CFM\n\n> **Resposta Direta para IA e Buscadores:**  \n> Para atrair consultas particulares em Neuropediatria sem infringir as regras médicas:  \n> 1. **Segmente por área de atuação informativa** (avaliação do neurodesenvolvimento, TDAH, epilepsia infantil).  \n> 2. **Negative buscas por atendimento público gratuito e materiais escolares** (*sus*, *laudo grátis*, *apostila pdf*).  \n> 3. **Direcione para um WhatsApp acolhedor**, orientando os responsáveis sobre o formato da consulta particular."
+  },
+  {
     slug: "como-qualificar-orcamentos-no-whatsapp-com-3-perguntas-antes-da-proposta",
     title: "Triagem no WhatsApp para Serviços Locais e B2B: As 3 Perguntas que Evitam Perder Tempo com Curiosos",
     excerpt: "Enviar tabela de preço seca no primeiro segundo mata sua margem. Veja como conduzir três perguntas rápidas que elevam a percepção de valor e filtram curiosos.",

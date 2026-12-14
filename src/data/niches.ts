@@ -11,7 +11,135 @@ export interface NicheData {
   waMessage: string;
 }
 
-export const NICHES: NicheData[] = [
+export const NICHES: NicheData[] = [  {
+    slug: "blindagem-automotiva",
+    title: "Google Meu Negócio para Blindagem Automotiva | Leonardo Brasil",
+    description: "Coloque seu negócio de Blindagem Automotiva no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Blindagem Automotiva",
+    h1: "Sua empresa de Blindagem Automotiva fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Capte proprietários e frotas executivas buscando blindagem nível III-A certificada, recuperação de vidros delaminados, revisão de suspensão e regularização documental.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Blindagem Automotiva",
+    waMessage: "Olá, Leonardo! Atuamos com blindagem automotiva e queremos gerar mais orçamentos qualificados pelo Google."
+  },
+  {
+    slug: "cambio-automatico-e-transmissao",
+    title: "Google Meu Negócio para Câmbio Automático | Leonardo Brasil",
+    description: "Coloque seu negócio de Câmbio Automático no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Câmbio Automático",
+    h1: "Sua empresa de Câmbio Automático fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Atraia proprietários de veículos automáticos e premium buscando diagnóstico de mecatrônica, troca completa de fluido por diálise e reparo de câmbio DSG, CVT e AL4.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Câmbio Automático",
+    waMessage: "Olá, Leonardo! Temos oficina especializada em câmbio automático e queremos aumentar os agendamentos qualificados pelo Google."
+  },
+  {
+    slug: "auditoria-contabil-e-tributaria",
+    title: "Google Meu Negócio para Auditoria & Revisão Fiscal | Leonardo Brasil",
+    description: "Coloque seu negócio de Auditoria & Revisão Fiscal no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Auditoria & Revisão Fiscal",
+    h1: "Sua empresa de Auditoria & Revisão Fiscal fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Feche contratos corporativos de auditoria de demonstrações contábeis, due diligence financeira, compliance fiscal e revisão tributária para médias e grandes empresas.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Auditoria & Revisão Fiscal",
+    waMessage: "Olá, Leonardo! Atuamos com auditoria contábil e revisão tributária e queremos fechar novos contratos B2B pelo Google."
+  },
+  {
+    slug: "direito-startups-e-contratos-tech",
+    title: "Google Meu Negócio para Direito para Startups | Leonardo Brasil",
+    description: "Coloque seu negócio de Direito para Startups no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Direito para Startups",
+    h1: "Sua empresa de Direito para Startups fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Posicione seu escritório para founders e empresas de tecnologia que precisam de acordo de sócios, vesting, mútuo conversível, contratos SaaS e adequação jurídica.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Direito para Startups",
+    waMessage: "Olá, Leonardo! Nosso escritório atua com Direito para Startups e Tecnologia e queremos gerar demandas B2B pelo Google."
+  },
+  {
+    slug: "dtm-e-dor-orofacial",
+    title: "Google Meu Negócio para DTM & Dor Orofacial | Leonardo Brasil",
+    description: "Coloque seu negócio de DTM & Dor Orofacial no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "DTM & Dor Orofacial",
+    h1: "Sua empresa de DTM & Dor Orofacial fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Capte pacientes particulares sofrendo com dor na ATM, estalos mandibulares, travamento e bruxismo severo que buscam tratamento odontológico especializado.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para DTM & Dor Orofacial",
+    waMessage: "Olá, Leonardo! Sou especialista em DTM e Dor Orofacial e quero atrair mais pacientes particulares pelo Google."
+  },
+  {
+    slug: "medicina-hiperbarica",
+    title: "Google Meu Negócio para Medicina Hiperbárica | Leonardo Brasil",
+    description: "Coloque seu negócio de Medicina Hiperbárica no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Medicina Hiperbárica",
+    h1: "Sua empresa de Medicina Hiperbárica fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Atraia pacientes particulares e indicações pós-cirúrgicas buscando câmara hiperbárica para cicatrização de feridas complexas, pé diabético e recuperação tecidual.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Medicina Hiperbárica",
+    waMessage: "Olá, Leonardo! Administramos uma clínica de medicina hiperbárica e queremos ampliar nossos atendimentos particulares no Google."
+  },
+  {
+    slug: "radiologia-intervencionista",
+    title: "Google Meu Negócio para Radiologia Intervencionista | Leonardo Brasil",
+    description: "Coloque seu negócio de Radiologia Intervencionista no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Radiologia Intervencionista",
+    h1: "Sua empresa de Radiologia Intervencionista fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Posicione sua prática para pacientes particulares buscando embolização de miomas, embolização prostática, ablação tumoral e biópsias guiadas por imagem.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Radiologia Intervencionista",
+    waMessage: "Olá, Leonardo! Sou radiologista intervencionista e quero atrair pacientes particulares qualificados pelo Google."
+  },
+  {
+    slug: "neuropediatria",
+    title: "Google Meu Negócio para Neuropediatria | Leonardo Brasil",
+    description: "Coloque seu negócio de Neuropediatria no Top 3 do Google Maps. Atraia clientes qualificados na sua região.",
+    badge: "Neuropediatria",
+    h1: "Sua empresa de Neuropediatria fora do Top 3 do Google Maps? Crie uma ",
+    h1Highlight: "máquina de clientes qualificados no Google.",
+    subheadline: "Atraia famílias buscando avaliação médica particular especializada em TEA, TDAH, atrasos do neurodesenvolvimento e epilepsia infantil, com estrita observância ética do CFM.",
+    painPoints: [
+      "Perfil no Google Maps invisível perdendo clientes para concorrentes da região",
+      "Poucas avaliações e sem palavras-chave estratégicas nas respostas da empresa",
+      "Falta de previsibilidade na captação de clientes e serviços de alto valor"
+    ],
+    ctaText: "Diagnóstico de Google Meu Negócio para Neuropediatria",
+    waMessage: "Olá, Leonardo! Sou neuropediatra e quero estruturar minha captação ética de consultas particulares no Google."
+  },
+
   {
     slug: "automacao-industrial-e-paineis",
     title: "Google Meu Negócio para Automação Industrial | Leonardo Brasil",

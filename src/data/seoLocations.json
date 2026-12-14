@@ -28472,6 +28472,38 @@
     {
       "slug": "automacao-industrial-e-paineis",
       "nome": "Automação Industrial"
+    },
+    {
+      "slug": "neuropediatria",
+      "nome": "Neuropediatria"
+    },
+    {
+      "slug": "radiologia-intervencionista",
+      "nome": "Radiologia Intervencionista"
+    },
+    {
+      "slug": "medicina-hiperbarica",
+      "nome": "Medicina Hiperbárica"
+    },
+    {
+      "slug": "dtm-e-dor-orofacial",
+      "nome": "DTM & Dor Orofacial"
+    },
+    {
+      "slug": "direito-startups-e-contratos-tech",
+      "nome": "Direito para Startups"
+    },
+    {
+      "slug": "auditoria-contabil-e-tributaria",
+      "nome": "Auditoria & Revisão Fiscal"
+    },
+    {
+      "slug": "cambio-automatico-e-transmissao",
+      "nome": "Câmbio Automático"
+    },
+    {
+      "slug": "blindagem-automotiva",
+      "nome": "Blindagem Automotiva"
     }
   ]
 }

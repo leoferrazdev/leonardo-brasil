@@ -116,6 +116,14 @@ function buildRoutes() {
   const blogRoutes = blogSlugs.map((slug) => `/blog/${slug}`);
 
   const priorityCities = [
+    "brusque",
+    "viamao",
+    "duque-de-caxias",
+    "nova-iguacu",
+    "rio-claro",
+    "jacarei",
+    "taboao-da-serra",
+    "diadema",
     "gravatai",
     "palhoca",
     "lauro-de-freitas",
