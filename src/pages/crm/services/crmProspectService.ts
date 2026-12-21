@@ -3,8 +3,9 @@ import type { ProspectLead, PipelineStageId } from "../types";
 import { INITIAL_PROSPECTS } from "../data/initialProspects";
 import { resolveLeadScore } from "../utils/deterministicScoring";
 import { resolveFollowUpMessage } from "../utils/followUpGenerator";
+import { mergeProspectState } from "./prospectStateMerge.mjs";
 
-const STORAGE_KEY = "crm_prospect_leads_v22";
+const STORAGE_KEY = "crm_prospect_leads_v23";
 
 function hydrateDeterministicFields(lead: ProspectLead): ProspectLead {
   const computed = resolveLeadScore(lead);
@@ -19,45 +20,19 @@ function hydrateDeterministicFields(lead: ProspectLead): ProspectLead {
 
 export const crmProspectService = {
   async getLeads(): Promise<ProspectLead[]> {
-    // 1. Tentar ler do Supabase se configurado e houver sessão ativa
+    // Mutable stage and notes are remote; descriptive prospect data remains source-controlled.
     if (isSupabaseConfigured) {
       try {
         const { data: { session } } = await supabase.auth.getSession();
         if (session) {
           const { data, error } = await supabase
-            .from("leads")
-            .select("*")
-            .order("created_at", { ascending: false });
-
-          if (!error && data && data.length > 0) {
-            const mapped: ProspectLead[] = data.map((d: any) => ({
-              id: d.id,
-              sampleId: d.proxima_acao?.includes("sample:") ? d.proxima_acao.split("sample:")[1] : d.id,
-              name: d.nome,
-              segment: (d.interesse || "Negócio Local") as any,
-              neighborhood: "Porto Alegre" as any,
-              city: "Porto Alegre",
-              phone: d.telefone,
-              formattedPhone: d.telefone.replace(/\D/g, ""),
-              whatsappConfirmed: true,
-              mapsUrl: "",
-              opportunityClass: "Classe B (65 pts)",
-              opportunityIssue: d.proxima_acao || "",
-              searchKeyword: d.interesse || "Google Meu Negócio",
-              monthlySearches: "1.000+",
-              bloco1Volume: `Olá! Tudo bem? Falo com a equipe da *${d.nome}*?`,
-              bloco1Falha: `Olá! Tudo bem? Falo com a equipe da *${d.nome}*?`,
-              stage: (d.status === "novo" ? "a_abordar" : d.status === "em_atendimento" ? "contatado" : d.status === "qualificado" ? "em_conversa" : d.status === "convertido" ? "proposta_enviada" : "fechado_ganho") as PipelineStageId,
-              bloco1: `Olá! Tudo bem? Falo com a equipe da *${d.nome}*?`,
-              bloco2: `Gostaria de apresentar oportunidades observadas no perfil do Google.`,
-              bloco3: `O meu trabalho de Otimização e Implantação do Perfil da Empresa no Google.`,
-              bloco4: `Esse formato de trabalho é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nDiagnóstico completo, alinhamento cadastral com WhatsApp de 1 toque, blindagem contra edições, catálogo de serviços e link oficial de avaliações 5 estrelas — tudo entregue em *3 a 5 dias úteis* sem você precisar parar a operação.\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nSe fizer sentido para você, eu já libero o início esta semana pelo WhatsApp mesmo, sem reunião nem burocracia. Prefere no Pix à vista ou em 2x de R$ 250?`,
-              notes: "",
-              updatedAt: d.created_at || new Date().toISOString()
-            }));
-
-            return this.mergeWithInitial(mapped);
-          }
+            .from("crm_prospect_states")
+            .select("lead_id,stage,notes,updated_at");
+          if (error) throw error;
+          const merged = mergeProspectState(INITIAL_PROSPECTS, data || []);
+          const hydrated = merged.map(hydrateDeterministicFields);
+          this.saveLocal(hydrated);
+          return hydrated;
         }
       } catch (e) {
         console.warn("Aviso ao carregar do Supabase; usando armazenamento local:", e);
@@ -67,7 +42,7 @@ export const crmProspectService = {
     // 2. Fallback para LocalStorage (preserva stage e notes manuais + injeta novos leads + hidrata score determinístico)
     if (typeof window !== "undefined") {
       try {
-        const cached = localStorage.getItem(STORAGE_KEY) || localStorage.getItem("crm_prospect_leads_v21");
+        const cached = localStorage.getItem(STORAGE_KEY) || localStorage.getItem("crm_prospect_leads_v22") || localStorage.getItem("crm_prospect_leads_v21");
         if (cached) {
           const parsed = JSON.parse(cached);
           if (Array.isArray(parsed) && parsed.length > 0) {
@@ -82,8 +57,8 @@ export const crmProspectService = {
                       cachedLead.notes !== undefined && cachedLead.notes !== ""
                         ? cachedLead.notes
                         : fresh.notes,
-                    updatedAt: cachedLead.updatedAt || fresh.updatedAt,
                     contactedAt: cachedLead.contactedAt || fresh.contactedAt,
+                    updatedAt: cachedLead.updatedAt || fresh.updatedAt,
                   }
                 : cachedLead;
               return hydrateDeterministicFields(base);
@@ -136,33 +111,24 @@ export const crmProspectService = {
 
   async updateLeadStage(leadId: string, stage: PipelineStageId): Promise<void> {
     const currentLeads = await this.getLeads();
-    const nowIso = new Date().toISOString();
-    const updated = currentLeads.map((l) => {
-      if (l.id !== leadId) return l;
-      const contactedAt =
-        stage === "contatado"
-          ? l.contactedAt || nowIso
-          : stage === "a_abordar"
-          ? undefined
-          : l.contactedAt;
-      return hydrateDeterministicFields({ ...l, stage, contactedAt, updatedAt: nowIso });
-    });
+    const updated = currentLeads.map(l =>
+      l.id === leadId ? hydrateDeterministicFields({ ...l, stage, updatedAt: new Date().toISOString() }) : l
+    );
     this.saveLocal(updated);
 
     if (isSupabaseConfigured) {
       try {
-        const statusMap: Record<PipelineStageId, string> = {
-          a_abordar: "novo",
-          contatado: "em_atendimento",
-          em_conversa: "qualificado",
-          proposta_enviada: "em_atendimento",
-          fechado_ganho: "convertido",
-          perdido_invalido: "perdido"
-        };
-        await supabase
-          .from("leads")
-          .update({ status: statusMap[stage] })
-          .eq("id", leadId);
+        const { data: { session } } = await supabase.auth.getSession();
+        if (!session) return;
+        const current = updated.find((lead) => lead.id === leadId);
+        if (!current) return;
+        const { error } = await supabase.from("crm_prospect_states").upsert({
+          lead_id: leadId,
+          stage,
+          notes: current.notes || "",
+          updated_at: current.updatedAt,
+        }, { onConflict: "lead_id" });
+        if (error) throw error;
       } catch (e) {
         console.warn("Não foi possível sincronizar estágio com Supabase:", e);
       }
@@ -175,6 +141,24 @@ export const crmProspectService = {
       l.id === leadId ? { ...l, notes, updatedAt: new Date().toISOString() } : l
     );
     this.saveLocal(updated);
+
+    if (isSupabaseConfigured) {
+      try {
+        const { data: { session } } = await supabase.auth.getSession();
+        if (!session) return;
+        const current = updated.find((lead) => lead.id === leadId);
+        if (!current) return;
+        const { error } = await supabase.from("crm_prospect_states").upsert({
+          lead_id: leadId,
+          stage: current.stage,
+          notes,
+          updated_at: current.updatedAt,
+        }, { onConflict: "lead_id" });
+        if (error) throw error;
+      } catch (e) {
+        console.warn("Não foi possível sincronizar observação com Supabase:", e);
+      }
+    }
   },
 
   saveLocal(leads: ProspectLead[]) {
