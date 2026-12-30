@@ -23981,8 +23981,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "address": "Av. Paraguassú, 589 - Magistério, Balneário Pinhal - RS, 95599-000",
     "phone": "(51) 98639-4878",
     "formattedPhone": "5551986394878",
-    "whatsappConfirmed": true,
-    "canalStatus": "WhatsApp móvel verificado; 5º lugar ao vivo no Maps (nao_reivindicado)",
+    "whatsappConfirmed": false,
+    "canalStatus": "Sem WhatsApp ativo (verificado em 30/12/2026)",
     "mapsUrl": "https://www.google.com/maps/place/Mec%C3%A2nica+Morais/data=!4m7!3m6!1s0x95181df72719e521:0x40655e2b6289649d!8m2!3d-30.2793177!4d-50.2517072!16s%2Fg%2F11hnhkkclr!19sChIJIeUZJ_cdGJURnWSJYiteZUA?authuser=0&hl=pt-BR",
     "siteUrl": "",
     "ratingText": "4,2 ★ (14 avaliações)",
@@ -24016,7 +24016,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "perdido_invalido",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"oficina mecânica Balneário Pinhal RS\" no Google Maps agora e vi que a *Mecânica Morais* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 5º lugar e com a ficha ainda aberta como \"Reivindicar esta empresa\").\n\nQuer saber COMO faríamos para ajustar o perfil da *Mecânica Morais* e colocar a oficina no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"oficina mecânica Balneário Pinhal RS\" no Google Maps agora e vi que a *Mecânica Morais* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 5º lugar e com a ficha ainda aberta como \"Reivindicar esta empresa\").\n\nQuer saber COMO faríamos para ajustar o perfil da *Mecânica Morais* e colocar a oficina no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil da *Mecânica Morais* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 5º lugar nas buscas da região e com a ficha ainda aberta como \"Reivindicar esta empresa\", perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar a *Mecânica Morais* no Top 3 do Google Maps?",
@@ -24024,8 +24024,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco3": "Eu sou especialista em estruturação e gestão estratégica do perfil da empresa no Google.\n\nO meu trabalho de *Otimização, Implantação e Blindagem* resolve isso em 4 pilares:\n\n1. *Alinhamento e Categorias Estruturadas:* Ajuste preciso da categoria principal e secundárias (Oficina mecânica, Auto center, Auto elétrica e Reparação automotiva) para a oficina ser encontrada nas pesquisas certas em Balneário Pinhal e litoral;\n2. *Blindagem Cadastral e Proteção:* Reivindicação e blindagem das informações oficiais contra alterações automáticas do Google ou sugestões indevidas de terceiros;\n3. *Catálogo Visual na Ficha:* Cadastro dos principais serviços e diferenciais (revisão preventiva, freios, suspensão, elétrica automotiva, injeção e troca de óleo) na aba Produtos do Google Maps para ganhar relevância local;\n4. *Placa NFC de Avaliações no Google:* Entrega e configuração de uma *placa NFC de avaliações no Google por aproximação* para o balcão/recepção, facilitando que os clientes deixem avaliações reais apenas encostando o celular.",
     "bloco4": "O benefício direto é estruturar a *Mecânica Morais* para disputar o Top 3 do Google Maps para quem busca \"oficina mecânica Balneário Pinhal RS\", gerando novos motoristas e orçamentos direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil da *Mecânica Morais* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
-    "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Magistério) | Busca: \"oficina mecânica Balneário Pinhal RS\" | Posição: 5º lugar | Estrutura: Fachada comercial na Av. Paraguassú com dois elevadores automotivos vermelhos visíveis e banners de Mecânica e Troca de Óleo. | nao_reivindicado | Site: Sem site",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Magistério) | Busca: \"oficina mecânica Balneário Pinhal RS\" | Posição: 5º lugar | Estrutura: Fachada comercial na Av. Paraguassú com dois elevadores automotivos vermelhos visíveis e banners de Mecânica e Troca de Óleo. | nao_reivindicado | Site: Sem site | Número sem WhatsApp ativo verificado em 30/12/2026",
+    "updatedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-002",
@@ -24073,7 +24073,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"oficina mecânica Balneário Pinhal RS\" no Google Maps agora e vi que a *Mecânica e Elétrica Soares Car* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 10º lugar com a ficha ainda aberta como \"Reivindicar esta empresa\" e o link do site quebrado).\n\nQuer saber COMO faríamos para ajustar o perfil da *Mecânica e Elétrica Soares Car* e colocar a oficina no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"oficina mecânica Balneário Pinhal RS\" no Google Maps agora e vi que a *Mecânica e Elétrica Soares Car* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 10º lugar com a ficha ainda aberta como \"Reivindicar esta empresa\" e o link do site quebrado).\n\nQuer saber COMO faríamos para ajustar o perfil da *Mecânica e Elétrica Soares Car* e colocar a oficina no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil da *Mecânica e Elétrica Soares Car* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 10º lugar nas buscas da região com a ficha ainda aberta como \"Reivindicar esta empresa\" e o link do site quebrado, perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar a *Mecânica e Elétrica Soares Car* no Top 3 do Google Maps?",
@@ -24082,7 +24082,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar a *Mecânica e Elétrica Soares Car* para disputar o Top 3 do Google Maps para quem busca \"oficina mecânica Balneário Pinhal RS\", gerando novos motoristas e orçamentos direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil da *Mecânica e Elétrica Soares Car* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Magistério) | Busca: \"oficina mecânica Balneário Pinhal RS\" | Posição: 10º lugar | Estrutura: Galpão comercial de oficina em terreno cercado de frente para a Av. Paraguassú. | nao_reivindicado | Site: https://sites.google.com/d/1TAaCsKRPfLI-KJzB6I_rJxx82W3UKCdv/p/1L8DmpEEsR9a4AODnl2iqE0Y1DjYLqQfn/edit",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-003",
@@ -24130,7 +24131,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"auto elétrica Balneário Pinhal RS\" no Google Maps agora e vi que a *Point Car Mecânica e Auto Peças* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 5º lugar e sem site cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Point Car Mecânica e Auto Peças* e colocar a oficina no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"auto elétrica Balneário Pinhal RS\" no Google Maps agora e vi que a *Point Car Mecânica e Auto Peças* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 5º lugar e sem site cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Point Car Mecânica e Auto Peças* e colocar a oficina no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil da *Point Car Mecânica e Auto Peças* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 5º lugar nas buscas da região e sem site cadastrado na ficha, perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar a *Point Car Mecânica e Auto Peças* no Top 3 do Google Maps?",
@@ -24139,7 +24140,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar a *Point Car Mecânica e Auto Peças* para disputar o Top 3 do Google Maps para quem busca \"auto elétrica Balneário Pinhal RS\", gerando novos motoristas e orçamentos direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil da *Point Car Mecânica e Auto Peças* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Magistério) | Busca: \"auto elétrica Balneário Pinhal RS\" | Posição: 5º lugar | Estrutura: Loja e oficina estruturada na Av. Paraguassú com fachada envidraçada, letreiro Point Car e balcão de autopeças. | reivindicado | Site: Sem site",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-004",
@@ -24187,7 +24189,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"oficina mecânica Balneário Pinhal RS\" no Google Maps agora e vi que o *GPS Auto Center* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 18º lugar e sem site cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil do *GPS Auto Center* e colocar a oficina no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"oficina mecânica Balneário Pinhal RS\" no Google Maps agora e vi que o *GPS Auto Center* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 18º lugar e sem site cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil do *GPS Auto Center* e colocar a oficina no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil do *GPS Auto Center* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 18º lugar nas buscas da região e sem site cadastrado na ficha, perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar o *GPS Auto Center* no Top 3 do Google Maps?",
@@ -24196,7 +24198,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar o *GPS Auto Center* para disputar o Top 3 do Google Maps para quem busca \"oficina mecânica Balneário Pinhal RS\", gerando novos motoristas e orçamentos direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil do *GPS Auto Center* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Pinhal Sul) | Busca: \"oficina mecânica Balneário Pinhal RS\" | Posição: 18º lugar | Estrutura: Fachada comercial pintada com identificação 'AUTO ELÉTRICA GPS' e WhatsApp na parede. | reivindicado | Site: Sem site",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-005",
@@ -24244,7 +24247,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"oficina mecânica Magistério Balneário Pinhal RS\" no Google Maps agora e vi que a *Lapuente Car* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 11º lugar com a categoria cadastrada como usinagem automotiva e sem site na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Lapuente Car* e colocar a oficina no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"oficina mecânica Magistério Balneário Pinhal RS\" no Google Maps agora e vi que a *Lapuente Car* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 11º lugar com a categoria cadastrada como usinagem automotiva e sem site na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Lapuente Car* e colocar a oficina no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil da *Lapuente Car* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 11º lugar nas buscas da região com a categoria cadastrada como usinagem automotiva e sem site na ficha, perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar a *Lapuente Car* no Top 3 do Google Maps?",
@@ -24253,7 +24256,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar a *Lapuente Car* para disputar o Top 3 do Google Maps para quem busca \"oficina mecânica Magistério Balneário Pinhal RS\", gerando novos motoristas e orçamentos direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil da *Lapuente Car* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Centro) | Busca: \"oficina mecânica Magistério Balneário Pinhal RS\" | Posição: 11º lugar | Estrutura: Oficina interna equipada e organizada com elevador automotivo de duas colunas e escritório. | reivindicado | Site: Sem site",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-006",
@@ -24301,7 +24305,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"ar condicionado refrigeração Balneário Pinhal RS\" no Google Maps agora e vi que a *ClimatizaService EFS* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 6º lugar e com o link de site apontando para o Facebook em vez de um site próprio).\n\nQuer saber COMO faríamos para ajustar o perfil da *ClimatizaService EFS* e colocar a empresa no Top 3 do Google Maps disputando esses chamados de verão?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"ar condicionado refrigeração Balneário Pinhal RS\" no Google Maps agora e vi que a *ClimatizaService EFS* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 6º lugar e com o link de site apontando para o Facebook em vez de um site próprio).\n\nQuer saber COMO faríamos para ajustar o perfil da *ClimatizaService EFS* e colocar a empresa no Top 3 do Google Maps disputando esses chamados de verão?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil da *ClimatizaService EFS* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 6º lugar nas buscas da região e com o link de site apontando para o Facebook em vez de um site próprio, perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar a *ClimatizaService EFS* no Top 3 do Google Maps?",
@@ -24310,7 +24314,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar a *ClimatizaService EFS* para disputar o Top 3 do Google Maps para quem busca \"ar condicionado refrigeração Balneário Pinhal RS\", gerando novos chamados de instalação e manutenção direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil da *ClimatizaService EFS* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Túnel Verde) | Busca: \"ar condicionado refrigeração Balneário Pinhal RS\" | Posição: 6º lugar | Estrutura: Empresa consolidada de climatização em Túnel Verde com 72 avaliações, máquinas split e vídeos de obras. | reivindicado | Site: https://www.facebook.com/edersonlopes.com.br/",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-007",
@@ -24358,7 +24363,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"ar condicionado refrigeração Balneário Pinhal RS\" no Google Maps agora e vi que a *VD Ar Condicionado* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 5º lugar e sem site cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *VD Ar Condicionado* e colocar a empresa no Top 3 do Google Maps disputando esses chamados de verão?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"ar condicionado refrigeração Balneário Pinhal RS\" no Google Maps agora e vi que a *VD Ar Condicionado* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 5º lugar e sem site cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *VD Ar Condicionado* e colocar a empresa no Top 3 do Google Maps disputando esses chamados de verão?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil da *VD Ar Condicionado* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 5º lugar nas buscas da região e sem site cadastrado na ficha, perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar a *VD Ar Condicionado* no Top 3 do Google Maps?",
@@ -24367,7 +24372,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar a *VD Ar Condicionado* para disputar o Top 3 do Google Maps para quem busca \"ar condicionado refrigeração Balneário Pinhal RS\", gerando novos chamados de instalação e manutenção direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil da *VD Ar Condicionado* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Centro) | Busca: \"ar condicionado refrigeração Balneário Pinhal RS\" | Posição: 5º lugar | Estrutura: Obra estruturada com bateria de múltiplas condensadoras de ar-condicionado instaladas em suporte metálico. | reivindicado | Site: Sem site",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-008",
@@ -24415,7 +24421,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"materiais de construção Balneário Pinhal RS\" no Google Maps agora e vi que a *Santa Rita Materiais de Construção* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 5º lugar e sem site cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Santa Rita Materiais de Construção* e colocar a loja no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"materiais de construção Balneário Pinhal RS\" no Google Maps agora e vi que a *Santa Rita Materiais de Construção* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 5º lugar e sem site cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Santa Rita Materiais de Construção* e colocar a loja no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil da *Santa Rita Materiais de Construção* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 5º lugar nas buscas da região e sem site cadastrado na ficha, perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar a *Santa Rita Materiais de Construção* no Top 3 do Google Maps?",
@@ -24424,7 +24430,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar a *Santa Rita Materiais de Construção* para disputar o Top 3 do Google Maps para quem busca \"materiais de construção Balneário Pinhal RS\", gerando novos clientes e orçamentos de obra/reforma direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil da *Santa Rita Materiais de Construção* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Centro) | Busca: \"materiais de construção Balneário Pinhal RS\" | Posição: 5º lugar | Estrutura: Amplo prédio comercial amarelo na Av. Itália com letreiro Madeireira Santa Rita e pátio frontal. | reivindicado | Site: Sem site",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-009",
@@ -24472,7 +24479,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"materiais de construção Balneário Pinhal RS\" no Google Maps agora e vi que a *Scheffer Ferragem e Antenas* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 12º lugar e com a ficha ainda aberta como \"Reivindicar esta empresa\").\n\nQuer saber COMO faríamos para ajustar o perfil da *Scheffer Ferragem e Antenas* e colocar a loja no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"materiais de construção Balneário Pinhal RS\" no Google Maps agora e vi que a *Scheffer Ferragem e Antenas* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 12º lugar e com a ficha ainda aberta como \"Reivindicar esta empresa\").\n\nQuer saber COMO faríamos para ajustar o perfil da *Scheffer Ferragem e Antenas* e colocar a loja no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil da *Scheffer Ferragem e Antenas* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 12º lugar nas buscas da região e com a ficha ainda aberta como \"Reivindicar esta empresa\", perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar a *Scheffer Ferragem e Antenas* no Top 3 do Google Maps?",
@@ -24481,7 +24488,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar a *Scheffer Ferragem e Antenas* para disputar o Top 3 do Google Maps para quem busca \"materiais de construção Balneário Pinhal RS\", gerando novos clientes e orçamentos de obra/reforma direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil da *Scheffer Ferragem e Antenas* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Magistério) | Busca: \"materiais de construção Balneário Pinhal RS\" | Posição: 12º lugar | Estrutura: Loja comercial azul-turquesa na Av. Paraguassú com placa, amplo balcão interno e 107 avaliações. | nao_reivindicado | Site: Sem site",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-010",
@@ -24529,7 +24537,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"materiais de construção Balneário Pinhal RS\" no Google Maps agora e vi que o *Comercial Lima* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 13º lugar e com a ficha ainda aberta como \"Reivindicar esta empresa\").\n\nQuer saber COMO faríamos para ajustar o perfil do *Comercial Lima* e colocar a loja no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"materiais de construção Balneário Pinhal RS\" no Google Maps agora e vi que o *Comercial Lima* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 13º lugar e com a ficha ainda aberta como \"Reivindicar esta empresa\").\n\nQuer saber COMO faríamos para ajustar o perfil do *Comercial Lima* e colocar a loja no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil do *Comercial Lima* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 13º lugar nas buscas da região e com a ficha ainda aberta como \"Reivindicar esta empresa\", perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar o *Comercial Lima* no Top 3 do Google Maps?",
@@ -24538,7 +24546,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar o *Comercial Lima* para disputar o Top 3 do Google Maps para quem busca \"materiais de construção Balneário Pinhal RS\", gerando novos clientes e orçamentos de obra/reforma direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil do *Comercial Lima* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Pinheira) | Busca: \"materiais de construção Balneário Pinhal RS\" | Posição: 13º lugar | Estrutura: Loja de materiais de construção na Av. Emancipação com letreiro pintado COMERCIAL LIMA e exposição frontal de materiais. | nao_reivindicado | Site: Sem site",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-011",
@@ -24586,7 +24595,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"materiais de construção Balneário Pinhal RS\" no Google Maps agora e vi que o *Waldo Ferragem* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 17º lugar e com o link de site apontando para o Instagram em vez de um site próprio).\n\nQuer saber COMO faríamos para ajustar o perfil do *Waldo Ferragem* e colocar a loja no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"materiais de construção Balneário Pinhal RS\" no Google Maps agora e vi que o *Waldo Ferragem* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 17º lugar e com o link de site apontando para o Instagram em vez de um site próprio).\n\nQuer saber COMO faríamos para ajustar o perfil do *Waldo Ferragem* e colocar a loja no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil do *Waldo Ferragem* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 17º lugar nas buscas da região e com o link de site apontando para o Instagram em vez de um site próprio, perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar o *Waldo Ferragem* no Top 3 do Google Maps?",
@@ -24595,7 +24604,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar o *Waldo Ferragem* para disputar o Top 3 do Google Maps para quem busca \"materiais de construção Balneário Pinhal RS\", gerando novos clientes e orçamentos de obra/reforma direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil do *Waldo Ferragem* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Centro) | Busca: \"materiais de construção Balneário Pinhal RS\" | Posição: 17º lugar | Estrutura: Grande loja comercial vermelha de esquina na Av. Itália com letreiro WALDO FERRAGEM e vitrines amplas. | reivindicado | Site: https://www.instagram.com/waldoferragem?srtk=bThwMHpkMGtvaTBh",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-012",
@@ -24643,7 +24653,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"imobiliária Balneário Pinhal RS\" no Google Maps agora e vi que a *Cassia Carniel Imóveis* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 5º lugar e sem site cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Cassia Carniel Imóveis* e colocar a imobiliária no Top 3 do Google Maps disputando esses clientes de compra e temporada?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"imobiliária Balneário Pinhal RS\" no Google Maps agora e vi que a *Cassia Carniel Imóveis* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 5º lugar e sem site cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Cassia Carniel Imóveis* e colocar a imobiliária no Top 3 do Google Maps disputando esses clientes de compra e temporada?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil da *Cassia Carniel Imóveis* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 5º lugar nas buscas da região e sem site cadastrado na ficha, perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar a *Cassia Carniel Imóveis* no Top 3 do Google Maps?",
@@ -24652,7 +24662,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar a *Cassia Carniel Imóveis* para disputar o Top 3 do Google Maps para quem busca \"imobiliária Balneário Pinhal RS\", gerando novos interessados em compra e locação de temporada direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil da *Cassia Carniel Imóveis* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Centro) | Busca: \"imobiliária Balneário Pinhal RS\" | Posição: 5º lugar | Estrutura: Prédio comercial de dois andares com fachada envidraçada na Av. Itália, 4600 e CRECI institucional. | reivindicado | Site: Sem site",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-013",
@@ -24700,7 +24711,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"imobiliária Balneário Pinhal RS\" no Google Maps agora e vi que a *Ildo Imóveis* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 8º lugar e sem horário de funcionamento nem catálogo cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Ildo Imóveis* e colocar a imobiliária no Top 3 do Google Maps disputando esses clientes de compra e temporada?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"imobiliária Balneário Pinhal RS\" no Google Maps agora e vi que a *Ildo Imóveis* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 8º lugar e sem horário de funcionamento nem catálogo cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Ildo Imóveis* e colocar a imobiliária no Top 3 do Google Maps disputando esses clientes de compra e temporada?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil da *Ildo Imóveis* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 8º lugar nas buscas da região e sem horário de funcionamento nem catálogo cadastrado na ficha, perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar a *Ildo Imóveis* no Top 3 do Google Maps?",
@@ -24709,7 +24720,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar a *Ildo Imóveis* para disputar o Top 3 do Google Maps para quem busca \"imobiliária Balneário Pinhal RS\", gerando novos interessados em compra e locação de temporada direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil da *Ildo Imóveis* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Magistério) | Busca: \"imobiliária Balneário Pinhal RS\" | Posição: 8º lugar | Estrutura: Sede própria térrea com letreiro ILDO IMÓVEIS e totem na calçada na R. Gen. Câmara, 490. | reivindicado | Site: http://www.ildoimoveisrs.com.br/",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-014",
@@ -24757,7 +24769,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"imobiliária Balneário Pinhal RS\" no Google Maps agora e vi que a *Clóvis Imóveis* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 17º lugar com a ficha ainda aberta como \"Reivindicar esta empresa\" e o site apontando para outra corretora).\n\nQuer saber COMO faríamos para ajustar o perfil da *Clóvis Imóveis* e colocar a imobiliária no Top 3 do Google Maps disputando esses clientes de compra e temporada?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"imobiliária Balneário Pinhal RS\" no Google Maps agora e vi que a *Clóvis Imóveis* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 17º lugar com a ficha ainda aberta como \"Reivindicar esta empresa\" e o site apontando para outra corretora).\n\nQuer saber COMO faríamos para ajustar o perfil da *Clóvis Imóveis* e colocar a imobiliária no Top 3 do Google Maps disputando esses clientes de compra e temporada?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil da *Clóvis Imóveis* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 17º lugar nas buscas da região com a ficha ainda aberta como \"Reivindicar esta empresa\" e o site apontando para outra corretora, perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar a *Clóvis Imóveis* no Top 3 do Google Maps?",
@@ -24766,7 +24778,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar a *Clóvis Imóveis* para disputar o Top 3 do Google Maps para quem busca \"imobiliária Balneário Pinhal RS\", gerando novos interessados em compra e locação de temporada direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil da *Clóvis Imóveis* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Centro) | Busca: \"imobiliária Balneário Pinhal RS\" | Posição: 17º lugar | Estrutura: Prédio comercial de esquina com amplas vitrines de vidro no térreo na Av. Itália, 2580. | nao_reivindicado | Site: http://anavasconceloscorretora.com.br/",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-015",
@@ -24813,7 +24826,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"imobiliária Balneário Pinhal RS\" no Google Maps agora e vi que a *Letícia Bernardo Imóveis* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 11º lugar e sem catálogo cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Letícia Bernardo Imóveis* e colocar a imobiliária no Top 3 do Google Maps disputando esses clientes de compra e temporada?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"imobiliária Balneário Pinhal RS\" no Google Maps agora e vi que a *Letícia Bernardo Imóveis* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 11º lugar e sem catálogo cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Letícia Bernardo Imóveis* e colocar a imobiliária no Top 3 do Google Maps disputando esses clientes de compra e temporada?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil da *Letícia Bernardo Imóveis* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 11º lugar nas buscas da região e sem catálogo cadastrado na ficha, perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar a *Letícia Bernardo Imóveis* no Top 3 do Google Maps?",
@@ -24822,7 +24835,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar a *Letícia Bernardo Imóveis* para disputar o Top 3 do Google Maps para quem busca \"imobiliária Balneário Pinhal RS\", gerando novos interessados em compra e locação de temporada direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil da *Letícia Bernardo Imóveis* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Centro) | Busca: \"imobiliária Balneário Pinhal RS\" | Posição: 11º lugar | Estrutura: Escritório comercial térreo envidraçado com vitrine de imóveis e letreiro superior na Av. Itália. | reivindicado | Site: https://leticiabernardoimoveis.com/?utm_source=google&utm_medium=perfil",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-016",
@@ -24835,8 +24849,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "address": "R. Santo Antônio, 25 - Centro, Balneário Pinhal - RS, 95599-000",
     "phone": "(51) 99639-5494",
     "formattedPhone": "5551996395494",
-    "whatsappConfirmed": true,
-    "canalStatus": "WhatsApp móvel verificado; 16º lugar ao vivo no Maps (nao_reivindicado)",
+    "whatsappConfirmed": false,
+    "canalStatus": "Sem WhatsApp ativo (verificado em 30/12/2026)",
     "mapsUrl": "https://www.google.com/maps/place/Pousada+Scuna/@-30.250825,-50.2322713,17z/data=!3m1!4b1!4m9!3m8!1s0x95181ba28a3b8ca5:0x8761b50de5f9e7dc!5m2!4m1!1i2!8m2!3d-30.250825!4d-50.2322713!16s%2Fg%2F11hbnz10c6?authuser=0&hl=pt-BR",
     "siteUrl": "",
     "ratingText": "4,2 ★ (95 avaliações)",
@@ -24870,7 +24884,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "perdido_invalido",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"pousada hotel Balneário Pinhal RS\" no Google Maps agora e vi que a *Pousada Scuna* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 16º lugar e com a ficha ainda aberta como \"Reivindicar esta empresa\").\n\nQuer saber COMO faríamos para ajustar o perfil da *Pousada Scuna* e colocar a pousada no Top 3 do Google Maps captando reservas diretas no WhatsApp?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"pousada hotel Balneário Pinhal RS\" no Google Maps agora e vi que a *Pousada Scuna* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 16º lugar e com a ficha ainda aberta como \"Reivindicar esta empresa\").\n\nQuer saber COMO faríamos para ajustar o perfil da *Pousada Scuna* e colocar a pousada no Top 3 do Google Maps captando reservas diretas no WhatsApp?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil da *Pousada Scuna* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 16º lugar nas buscas da região e com a ficha ainda aberta como \"Reivindicar esta empresa\", perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar a *Pousada Scuna* no Top 3 do Google Maps?",
@@ -24878,8 +24892,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco3": "Eu sou especialista em estruturação e gestão estratégica do perfil da empresa no Google.\n\nO meu trabalho de *Otimização, Implantação e Blindagem* resolve isso em 4 pilares:\n\n1. *Alinhamento e Categorias Estruturadas:* Ajuste preciso da categoria principal e secundárias (Pousada, Hotel e Hospedagem familiar) para a pousada ser encontrada nas pesquisas certas em Balneário Pinhal e litoral;\n2. *Blindagem Cadastral e Proteção:* Reivindicação e blindagem das informações oficiais contra alterações automáticas do Google ou sugestões indevidas de terceiros;\n3. *Catálogo Visual na Ficha:* Cadastro dos principais serviços e diferenciais (acomodações, suítes para casais e famílias, pacotes de verão e diárias diretas) na aba Produtos do Google Maps para ganhar relevância local;\n4. *Placa NFC de Avaliações no Google:* Entrega e configuração de uma *placa NFC de avaliações no Google por aproximação* para o balcão/recepção, facilitando que os clientes deixem avaliações reais apenas encostando o celular.",
     "bloco4": "O benefício direto é estruturar a *Pousada Scuna* para disputar o Top 3 do Google Maps para quem busca \"pousada hotel Balneário Pinhal RS\", gerando novas reservas diretas sem comissão de aplicativos direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil da *Pousada Scuna* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
-    "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Centro) | Busca: \"pousada hotel Balneário Pinhal RS\" | Posição: 16º lugar | Estrutura: Edifício comercial de pousada em dois pavimentos com sacadas e área de estacionamento no Centro. | nao_reivindicado | Site: Sem site",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Centro) | Busca: \"pousada hotel Balneário Pinhal RS\" | Posição: 16º lugar | Estrutura: Edifício comercial de pousada em dois pavimentos com sacadas e área de estacionamento no Centro. | nao_reivindicado | Site: Sem site | Número sem WhatsApp ativo verificado em 30/12/2026",
+    "updatedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-017",
@@ -24927,7 +24941,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"pousada hotel Balneário Pinhal RS\" no Google Maps agora e vi que a *Pousada Serrano* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 7º lugar e sem site cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Pousada Serrano* e colocar a pousada no Top 3 do Google Maps captando reservas diretas no WhatsApp?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"pousada hotel Balneário Pinhal RS\" no Google Maps agora e vi que a *Pousada Serrano* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 7º lugar e sem site cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Pousada Serrano* e colocar a pousada no Top 3 do Google Maps captando reservas diretas no WhatsApp?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil da *Pousada Serrano* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 7º lugar nas buscas da região e sem site cadastrado na ficha, perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar a *Pousada Serrano* no Top 3 do Google Maps?",
@@ -24936,7 +24950,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar a *Pousada Serrano* para disputar o Top 3 do Google Maps para quem busca \"pousada hotel Balneário Pinhal RS\", gerando novas reservas diretas sem comissão de aplicativos direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil da *Pousada Serrano* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Centro) | Busca: \"pousada hotel Balneário Pinhal RS\" | Posição: 7º lugar | Estrutura: Complexo térreo de suítes com varanda coberta, gramado e área de lazer no Centro. | reivindicado | Site: Sem site",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-018",
@@ -24984,7 +24999,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"pousada hotel Balneário Pinhal RS\" no Google Maps agora e vi que a *Pousada Bassani* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 9º lugar e sem site cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Pousada Bassani* e colocar a pousada no Top 3 do Google Maps captando reservas diretas no WhatsApp?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"pousada hotel Balneário Pinhal RS\" no Google Maps agora e vi que a *Pousada Bassani* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 9º lugar e sem site cadastrado na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Pousada Bassani* e colocar a pousada no Top 3 do Google Maps captando reservas diretas no WhatsApp?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil da *Pousada Bassani* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 9º lugar nas buscas da região e sem site cadastrado na ficha, perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar a *Pousada Bassani* no Top 3 do Google Maps?",
@@ -24993,7 +25008,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar a *Pousada Bassani* para disputar o Top 3 do Google Maps para quem busca \"pousada hotel Balneário Pinhal RS\", gerando novas reservas diretas sem comissão de aplicativos direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil da *Pousada Bassani* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Centro) | Busca: \"pousada hotel Balneário Pinhal RS\" | Posição: 9º lugar | Estrutura: Fachada comercial azul ampla com recepção envidraçada, pátio pavimentado para estacionamento e letreiro. | reivindicado | Site: Sem site",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-019",
@@ -25041,7 +25057,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"dentista clínica odontológica Balneário Pinhal RS\" no Google Maps agora e vi que a *Clínica Hurtamaz* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 8º lugar com a categoria principal fora de clínica odontológica e sem site na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Clínica Hurtamaz* e colocar a clínica no Top 3 do Google Maps disputando esses pacientes?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"dentista clínica odontológica Balneário Pinhal RS\" no Google Maps agora e vi que a *Clínica Hurtamaz* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 8º lugar com a categoria principal fora de clínica odontológica e sem site na ficha).\n\nQuer saber COMO faríamos para ajustar o perfil da *Clínica Hurtamaz* e colocar a clínica no Top 3 do Google Maps disputando esses pacientes?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil da *Clínica Hurtamaz* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 8º lugar nas buscas da região com a categoria principal fora de clínica odontológica e sem site na ficha, perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar a *Clínica Hurtamaz* no Top 3 do Google Maps?",
@@ -25050,7 +25066,8 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar a *Clínica Hurtamaz* para disputar o Top 3 do Google Maps para quem busca \"dentista clínica odontológica Balneário Pinhal RS\", gerando novos pacientes agendando consultas direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil da *Clínica Hurtamaz* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Centro) | Busca: \"dentista clínica odontológica Balneário Pinhal RS\" | Posição: 8º lugar | Estrutura: Clínica instalada no Centro Clínico AgMed na Av. Itália, 2944 com equipe clínica. | reivindicado | Site: Sem site",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   },
   {
     "id": "BP-020",
@@ -25097,7 +25114,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
       "WA Celular confirmado (+5)"
     ],
     "auditTimestamp": "2026-12-30T19:15:00Z",
-    "stage": "a_abordar",
+    "stage": "contatado",
     "bloco1": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"clínica veterinária pet shop Balneário Pinhal RS\" no Google Maps agora e vi que o *Agro Matos* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 9º lugar com a categoria principal como agricultura e pecuária em vez de pet shop).\n\nQuer saber COMO faríamos para ajustar o perfil do *Agro Matos* e colocar a loja no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Volume": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nPesquisei por \"clínica veterinária pet shop Balneário Pinhal RS\" no Google Maps agora e vi que o *Agro Matos* ainda não aparece entre os 3 primeiros no mapa (está atualmente em 9º lugar com a categoria principal como agricultura e pecuária em vez de pet shop).\n\nQuer saber COMO faríamos para ajustar o perfil do *Agro Matos* e colocar a loja no Top 3 do Google Maps disputando esses clientes?",
     "bloco1Falha": "Olá, tudo bem? Aqui é o Leonardo Brasil, trabalho com posicionamento de empresas no Google.\n\nOlhei o perfil do *Agro Matos* em Balneário Pinhal pelo Google Maps agora e notei que vocês estão em 9º lugar nas buscas da região com a categoria principal como agricultura e pecuária em vez de pet shop, perdendo contatos diários para os 3 concorrentes do topo.\n\nQuer saber COMO faríamos para corrigir esses pontos e colocar o *Agro Matos* no Top 3 do Google Maps?",
@@ -25106,6 +25123,7 @@ export const INITIAL_PROSPECTS: ProspectLead[] = [
     "bloco4": "O benefício direto é estruturar o *Agro Matos* para disputar o Top 3 do Google Maps para quem busca \"clínica veterinária pet shop Balneário Pinhal RS\", gerando novos tutores e pedidos direto no WhatsApp.\n\nEsse formato é 100% pontual, sem mensalidade nem fidelidade:\n\n📌 *Implantação e Otimização Total (Pontual):*\nAlinhamento de categorias, blindagem cadastral do perfil contra edições de terceiros, implantação do catálogo visual na ficha e entrega da *placa NFC de avaliações no Google por aproximação*.\n\n💰 Investimento único: *R$ 497,00* à vista no Pix (ou em *2x de R$ 250,00*).\n\nComo prefere seguir hoje, iniciar direto pelo WhatsApp, fazer uma chamada de vídeo ou prefere que eu passe aí (estou aqui em Balneário Pinhal)?",
     "blocoFollowUp": "Olá! Passando para dar um retorno sobre a reestruturação do perfil do *Agro Matos* no Google Maps em Balneário Pinhal.\n\nCaso queiram avançar com a otimização e blindagem para disputar o Top 3 nesta temporada, o início é direto pelo WhatsApp sem burocracia.\n\nDados para formalização:\n• Especialista: LEONARDO FERRAZ DA SILVA BRASIL\n• CNPJ / Pix: 65.993.728/0001-07\n• Investimento: R$ 497,00 à vista no Pix (ou 2x de R$ 250,00)\n\nFico à disposição!",
     "notes": "Auditado ao vivo no Maps em 30/12/2026 | Cidade: Balneário Pinhal (Magistério) | Busca: \"clínica veterinária pet shop Balneário Pinhal RS\" | Posição: 9º lugar | Estrutura: Loja comercial ampla na Av. Paraguassú com prateleiras abastecidas de rações e linha veterinária. | reivindicado | Site: https://www.agromatosrs.com.br/",
-    "updatedAt": "2026-12-30T19:15:00Z"
+    "updatedAt": "2026-12-30T19:40:00Z",
+    "contactedAt": "2026-12-30T19:40:00Z"
   }
 ];
