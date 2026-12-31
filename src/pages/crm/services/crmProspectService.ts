@@ -5,7 +5,7 @@ import { resolveLeadScore } from "../utils/deterministicScoring";
 import { resolveFollowUpMessage } from "../utils/followUpGenerator";
 import { mergeProspectState } from "./prospectStateMerge.mjs";
 
-const STORAGE_KEY = "crm_prospect_leads_v25";
+const STORAGE_KEY = "crm_prospect_leads_v26";
 
 function hydrateDeterministicFields(lead: ProspectLead): ProspectLead {
   const computed = resolveLeadScore(lead);
@@ -42,7 +42,7 @@ export const crmProspectService = {
     // 2. Fallback para LocalStorage (preserva stage e notes manuais + injeta novos leads + hidrata score determinístico)
     if (typeof window !== "undefined") {
       try {
-        const cached = localStorage.getItem(STORAGE_KEY) || localStorage.getItem("crm_prospect_leads_v24") || localStorage.getItem("crm_prospect_leads_v23");
+        const cached = localStorage.getItem(STORAGE_KEY) || localStorage.getItem("crm_prospect_leads_v25") || localStorage.getItem("crm_prospect_leads_v24");
         if (cached) {
           const parsed = JSON.parse(cached);
           if (Array.isArray(parsed) && parsed.length > 0) {
